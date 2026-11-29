@@ -555,12 +555,41 @@ footer .footer-links a:not(:first-child) {
   @media (orientation: portrait) and (max-height: 640px){
     h1{ margin-bottom:4px; }
     .menu-icon{ width:84px; height:84px; margin:2px 0 8px 0; }
+    .menu-buttons{ gap:8px; margin-bottom:10px; }
+    .menu-btn{ padding:10px 10px; }
+    .menu-stats{ margin-bottom:8px; }
     .table-area{ padding:8px; gap:4px; }
     .card{ width:62px; height:90px; padding:4px 6px; }
     .card .rank-top, .card .rank-bottom{ font-size:1rem; }
     .card .suit-mid{ font-size:1.6rem; }
     .row-label{ margin-bottom:2px; }
     button.choice{ padding:9px 4px; }
+  }
+  /* 横向きのスマホ: メニューは左に成績、右にボタンを並べる */
+  @media (orientation: landscape) and (max-height: 520px){
+    #menuView.active{
+      display:grid;
+      grid-template-columns:minmax(220px,36%) 1fr;
+      grid-template-areas:
+        "icon   buttons"
+        "stats  buttons"
+        "sub    buttons"
+        "disc   backup"
+        "reset  backup";
+      grid-template-rows:auto auto 1fr auto auto;
+      column-gap:18px;
+      align-content:start;
+      align-items:start;
+    }
+    #menuView > .menu-icon{ grid-area:icon; justify-self:center; width:56px; height:56px; margin:0 0 4px 0; }
+    #menuView > .menu-stats{ grid-area:stats; margin-bottom:4px; }
+    #menuView > .menu-stats-sub{ grid-area:sub; margin-top:0; margin-bottom:0; }
+    #menuView > .disclaimer{ grid-area:disc; margin:6px 0 0 0; font-size:0.6rem; }
+    #menuView > .menu-reset{ grid-area:reset; justify-self:center; margin:4px 0 0 0; }
+    #menuView > .menu-buttons{ grid-area:buttons; display:grid; grid-template-columns:1fr 1fr; gap:8px; margin-bottom:8px; }
+    #menuView > .menu-backup-row{ grid-area:backup; margin-bottom:0; }
+    #menuView .menu-btn{ padding:8px 6px; }
+    #menuView .menu-btn-sub{ font-size:0.66em; margin-top:2px; }
   }
   /* 横向きのスマホ: 手札と回答ボタンを横に並べる */
   @media (orientation: landscape) and (max-height: 520px){
