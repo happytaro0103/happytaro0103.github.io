@@ -47,3 +47,5 @@ footer .footer-links a:not(:first-child){ border-left:1px solid rgba(255,255,255
   footer .footer-links:has(a:nth-child(4)){ display:grid; grid-template-columns:auto auto; justify-content:center; column-gap:28px; }
   footer .footer-links:has(a:nth-child(4)) a{ border-left:none; padding-left:0; margin-left:0; text-align:center; }
 }
+header.site .header-right{ display:flex; align-items:center; gap:14px; }
+header.site .lang{ font-weight:normal; text-decoration:underline; opacity:0.9; }

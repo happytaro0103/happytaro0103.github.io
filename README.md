@@ -10,10 +10,12 @@
 - 忘却曲線に基づく復習（数問後に出し直し → 1・3・7・14・30日後に確認）
 - 成績・復習リストは端末内に保存（エクスポート／インポート可）
 - PWA対応（ホーム画面に追加・オフライン利用）
+- 日本語／英語の切り替え（初回は端末の言語に合わせて表示し、選んだ言語を記憶）
 
 ## ファイル構成
 - `index.html` … トレーナー本体（HTML・CSS・JavaScript を1ファイルに格納）
 - `guide.html` ほか解説ページ6つ、共通スタイル `guide.css`
 - `privacy-policy.html`、`contact.html`
+- `en/` … 解説ページ・プライバシーポリシー・お問い合わせの英語版（トレーナーの英語版は `/?lang=en`）
 - `sw.js`、`manifest.webmanifest` … PWA用
 - `ads.txt`、`sitemap.xml`、`robots.txt`
