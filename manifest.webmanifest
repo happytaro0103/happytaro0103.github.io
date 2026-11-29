@@ -16,5 +16,8 @@
       "sizes": "512x512",
       "type": "image/jpeg"
     }
-  ]
+  ],
+  "lang": "ja",
+  "scope": "./",
+  "description": "ブラックジャックの基本戦略を問題形式で練習できるトレーナー"
 }

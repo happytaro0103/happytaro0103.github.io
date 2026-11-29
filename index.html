@@ -7,6 +7,14 @@
 <meta charset="UTF-8">
 <meta name="description" content="ブラックジャックの基本戦略（ベーシックストラテジー）を問題形式で練習できる無料トレーナー。S17/H17・DAS・サレンダーなどハウスルールに対応し、間違えた問題は自動で復習できます。">
 <link rel="canonical" href="https://happytaro0103.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ブラックジャック基本戦略トレーナー">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:title" content="ブラックジャック基本戦略トレーナー（ハウスルール対応版）">
+<meta property="og:description" content="ブラックジャックの基本戦略（ベーシックストラテジー）を問題形式で練習できる無料トレーナー。S17/H17・DAS・サレンダーなどハウスルールに対応し、間違えた問題は自動で復習できます。">
+<meta property="og:url" content="https://happytaro0103.github.io/">
+<meta property="og:image" content="https://happytaro0103.github.io/icon-512.jpeg">
+<meta name="twitter:card" content="summary">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <title>ブラックジャック基本戦略トレーナー（ハウスルール対応版）</title>
 <link rel="manifest" href="./manifest.webmanifest">
@@ -36,7 +44,7 @@
     height:100%;
     overflow:hidden;
     overscroll-behavior:none;
-    touch-action:none;
+    touch-action:manipulation;
   }
   body{
     font-family:"Hiragino Kaku Gothic ProN","Yu Gothic",Meiryo,sans-serif;
@@ -468,6 +476,7 @@ footer {
 footer a {
   color: rgba(255,255,255,0.85);
   text-decoration: underline;
+  white-space: nowrap;
 }
 footer a:active {
   color: rgba(255,255,255,1);
@@ -517,11 +526,11 @@ footer .footer-links a:not(:first-child) {
   table.chart-table th{
     background:rgba(0,0,0,0.35);
   }
-  table.chart-table td.act-hit{ background:var(--wrong); color:#fff; }
+  table.chart-table td.act-hit{ background:#c0453f; color:#fff; }
   table.chart-table td.act-stand{ background:var(--correct); color:#08301c; }
-  table.chart-table td.act-double{ background:var(--double); color:#fff; }
-  table.chart-table td.act-split{ background:var(--split); color:#fff; }
-  table.chart-table td.act-surrender{ background:var(--surrender); color:#fff; }
+  table.chart-table td.act-double{ background:#2f6fb5; color:#fff; }
+  table.chart-table td.act-split{ background:#8a4fc4; color:#fff; }
+  table.chart-table td.act-surrender{ background:#6b6b6b; color:#fff; }
   .chart-legend{
     display:flex;
     gap:10px;
@@ -542,13 +551,43 @@ footer .footer-links a:not(:first-child) {
     display:inline-block;
   }
 
+  /* 縦長だが高さが小さい画面（iPhone SE など）: カードとアイコンを縮めて回答ボタンを画面内に収める */
+  @media (orientation: portrait) and (max-height: 640px){
+    h1{ margin-bottom:4px; }
+    .menu-icon{ width:84px; height:84px; margin:2px 0 8px 0; }
+    .table-area{ padding:8px; gap:4px; }
+    .card{ width:62px; height:90px; padding:4px 6px; }
+    .card .rank-top, .card .rank-bottom{ font-size:1rem; }
+    .card .suit-mid{ font-size:1.6rem; }
+    .row-label{ margin-bottom:2px; }
+    button.choice{ padding:9px 4px; }
+  }
+  /* 横向きのスマホ: 手札と回答ボタンを横に並べる */
+  @media (orientation: landscape) and (max-height: 520px){
+    .table-area{
+      display:grid;
+      grid-template-columns:auto auto minmax(200px,1fr);
+      grid-template-areas:"dealer player question" "dealer player choices" "dealer player hint";
+      align-items:center;
+      column-gap:14px;
+    }
+    .table-area > div:nth-child(1){ grid-area:dealer; }
+    .table-area > div:nth-child(2){ grid-area:player; }
+    .table-area > .question-text{ grid-area:question; }
+    .table-area > .choices{ grid-area:choices; }
+    .table-area > .kbd-hint{ grid-area:hint; }
+    .card{ width:auto; height:min(34vh,112px); aspect-ratio:68/98; }
+    .cards-row{ flex-wrap:nowrap; gap:8px; }
+  }
+  @media (max-width: 400px){
+    footer .footer-links a:not(:first-child){ padding-left:10px; margin-left:10px; }
+  }
   @media (orientation: landscape) and (max-height: 520px){
     h1{ font-size:0.78rem; margin-bottom:4px; }
     .menu-icon{ width:80px; height:80px; margin-bottom:8px; border-radius:0; box-shadow:none; }
     .stats{ font-size:0.58rem; gap:4px; }
     .table-area{ padding:6px; gap:4px; }
     .row-label{ font-size:0.68rem; margin-bottom:2px; }
-    .card{ width:clamp(52px,12vw,84px); height:clamp(74px,17vw,120px); }
     .card .suit-mid{ font-size:clamp(1.2rem,4vw,1.9rem); }
     .question-text{ font-size:0.78rem; margin:1px 0; }
     button.choice{ padding:7px 4px; font-size:0.75rem; }
@@ -659,11 +698,11 @@ footer .footer-links a:not(:first-child) {
   </div>
   <div class="chart-rule-summary" id="chartRuleSummary"></div>
   <div class="chart-legend">
-    <span><i class="swatch" style="background:var(--wrong)"></i>ヒット</span>
+    <span><i class="swatch" style="background:#c0453f"></i>ヒット</span>
     <span><i class="swatch" style="background:var(--correct)"></i>スタンド</span>
-    <span><i class="swatch" style="background:var(--double)"></i>ダブルダウン</span>
-    <span><i class="swatch" style="background:var(--split)"></i>スプリット</span>
-    <span><i class="swatch" style="background:var(--surrender)"></i>サレンダー</span>
+    <span><i class="swatch" style="background:#2f6fb5"></i>ダブルダウン</span>
+    <span><i class="swatch" style="background:#8a4fc4"></i>スプリット</span>
+    <span><i class="swatch" style="background:#6b6b6b"></i>サレンダー</span>
   </div>
   <div id="chartContent"></div>
 </div>
@@ -691,7 +730,7 @@ footer .footer-links a:not(:first-child) {
     <div class="rule-row">
       <span class="rule-label">サレンダー（レイトサレンダー）</span>
       <div class="toggle-group" data-rule="surrender">
-        <button class="toggle-btn" data-value="yes">ありLS</button>
+        <button class="toggle-btn" data-value="yes">あり（LS）</button>
         <button class="toggle-btn" data-value="no">なし</button>
       </div>
     </div>
@@ -705,14 +744,13 @@ footer .footer-links a:not(:first-child) {
     <div class="rule-row">
       <span class="rule-label">デッキ数（参考表示）</span>
       <select class="deck-select" id="deckSelect">
-        <option value="1">1デッキ</option>
-        <option value="2">2デッキ</option>
+        <option value="4">4デッキ</option>
         <option value="6" selected>6デッキ（一般的）</option>
         <option value="8">8デッキ</option>
       </select>
     </div>
     <div class="rule-note">
-      S17/H17・DAS・サレンダー・ダブルダウン制限の有無で判断が変わるマスがあります。デッキ数は影響が非常に小さいため参考情報です。設定変更はランダム出題・復習・戦略表すべてに反映されます。
+      S17/H17・DAS・サレンダー・ダブルダウン制限の有無で判断が変わるマスがあります。このアプリの基本戦略は4〜8デッキ用です（4〜8デッキの間では判断はほぼ同じため、デッキ数は参考表示です）。1〜2デッキのテーブルでは一部の判断が変わるのでご注意ください。設定変更はランダム出題・復習・戦略表すべてに反映されます。
     </div>
   </div>
 </div>
@@ -766,12 +804,16 @@ function rankValue(rank){
   if(['10','J','Q','K'].includes(rank)) return 10;
   return parseInt(rank,10);
 }
+const VALID_RANKS = ['A','2','3','4','5','6','7','8','9','10','J','Q','K'];
 function cardHTML(card){
-  const colorClass = card.suit.color === 'red' ? 'red' : '';
+  // 保存データやインポートしたファイルの値をそのままHTMLに入れないよう、決まった値だけを使う
+  const suit = SUITS.find(s => card && card.suit && s.name === card.suit.name) || SUITS[0];
+  const rank = (card && VALID_RANKS.includes(String(card.rank))) ? String(card.rank) : '?';
+  const colorClass = suit.color === 'red' ? 'red' : '';
   return '<div class="card '+colorClass+'">'
-    +'<div class="rank-top">'+card.rank+'</div>'
-    +'<div class="suit-mid">'+card.suit.symbol+'</div>'
-    +'<div class="rank-bottom">'+card.rank+'</div>'
+    +'<div class="rank-top">'+rank+'</div>'
+    +'<div class="suit-mid">'+suit.symbol+'</div>'
+    +'<div class="rank-bottom">'+rank+'</div>'
     +'</div>';
 }
 
@@ -857,6 +899,7 @@ function importProgress(file){
       if(Array.isArray(data.reviewQueue)) reviewQueue = normalizeQueue(data.reviewQueue);
       if(typeof data.questionCounter === 'number') questionCounter = data.questionCounter;
       if(data.rules) Object.assign(rules, data.rules);
+      if(![4,6,8].includes(rules.decks)) rules.decks = 6;
       if(data.categoryStats) Object.assign(categoryStats, data.categoryStats);
       if(data.cellStats) Object.assign(cellStats, data.cellStats);
       if(typeof data.currentStreak === 'number') currentStreak = data.currentStreak;
@@ -886,6 +929,7 @@ const savedState = loadState();
 if(savedState && savedState.rules){
   Object.assign(rules, savedState.rules);
 }
+if(![4,6,8].includes(rules.decks)) rules.decks = 6;
 
 function refreshToggleUI(){
   document.querySelectorAll('.toggle-group').forEach(group => {
@@ -929,6 +973,9 @@ infoTrigger.addEventListener('keydown', (e) => {
   if(e.key === 'Enter' || e.key === ' '){ e.preventDefault(); openInfoModal(); }
 });
 infoModalCloseBtn.addEventListener('click', closeInfoModal);
+document.addEventListener('keydown', (e) => {
+  if(e.key === 'Escape' && infoModalOverlay.classList.contains('show')) closeInfoModal();
+});
 infoModalOverlay.addEventListener('click', (e) => {
   if(e.target === infoModalOverlay) closeInfoModal();
 });
@@ -1079,7 +1126,7 @@ function correctActionForPair(rankVal, dealerV){
   if(rankVal === 9){
     if(dealerV!=='A' && [7,10].includes(dealerV)) return {action:'stand', rule:'9・9（合計18）は、ディーラーの見せ札が7または10のときはスプリットせず、そのままスタンドします。すでに18という強い手なので、無理にヒットする必要はありません。'};
     if(dealerV==='A') return {action:'stand', rule:'9・9（合計18）は、ディーラーの見せ札がAのときはスプリットせず、そのままスタンドします。'};
-    return {action:'split', rule:'9・9は、ディーラーの見せ札が7・10・A以外（2〜6、8）なら常にスプリットです（同一根拠で該当範囲の全マス）。'};
+    return {action:'split', rule:'9・9は、ディーラーの見せ札が7・10・A以外（2〜6・8・9）なら常にスプリットです（同一根拠で該当範囲の全マス）。'};
   }
   if(rankVal === 7){
     if(dealerV!=='A' && inRange(dealerV,2,7)) return {action:'split', rule:'7・7は、ディーラーの見せ札が2〜7のときは常にスプリットです（この範囲の全マスが同一根拠）。'};
@@ -1424,7 +1471,7 @@ function showReviewEmpty(){
   reviewEmpty.classList.add('show');
 }
 function hideReviewEmpty(){
-  tableArea.style.display = 'flex';
+  tableArea.style.display = '';
   reviewEmpty.classList.remove('show');
 }
 
