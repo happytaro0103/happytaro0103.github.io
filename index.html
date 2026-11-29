@@ -103,6 +103,20 @@
     justify-content:center;
     align-items:center;
   }
+  .menu-stats-sub{ margin-top:-6px; opacity:0.85; }
+  .modal-hand{
+    font-size:clamp(0.78rem,2vw,0.88rem);
+    text-align:center;
+    opacity:0.85;
+    margin:-4px 0 10px 0;
+  }
+  .kbd-hint{
+    font-size:0.68rem;
+    opacity:0.55;
+    text-align:center;
+    margin-top:6px;
+  }
+  @media (hover:none){ .kbd-hint{ display:none; } }
   .menu-stats span{
     background:rgba(0,0,0,0.25);
     padding:3px 8px;
@@ -551,6 +565,11 @@ footer .footer-links a:not(:first-child) {
     <span>最高連続: <b id="menuStatBestStreak">0</b></span>
     <span class="info-link" id="infoTrigger" role="button" tabindex="0">アプリについて</span>
   </div>
+  <div class="menu-stats menu-stats-sub">
+    <span>ハード: <b id="menuHardRate">-</b></span>
+    <span>ソフト: <b id="menuSoftRate">-</b></span>
+    <span>ペア: <b id="menuPairRate">-</b></span>
+  </div>
 
   <div class="menu-buttons">
     <button class="menu-btn" id="btnGoPlay">
@@ -559,7 +578,7 @@ footer .footer-links a:not(:first-child) {
     </button>
     <button class="menu-btn secondary" id="btnGoReview">
       復習
-      <span class="menu-btn-sub">苦手問題のみ（<span id="btnReviewCount">0</span>件）</span>
+      <span class="menu-btn-sub">間違えた問題をまとめて1周（<span id="btnReviewCount">0</span>件）</span>
     </button>
     <button class="menu-btn secondary" id="btnGoChart">
       戦略表
@@ -590,16 +609,9 @@ footer .footer-links a:not(:first-child) {
 
   <div class="stats">
     <span>出題数: <b id="statTotal">0</b></span>
-    <span>正解数: <b id="statCorrect">0</b></span>
     <span>正答率: <b id="statRate">0%</b></span>
-    <span>復習待ち: <b id="statReview">0</b></span>
     <span>連続正解: <b id="statStreak">0</b></span>
-    <span>最高連続: <b id="statBestStreak">0</b></span>
-  </div>
-  <div class="stats">
-    <span>ハード正答率: <b id="statHardRate">0%</b></span>
-    <span>ソフト正答率: <b id="statSoftRate">0%</b></span>
-    <span>ペア正答率: <b id="statPairRate">0%</b></span>
+    <span>復習待ち: <b id="statReview">0</b></span>
   </div>
 
   <div class="table-area" id="tableArea">
@@ -621,10 +633,11 @@ footer .footer-links a:not(:first-child) {
       <button class="choice" data-action="split">スプリット</button>
       <button class="choice" data-action="surrender" id="surrenderBtn" style="display:none;">サレンダー</button>
     </div>
+    <div class="kbd-hint">キーボード: H ヒット / S スタンド / D ダブル / P スプリット / R サレンダー / Enter 次へ</div>
   </div>
 
   <div class="review-empty" id="reviewEmpty">
-    <p>復習待ちの問題はありません。お疲れ様でした！<br>間違えた問題はここに自動的に追加されます。</p>
+    <p id="reviewEmptyText">復習待ちの問題はありません。お疲れ様でした！<br>間違えた問題はここに自動的に追加されます。</p>
     <button class="next-btn" id="reviewEmptyBackBtn" style="max-width:280px;">メニュー</button>
   </div>
 </div>
@@ -659,7 +672,7 @@ footer .footer-links a:not(:first-child) {
       </div>
     </div>
     <div class="rule-row">
-      <span class="rule-label">ダブル後のスプリット（DAS）</span>
+      <span class="rule-label">スプリット後のダブル（DAS）</span>
       <div class="toggle-group" data-rule="das">
         <button class="toggle-btn" data-value="yes">DASあり</button>
         <button class="toggle-btn" data-value="no">DASなし</button>
@@ -697,6 +710,7 @@ footer .footer-links a:not(:first-child) {
 <div class="modal-overlay" id="modalOverlay">
   <div class="modal-box">
     <div class="modal-result" id="modalResult"></div>
+    <div class="modal-hand" id="modalHand"></div>
     <div class="modal-explain" id="modalExplain"></div>
     <button class="next-btn" id="nextBtn">次の問題 &#x2192;</button>
   </div>
@@ -706,7 +720,7 @@ footer .footer-links a:not(:first-child) {
   <div class="modal-box">
     <div class="modal-title">このアプリについて</div>
     <div class="modal-explain">
-      基本戦略はハードハンド・ソフトハンド・ペアの3種類。間違えた問題はエビングハウス忘却曲線を意識して復習キューに登録され、「復習」でいつでも練習できます。ランダム出題中も復習期日が来た問題は自然に混ざります。
+      基本戦略はハードハンド・ソフトハンド・ペアの3種類。間違えた問題は復習リストに登録され、正解するたびに出題間隔が広がっていきます（1→2→4→8→16問後）。5回続けて正解するとリストから外れます。ランダム出題中も復習期日が来た問題は自然に混ざり、「復習」では登録中の問題をまとめて1周練習できます。正解は常に現在のハウスルール設定で判定されます。
     </div>
     <button class="modal-close-btn" id="infoModalCloseBtn">閉じる</button>
   </div>
@@ -1172,6 +1186,18 @@ const HARD_TOTAL_CANDIDATES = [8,9,10,11,12,13,14,15,16,17,18];
 const SOFT_X_CANDIDATES = [2,3,4,5,6,7,8,9];
 const PAIR_RANK_CANDIDATES = ['A',2,3,4,5,6,7,8,9,10];
 
+// 正解は出題時ではなく「回答時点のハウスルール」で判定する（設定変更後の復習問題で古い正解が出ないように）
+function evalQuestion(q){
+  if(q.category === 'pair') return correctActionForPair(q.cellValue, q.dealerV);
+  if(q.category === 'soft') return correctActionForSoft(q.cellValue, q.dealerV);
+  return correctActionForHard(q.cellValue, q.dealerV);
+}
+function handSummary(q){
+  const cards = q.player.map(c => c.rank).join('・');
+  const label = q.category === 'pair' ? 'ペア' : q.totalLabel;
+  return 'あなた: ' + label + '（' + cards + '） ／ ディーラー: ' + q.dealer.rank;
+}
+
 function genQuestion(){
   const type = pickWeightedType();
   const dealer = genDealerCard();
@@ -1241,6 +1267,9 @@ let reviewQueue = [];
 let questionCounter = 0;
 let currentItem = null;
 let isReviewMode = false;
+let reviewSession = [];
+let reviewSessionTotal = 0;
+let reviewSessionCorrect = 0;
 
 function peekDueReviewItem(){
   let best = null;
@@ -1249,13 +1278,6 @@ function peekDueReviewItem(){
       if(!best || it.dueAt < best.dueAt) best = it;
     }
   });
-  return best;
-}
-
-function peekAnyReviewItem(){
-  if(reviewQueue.length === 0) return null;
-  let best = reviewQueue[0];
-  reviewQueue.forEach(it => { if(it.dueAt < best.dueAt) best = it; });
   return best;
 }
 
@@ -1277,7 +1299,9 @@ function scheduleCorrectReview(item){
 function nextQuestion(){
   questionCounter++;
   if(isReviewMode){
-    const item = peekAnyReviewItem();
+    // 復習は開始時点のリストを1周する（同じ問題が延々と続かないように）
+    let item = reviewSession.shift();
+    while(item && !reviewQueue.includes(item)) item = reviewSession.shift();
     if(!item){
       showReviewEmpty();
       return;
@@ -1303,12 +1327,23 @@ const choiceButtons = document.querySelectorAll('button.choice');
 const modalOverlay = document.getElementById('modalOverlay');
 const modalResult = document.getElementById('modalResult');
 const modalExplain = document.getElementById('modalExplain');
+const modalHand = document.getElementById('modalHand');
 const nextBtn = document.getElementById('nextBtn');
 const tableArea = document.getElementById('tableArea');
 const reviewEmpty = document.getElementById('reviewEmpty');
 const modeBadge = document.getElementById('modeBadge');
 
 function showReviewEmpty(){
+  const t = document.getElementById('reviewEmptyText');
+  if(reviewSessionTotal > 0){
+    t.innerHTML = '復習が1周終わりました（' + reviewSessionTotal + '問中 ' + reviewSessionCorrect + '問正解）。<br>'
+      + (reviewQueue.length > 0
+          ? '復習リストには ' + reviewQueue.length + '問残っています。正解した問題は間隔をあけて、ランダム出題中にも再出題されます。'
+          : '復習リストは空になりました。お疲れ様でした！');
+  } else {
+    t.innerHTML = '復習待ちの問題はありません。お疲れ様でした！<br>間違えた問題はここに自動的に追加されます。';
+  }
+  modalOverlay.classList.remove('show');
   tableArea.style.display = 'none';
   reviewEmpty.classList.add('show');
 }
@@ -1334,23 +1369,13 @@ function renderQuestion(){
   updateStats();
 }
 
-function categoryRateText(cat){
-  const s = categoryStats[cat];
-  if(!s || s.total === 0) return '0%';
-  return Math.round((s.correct/s.total)*100) + '%';
-}
-
+function setText(id, v){ const el = document.getElementById(id); if(el) el.textContent = v; }
 function updateStats(){
-  document.getElementById('statTotal').textContent = statTotal;
-  document.getElementById('statCorrect').textContent = statCorrect;
+  setText('statTotal', statTotal);
   const rate = statTotal===0 ? 0 : Math.round((statCorrect/statTotal)*100);
-  document.getElementById('statRate').textContent = rate + '%';
-  document.getElementById('statReview').textContent = reviewQueue.length;
-  document.getElementById('statStreak').textContent = currentStreak;
-  document.getElementById('statBestStreak').textContent = bestStreak;
-  document.getElementById('statHardRate').textContent = categoryRateText('hard');
-  document.getElementById('statSoftRate').textContent = categoryRateText('soft');
-  document.getElementById('statPairRate').textContent = categoryRateText('pair');
+  setText('statRate', rate + '%');
+  setText('statReview', reviewQueue.length);
+  setText('statStreak', currentStreak);
   updateMenuStats();
 }
 
@@ -1360,6 +1385,11 @@ function updateMenuStats(){
   document.getElementById('menuStatRate').textContent = rate + '%';
   document.getElementById('menuStatBestStreak').textContent = bestStreak;
   document.getElementById('btnReviewCount').textContent = reviewQueue.length;
+  ['hard','soft','pair'].forEach(cat => {
+    const s = categoryStats[cat];
+    setText('menu' + cat.charAt(0).toUpperCase() + cat.slice(1) + 'Rate',
+      (!s || s.total === 0) ? '-' : Math.round((s.correct/s.total)*100) + '%');
+  });
 }
 
 let statTotal = (savedState && typeof savedState.statTotal === 'number') ? savedState.statTotal : 0;
@@ -1376,53 +1406,56 @@ const actionLabels = { hit:'ヒット', stand:'スタンド', double:'ダブル�
 
 choiceButtons.forEach(btn => {
   btn.addEventListener('click', () => {
+    if(btn.disabled || modalOverlay.classList.contains('show')) return;
     const action = btn.dataset.action;
     const q = currentItem.question;
+    const meta = evalQuestion(q);
+    const correctAction = meta.action;
+    const rulesNow = ruleSummaryText();
     statTotal++;
+    if(isReviewMode) reviewSessionTotal++;
     choiceButtons.forEach(b => b.disabled = true);
 
     const cat = categoryStats[q.category];
     cat.total++;
 
-    const isCorrect = action === q.correct;
+    const isCorrect = action === correctAction;
+    modalHand.textContent = handSummary(q);
     recordCellResult(q.category, q.cellValue, q.dealerV, isCorrect);
     if(isCorrect){
       statCorrect++;
       cat.correct++;
       currentStreak++;
       if(currentStreak > bestStreak) bestStreak = currentStreak;
+      if(isReviewMode) reviewSessionCorrect++;
 
-      if(!isReviewMode && currentItem.fromReview){
+      if(currentItem.fromReview){
         removeFromQueue(currentItem.refItem);
         scheduleCorrectReview(currentItem);
       }
 
       btn.classList.add('flash-correct');
       modalResult.className = 'modal-result correct';
-      modalResult.textContent = '正解！ ' + actionLabels[q.correct] + ' です。';
-      modalExplain.innerHTML = q.rule
-        + '<span class="rule-context">出題時の設定: ' + q.rulesSnapshot
-        + (isReviewMode ? '<br>復習タブでの結果は、ランダム出題側の復習スケジュールに影響しません。' : '')
+      modalResult.textContent = '正解！ ' + actionLabels[correctAction] + ' です。';
+      modalExplain.innerHTML = meta.rule
+        + '<span class="rule-context">判定ルール: ' + rulesNow
+        + (currentItem.fromReview ? '<br>復習問題に正解しました。次はさらに間隔をあけて出題されます。' : '')
         + '</span>';
     } else {
       currentStreak = 0;
 
-      if(!isReviewMode){
-        if(currentItem.fromReview){ removeFromQueue(currentItem.refItem); }
-        scheduleWrong(currentItem);
-      }
+      if(currentItem.fromReview){ removeFromQueue(currentItem.refItem); }
+      scheduleWrong(currentItem);
 
       btn.classList.add('flash-wrong');
       choiceButtons.forEach(b => {
-        if(b.dataset.action === q.correct) b.classList.add('flash-answer');
+        if(b.dataset.action === correctAction) b.classList.add('flash-answer');
       });
       modalResult.className = 'modal-result wrong';
-      modalResult.textContent = '不正解。正解は ' + actionLabels[q.correct] + ' です。';
-      modalExplain.innerHTML = q.rule
-        + '<span class="rule-context">出題時の設定: ' + q.rulesSnapshot
-        + (isReviewMode
-            ? '<br>復習タブでの結果は、ランダム出題側の復習スケジュールに影響しません。'
-            : '<br>この問題はエビングハウス忘却曲線を意識した間隔で再出題されます。')
+      modalResult.textContent = '不正解。正解は ' + actionLabels[correctAction] + ' です。';
+      modalExplain.innerHTML = meta.rule
+        + '<span class="rule-context">判定ルール: ' + rulesNow
+        + '<br>この問題は復習リストに入り、間隔をあけて再出題されます。'
         + '</span>';
     }
     updateStats();
@@ -1432,6 +1465,20 @@ choiceButtons.forEach(btn => {
 });
 
 nextBtn.addEventListener('click', nextQuestion);
+
+// キーボード操作（PC向け）
+const keyActionMap = { h:'hit', s:'stand', d:'double', p:'split', r:'surrender' };
+document.addEventListener('keydown', (e) => {
+  if(currentView !== 'play' || e.ctrlKey || e.metaKey || e.altKey) return;
+  if(modalOverlay.classList.contains('show')){
+    if(e.key === 'Enter' || e.key === ' ' || e.key === 'ArrowRight'){ e.preventDefault(); nextQuestion(); }
+    return;
+  }
+  const action = keyActionMap[e.key.toLowerCase()];
+  if(!action) return;
+  const btn = document.querySelector('button.choice[data-action="'+action+'"]');
+  if(btn && btn.style.display !== 'none' && !btn.disabled){ e.preventDefault(); btn.click(); }
+});
 
 document.getElementById('resetStatsBtn').addEventListener('click', () => {
   if(confirm('保存された統計・復習履歴・ハウスルール設定をリセットしますか？')){
@@ -1456,6 +1503,9 @@ document.getElementById('btnGoPlay').addEventListener('click', () => {
 });
 document.getElementById('btnGoReview').addEventListener('click', () => {
   isReviewMode = true;
+  reviewSession = reviewQueue.slice().sort((a,b) => a.dueAt - b.dueAt);
+  reviewSessionTotal = 0;
+  reviewSessionCorrect = 0;
   modeBadge.textContent = '復習';
   showView('play');
   nextQuestion();
