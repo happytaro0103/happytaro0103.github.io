@@ -46,44 +46,21 @@
     margin-bottom:16px;
     font-size:clamp(0.82rem,2.2vw,0.92rem);
   }
-  label{
-    display:block;
-    margin-bottom:6px;
-    font-size:clamp(0.78rem,2vw,0.85rem);
-    font-weight:bold;
-  }
-  input, textarea{
-    width:100%;
-    padding:clamp(8px,2vw,10px) clamp(10px,2.5vw,12px);
-    margin-bottom:16px;
-    border:none;
-    border-radius:8px;
-    background:rgba(255,255,255,0.1);
-    color:#fff;
-    font-size:clamp(0.85rem,2.2vw,0.9rem);
-    font-family:inherit;
-    box-sizing:border-box;
-  }
-  input::placeholder, textarea::placeholder{
-    color:rgba(255,255,255,0.4);
-  }
-  textarea{
-    resize:vertical;
-    min-height:clamp(100px,25vh,140px);
-  }
-  button{
-    width:100%;
-    padding:clamp(12px,3vw,14px);
-    border:none;
-    border-radius:10px;
-    background:var(--accent);
-    color:#222;
-    font-weight:bold;
+  h2{
     font-size:clamp(0.9rem,2.4vw,1rem);
-    cursor:pointer;
+    color:var(--accent);
+    margin:0 0 6px 0;
   }
-  button:active{
-    transform:scale(0.98);
+  .contact-box{
+    background:rgba(255,255,255,0.08);
+    border-radius:12px;
+    padding:14px 16px 2px;
+    margin-bottom:14px;
+  }
+  .contact-box p{ margin-bottom:12px; }
+  .note{
+    font-size:clamp(0.72rem,1.9vw,0.8rem);
+    opacity:0.8;
   }
   a{
     color:var(--accent);
@@ -128,21 +105,25 @@
   <h1>お問い合わせ</h1>
 
   <p>
-  アプリの不具合報告、ご意見・ご感想、掲載内容に関するお問い合わせなどは、下記のフォームからお願いいたします。内容を確認の上、必要に応じてご返信いたします。
+  アプリの不具合報告、ご意見・ご感想、掲載内容に関するお問い合わせなどは、下記の連絡先までお寄せください。内容を確認の上、必要に応じてご返信いたします。
   </p>
 
-  <form action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
-    <label for="name">お名前</label>
-    <input type="text" id="name" name="name" placeholder="山田 太郎" required>
+  <div class="contact-box">
+    <h2>GitHub Issues（不具合報告・ご要望）</h2>
+    <p>GitHubアカウントをお持ちの方は、Issues から投稿していただけます。</p>
+    <p><a href="https://github.com/happytaro0103/happytaro0103.github.io/issues" target="_blank" rel="noopener noreferrer">GitHub Issues を開く</a></p>
+  </div>
 
-    <label for="email">メールアドレス</label>
-    <input type="email" id="email" name="email" placeholder="example@example.com" required>
+  <div class="contact-box">
+    <h2>運営者</h2>
+    <p>運営者：happytaro0103<br>
+    <a href="https://github.com/happytaro0103" target="_blank" rel="noopener noreferrer">GitHub プロフィール</a></p>
+  </div>
 
-    <label for="message">お問い合わせ内容</label>
-    <textarea id="message" name="message" placeholder="不具合の内容やご意見をご記入ください" required></textarea>
-
-    <button type="submit">送信する</button>
-  </form>
+  <p class="note">
+  ※ Issues に投稿された内容は公開されます。個人情報（氏名・メールアドレス・電話番号など）は書き込まないようご注意ください。<br>
+  ※ お問い合わせへの返信には、お時間をいただく場合があります。
+  </p>
 </div>
 
 <footer>
