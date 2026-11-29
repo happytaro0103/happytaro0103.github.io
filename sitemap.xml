@@ -1,7 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://happytaro0103.github.io/blackjack-strategy-trainer/index.html</loc>
-    <lastmod>2026-07-11</lastmod>
+    <loc>https://happytaro0103.github.io/</loc>
+    <lastmod>2026-11-29</lastmod>
+  </url>
+  <url>
+    <loc>https://happytaro0103.github.io/guide.html</loc>
+    <lastmod>2026-11-29</lastmod>
+  </url>
+  <url>
+    <loc>https://happytaro0103.github.io/blackjack-rules.html</loc>
+    <lastmod>2026-11-29</lastmod>
+  </url>
+  <url>
+    <loc>https://happytaro0103.github.io/hard-hands.html</loc>
+    <lastmod>2026-11-29</lastmod>
+  </url>
+  <url>
+    <loc>https://happytaro0103.github.io/soft-hands.html</loc>
+    <lastmod>2026-11-29</lastmod>
+  </url>
+  <url>
+    <loc>https://happytaro0103.github.io/pairs.html</loc>
+    <lastmod>2026-11-29</lastmod>
+  </url>
+  <url>
+    <loc>https://happytaro0103.github.io/house-rules.html</loc>
+    <lastmod>2026-11-29</lastmod>
+  </url>
+  <url>
+    <loc>https://happytaro0103.github.io/privacy-policy.html</loc>
+    <lastmod>2026-11-29</lastmod>
+  </url>
+  <url>
+    <loc>https://happytaro0103.github.io/contact.html</loc>
+    <lastmod>2026-11-29</lastmod>
   </url>
 </urlset>
