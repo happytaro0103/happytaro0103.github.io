@@ -1,39 +1,111 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://happytaro0103.github.io/</loc>
     <lastmod>2026-11-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://happytaro0103.github.io/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://happytaro0103.github.io/?lang=en"/>
+  </url>
+  <url>
+    <loc>https://happytaro0103.github.io/?lang=en</loc>
+    <lastmod>2026-11-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://happytaro0103.github.io/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://happytaro0103.github.io/?lang=en"/>
   </url>
   <url>
     <loc>https://happytaro0103.github.io/guide.html</loc>
     <lastmod>2026-11-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://happytaro0103.github.io/guide.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://happytaro0103.github.io/en/guide.html"/>
+  </url>
+  <url>
+    <loc>https://happytaro0103.github.io/en/guide.html</loc>
+    <lastmod>2026-11-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://happytaro0103.github.io/guide.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://happytaro0103.github.io/en/guide.html"/>
   </url>
   <url>
     <loc>https://happytaro0103.github.io/blackjack-rules.html</loc>
     <lastmod>2026-11-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://happytaro0103.github.io/blackjack-rules.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://happytaro0103.github.io/en/blackjack-rules.html"/>
+  </url>
+  <url>
+    <loc>https://happytaro0103.github.io/en/blackjack-rules.html</loc>
+    <lastmod>2026-11-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://happytaro0103.github.io/blackjack-rules.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://happytaro0103.github.io/en/blackjack-rules.html"/>
   </url>
   <url>
     <loc>https://happytaro0103.github.io/hard-hands.html</loc>
     <lastmod>2026-11-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://happytaro0103.github.io/hard-hands.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://happytaro0103.github.io/en/hard-hands.html"/>
+  </url>
+  <url>
+    <loc>https://happytaro0103.github.io/en/hard-hands.html</loc>
+    <lastmod>2026-11-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://happytaro0103.github.io/hard-hands.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://happytaro0103.github.io/en/hard-hands.html"/>
   </url>
   <url>
     <loc>https://happytaro0103.github.io/soft-hands.html</loc>
     <lastmod>2026-11-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://happytaro0103.github.io/soft-hands.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://happytaro0103.github.io/en/soft-hands.html"/>
+  </url>
+  <url>
+    <loc>https://happytaro0103.github.io/en/soft-hands.html</loc>
+    <lastmod>2026-11-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://happytaro0103.github.io/soft-hands.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://happytaro0103.github.io/en/soft-hands.html"/>
   </url>
   <url>
     <loc>https://happytaro0103.github.io/pairs.html</loc>
     <lastmod>2026-11-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://happytaro0103.github.io/pairs.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://happytaro0103.github.io/en/pairs.html"/>
+  </url>
+  <url>
+    <loc>https://happytaro0103.github.io/en/pairs.html</loc>
+    <lastmod>2026-11-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://happytaro0103.github.io/pairs.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://happytaro0103.github.io/en/pairs.html"/>
   </url>
   <url>
     <loc>https://happytaro0103.github.io/house-rules.html</loc>
     <lastmod>2026-11-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://happytaro0103.github.io/house-rules.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://happytaro0103.github.io/en/house-rules.html"/>
+  </url>
+  <url>
+    <loc>https://happytaro0103.github.io/en/house-rules.html</loc>
+    <lastmod>2026-11-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://happytaro0103.github.io/house-rules.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://happytaro0103.github.io/en/house-rules.html"/>
   </url>
   <url>
     <loc>https://happytaro0103.github.io/privacy-policy.html</loc>
     <lastmod>2026-11-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://happytaro0103.github.io/privacy-policy.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://happytaro0103.github.io/en/privacy-policy.html"/>
+  </url>
+  <url>
+    <loc>https://happytaro0103.github.io/en/privacy-policy.html</loc>
+    <lastmod>2026-11-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://happytaro0103.github.io/privacy-policy.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://happytaro0103.github.io/en/privacy-policy.html"/>
   </url>
   <url>
     <loc>https://happytaro0103.github.io/contact.html</loc>
     <lastmod>2026-11-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://happytaro0103.github.io/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://happytaro0103.github.io/en/contact.html"/>
+  </url>
+  <url>
+    <loc>https://happytaro0103.github.io/en/contact.html</loc>
+    <lastmod>2026-11-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://happytaro0103.github.io/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://happytaro0103.github.io/en/contact.html"/>
   </url>
 </urlset>
