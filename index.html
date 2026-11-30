@@ -19,6 +19,7 @@
 <style>
   :root{ --bg:#0a3d2e; --card:#12463a; --accent:#f2c14e; --line:rgba(255,255,255,0.18); }
   *{ box-sizing:border-box; }
+  html{ -webkit-text-size-adjust:100%; text-size-adjust:100%; } /* iPhone で回転したときに文字が拡大されたままにならないように */
   body{ margin:0; min-height:100vh; background:var(--bg); color:#fff; line-height:1.8;
         font-family:"Hiragino Kaku Gothic ProN","Yu Gothic",Meiryo,sans-serif;
         padding:calc(env(safe-area-inset-top) + 16px) 16px calc(env(safe-area-inset-bottom) + 16px); }
