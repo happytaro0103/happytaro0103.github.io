@@ -2,19 +2,61 @@
 <html lang="ja">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<!-- サイトの所有者確認用（Search Console・AdSense）。ドメインのトップページに必要なので転送ページにも残す -->
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<!-- サイトの所有者確認用（Search Console・AdSense）。AdSense はドメインのトップページで確認するため、ここに置く -->
 <meta name="google-site-verification" content="qkZHKfx9IrwYdXMTGgzPEJfvsBAdCzm8cgZHOSYMVjU" />
 <meta name="google-adsense-account" content="ca-pub-8958269603705149">
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8958269603705149" crossorigin="anonymous"></script>
-<title>移転しました | ブラックジャック基本戦略トレーナー</title>
-<link rel="canonical" href="https://happytaro0103.github.io/blackjack-trainer/">
-<meta http-equiv="refresh" content="0; url=https://happytaro0103.github.io/blackjack-trainer/">
-<script>location.replace("https://happytaro0103.github.io/blackjack-trainer/" + location.search + location.hash);</script>
-<style>body{background:#0a3d2e;color:#fff;font-family:sans-serif;padding:24px;line-height:1.8}a{color:#f2c14e}</style>
+<title>ブラックジャック基本戦略トレーナー | Blackjack Basic Strategy Trainer</title>
+<meta name="description" content="ブラックジャックの基本戦略を問題形式で練習できる無料のトレーナーと、基本戦略の解説（攻略ガイド）。日本語・English・Español・繁體中文に対応しています。">
+<link rel="canonical" href="https://happytaro0103.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="ブラックジャック基本戦略トレーナー | Blackjack Basic Strategy Trainer">
+<meta property="og:description" content="ブラックジャックの基本戦略を問題形式で練習できる無料のトレーナーと、基本戦略の解説（攻略ガイド）。">
+<meta property="og:url" content="https://happytaro0103.github.io/">
+<meta property="og:image" content="https://happytaro0103.github.io/blackjack-trainer/icon-512.jpeg">
+<link rel="icon" href="https://happytaro0103.github.io/blackjack-trainer/icon-192.jpeg">
+<style>
+  :root{ --bg:#0a3d2e; --card:#12463a; --accent:#f2c14e; --line:rgba(255,255,255,0.18); }
+  *{ box-sizing:border-box; }
+  body{ margin:0; min-height:100vh; background:var(--bg); color:#fff; line-height:1.8;
+        font-family:"Hiragino Kaku Gothic ProN","Yu Gothic",Meiryo,sans-serif;
+        padding:calc(env(safe-area-inset-top) + 16px) 16px calc(env(safe-area-inset-bottom) + 16px); }
+  main{ max-width:640px; margin:0 auto; }
+  .site-title{ text-align:center; font-weight:bold; font-size:clamp(0.85rem,2.2vw,1.15rem); margin:0 0 16px; }
+  .card{ background:var(--card); border-radius:16px; padding:clamp(18px,5vw,32px); box-shadow:0 4px 10px rgba(0,0,0,0.3); text-align:center; }
+  .card img{ width:120px; height:120px; object-fit:contain; }
+  h1{ color:var(--accent); font-size:clamp(1.02rem,4.2vw,1.6rem); margin:8px 0 12px; line-height:1.4; }
+  p{ margin:0 0 12px; font-size:0.95rem; }
+  .en{ opacity:0.8; font-size:0.85rem; }
+  .open{ display:inline-block; margin:12px 0 8px; padding:12px 28px; border-radius:12px; background:var(--accent); color:#0a3d2e; font-weight:bold; text-decoration:none; font-size:1.05rem; }
+  .open small{ display:block; font-weight:normal; font-size:0.75rem; }
+  ul.links{ list-style:none; padding:0; margin:16px 0 0; display:flex; flex-wrap:wrap; justify-content:center; gap:6px 18px; font-size:0.85rem; }
+  ul.links a{ color:#fff; }
+  .note{ margin-top:16px; font-size:0.75rem; opacity:0.7; text-align:center; }
+</style>
 </head>
 <body>
-<p>このページは新しいアドレスに移転しました：<a href="https://happytaro0103.github.io/blackjack-trainer/">https://happytaro0103.github.io/blackjack-trainer/</a></p>
-<p lang="en">This page has moved to: <a href="https://happytaro0103.github.io/blackjack-trainer/">https://happytaro0103.github.io/blackjack-trainer/</a></p>
+<main>
+  <div class="site-title">&spades; ブラックジャック基本戦略トレーナー &hearts;</div>
+  <div class="card">
+    <img src="https://happytaro0103.github.io/blackjack-trainer/icon-512.jpeg" alt="アプリアイコン">
+    <h1>ブラックジャック基本戦略トレーナー</h1>
+    <p>ブラックジャックの基本戦略（ベーシックストラテジー）を、問題形式で練習できる無料のトレーナーです。間違えた問題は忘却曲線に基づいて復習でき、S17/H17・DAS・サレンダーなどのハウスルールにも対応しています。</p>
+    <p class="en" lang="en">A free trainer for practicing blackjack basic strategy as a quiz, with spaced review and support for house rules.</p>
+    <a class="open" id="openTrainer" href="https://happytaro0103.github.io/blackjack-trainer/">トレーナーを開く<small lang="en">Open the trainer</small></a>
+    <ul class="links">
+      <li><a href="https://happytaro0103.github.io/blackjack-trainer/strategy-guide.html">攻略ガイド</a></li>
+      <li><a href="https://happytaro0103.github.io/blackjack-trainer/how-to-use.html">使い方</a></li>
+      <li><a href="https://happytaro0103.github.io/blackjack-trainer/privacy-policy.html">プライバシーポリシー</a></li>
+      <li><a href="https://happytaro0103.github.io/blackjack-trainer/contact.html">お問い合わせ</a></li>
+    </ul>
+  </div>
+  <p class="note">当サイトは学習・娯楽目的の情報サイトです。実際の金銭を賭けるギャンブルを推奨するものではありません。</p>
+</main>
+<script>
+// 以前のアドレスに付いていた ?lang=… などは、トレーナーへのリンクに引き継ぐ（自動では移動しない）
+(function(){ if(location.search){ var a=document.getElementById('openTrainer'); a.href = a.href + location.search; } })();
+</script>
 </body>
 </html>
