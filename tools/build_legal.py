@@ -33,7 +33,9 @@ CSS = """
         font-family:"Hiragino Kaku Gothic ProN","Yu Gothic",Meiryo,sans-serif;
         padding:calc(env(safe-area-inset-top) + 24px) 16px calc(env(safe-area-inset-bottom) + 16px); }
   main, header, footer{ max-width:640px; margin-left:auto; margin-right:auto; }
-  header{ font-size:0.85rem; margin-bottom:8px; }
+  /* 一番上のサイト名: 各アプリと同じ「ゲーム学習トレーナー / ページ名」。親ページへのリンクは普通の太さの緑・下線なし */
+  header{ text-align:center; font-size:min(0.85rem, 3.9vw); letter-spacing:0.02em; margin-bottom:12px; text-wrap:balance; }
+  header .site-parent{ font-weight:400; text-decoration:none; }
   a{ color:var(--link); }
   h1{ font-size:1.25rem; margin:0 0 16px; }
   h2{ font-size:1rem; margin:24px 0 8px; }
@@ -81,7 +83,7 @@ def page(lang, fn):
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8958269603705149" crossorigin="anonymous"></script>
 </head>
 <body>
-<header><a href="{BASE}">{L["site"]}</a></header>
+<header><a class="site-parent" href="{BASE}">{L["site"]}</a> / {title}</header>
 <main>
 <article>
 <h1>{title}</h1>
