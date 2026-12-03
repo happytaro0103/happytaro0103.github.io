@@ -25,34 +25,50 @@
 <meta name="apple-mobile-web-app-title" content="Games">
 <link rel="manifest" href="/manifest.webmanifest">
 <style>
-  :root{ --bg:#0a3d2e; --sub:rgba(255,255,255,0.66); --link:#8fd6b4; --line:rgba(255,255,255,0.12); }
+  :root{ --bg:#0a3d2e; --bg2:#072b20; --link:#8fd6b4; --surface:rgba(255,255,255,0.06); --border:rgba(255,255,255,0.12); --muted:rgba(255,255,255,0.66); }
   *{ box-sizing:border-box; }
-  html{ -webkit-text-size-adjust:100%; text-size-adjust:100%; }
-  body{ margin:0; min-height:100vh; background:var(--bg); color:#fff; line-height:1.7;
-        font-family:"Hiragino Kaku Gothic ProN","Yu Gothic",Meiryo,sans-serif;
-        padding:calc(env(safe-area-inset-top) + 24px) 16px calc(env(safe-area-inset-bottom) + 16px); }
-  main{ max-width:560px; margin:0 auto; }
-  h1{ font-size:1rem; margin:0 0 12px; }
-  ul.apps{ list-style:none; margin:0; padding:0; border-top:1px solid var(--line); }
-  ul.apps a{ display:flex; justify-content:space-between; align-items:center; gap:12px; padding:14px 2px; border-bottom:1px solid var(--line); color:var(--link); text-decoration:none; }
-  ul.apps a::after{ content:"›"; font-size:1.3rem; line-height:1; }
-  footer{ margin:24px 0 0; font-size:0.75rem; color:var(--sub); }
-  footer p{ margin:0 0 8px; line-height:1.6; }
-  footer a{ color:var(--sub); margin-right:14px; }
+  html{ -webkit-text-size-adjust:100%; text-size-adjust:100%; height:100%; }
+  body{ margin:0; min-height:100%; color:#fff; line-height:1.6; display:flex; flex-direction:column; align-items:center;
+        background:linear-gradient(180deg,var(--bg) 0%,var(--bg2) 100%) var(--bg); -webkit-font-smoothing:antialiased;
+        font-family:-apple-system,BlinkMacSystemFont,"Hiragino Sans","Hiragino Kaku Gothic ProN","Noto Sans JP","Segoe UI","Yu Gothic UI",Meiryo,sans-serif;
+        padding:calc(env(safe-area-inset-top) + 8px) calc(env(safe-area-inset-right) + 10px) 0 calc(env(safe-area-inset-left) + 10px); }
+  h1{ font-size:clamp(0.85rem,2.2vw,1.15rem); font-weight:600; letter-spacing:0.02em; opacity:0.92; margin:0 0 6px; text-align:center; }
+  .wrap{ width:100%; max-width:560px; flex:1; display:flex; flex-direction:column; align-items:center; }
+  .site-logo{ width:clamp(120px,38vw,180px); height:clamp(120px,38vw,180px); margin:8px 0 14px; }
+  /* 一番上: 各アプリと同じく、サイト名を中央に小さく、その下にロゴ */
+  /* アプリの一覧: 解説ガイドの目次と同じ見た目（枠の中に、緑の題名・灰色の説明・右に›・区切り線） */
+  main{ width:100%; background:var(--surface); border:1px solid var(--border); border-radius:20px; padding:6px 18px; }
+  ul.apps{ list-style:none; margin:0; padding:0; }
+  ul.apps li + li{ border-top:1px solid var(--border); }
+  ul.apps a{ display:flex; align-items:center; gap:12px; padding:14px 2px; text-decoration:none; color:#fff; }
+  ul.apps a::after{ content:"›"; margin-left:auto; padding-left:8px; color:var(--link); font-size:1.4em; line-height:1; flex-shrink:0; }
+  ul.apps .t{ display:block; color:var(--link); line-height:1.5; }
+  ul.apps .d{ display:block; color:var(--muted); font-size:0.85rem; line-height:1.6; text-wrap:pretty; }
+  .disclaimer{ font-size:0.75rem; text-align:center; opacity:0.5; margin:14px 0 0; text-wrap:balance; word-break:keep-all; overflow-wrap:anywhere; }
+  /* 高さの低い画面ではロゴを小さくして、1画面に収める（アプリのメニューと同じ） */
+  @media (max-height:700px){ .site-logo{ width:96px; height:96px; margin:4px 0 10px; } }
+  @media (max-height:450px){ .site-logo{ width:64px; height:64px; margin:0 0 6px; } }
+  footer{ width:calc(100% + 20px); margin-top:16px; border-top:1px solid var(--border); padding:8px 12px max(16px, env(safe-area-inset-bottom)); font-size:0.75rem; text-align:center; }
+  footer p{ margin:0; display:flex; justify-content:center; }
+  footer a{ color:var(--muted); text-decoration:none; white-space:nowrap; }
+  footer a + a{ border-left:1px solid var(--border); padding-left:12px; margin-left:12px; }
 </style>
 </head>
 <body>
-<main>
-  <h1>ゲーム学習トレーナー</h1>
-  <ul class="apps">
-    <li><a id="openBJ" href="https://happytaro0103.github.io/blackjack-trainer/">ブラックジャック</a></li>
-    <li><a href="https://happytaro0103.github.io/baccarat-trainer/">バカラ</a></li>
-  </ul>
-  <footer>
-    <p>学習・娯楽目的の情報サイトです。ギャンブルを勧めるものではありません。</p>
-    <p><a href="./privacy-policy.html">プライバシーポリシー</a><a href="./contact.html">お問い合わせ</a></p>
-  </footer>
-</main>
+<h1>ゲーム学習トレーナー</h1>
+<div class="wrap">
+  <img class="site-logo" src="/site-logo.png?v=3" alt="ゲーム学習トレーナーのロゴ">
+  <main>
+    <ul class="apps">
+      <li><a id="openBJ" href="https://happytaro0103.github.io/blackjack-trainer/"><span><span class="t">ブラックジャック</span><span class="d">ヒットやスタンドなど、どの判断が正しいかを問題を解いて覚える。戦略表と解説つき</span></span></a></li>
+      <li><a href="https://happytaro0103.github.io/baccarat-trainer/"><span><span class="t">バカラ</span><span class="d">点数の数え方と、3枚目を引くかどうかのルールを問題を解いて覚える。解説つき</span></span></a></li>
+    </ul>
+  </main>
+  <p class="disclaimer">学習・娯楽目的の情報サイトです。<wbr>ギャンブルを勧めるものではありません。</p>
+</div>
+<footer>
+  <p><a href="./privacy-policy.html">プライバシーポリシー</a><a href="./contact.html">お問い合わせ</a></p>
+</footer>
 <script>
 // 以前のアドレスに付いていた ?lang=… などは、ブラックジャック版へのリンクに引き継ぐ（自動では移動しない）
 (function(){ if(location.search){ var a=document.getElementById('openBJ'); a.href = a.href + location.search; } })();
