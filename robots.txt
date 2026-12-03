@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://happytaro0103.github.io/blackjack-trainer/sitemap.xml
+Sitemap: https://happytaro0103.github.io/sitemap.xml
