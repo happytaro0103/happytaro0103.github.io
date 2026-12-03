@@ -75,10 +75,10 @@ def page(lang, fn):
 <meta property="og:title" content="{title} | {L["site"]}">
 <meta property="og:description" content="{html.escape(desc, quote=True)}">
 <meta property="og:url" content="{url}">
-<meta property="og:image" content="{BASE}site-icon-512.png?v=2">
-<link rel="icon" href="/favicon.ico?v=2" sizes="48x48">
-<link rel="icon" type="image/png" href="/site-icon-192.png?v=2" sizes="192x192">
-<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=2">
+<meta property="og:image" content="{BASE}site-icon-512.png?v=3">
+<link rel="icon" href="/favicon.ico?v=3" sizes="48x48">
+<link rel="icon" type="image/png" href="/site-icon-192.png?v=3" sizes="192x192">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=3">
 <style>{CSS}</style>
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8958269603705149" crossorigin="anonymous"></script>
 </head>
