@@ -1,0 +1,347 @@
+"""共通のプライバシーポリシー・お問い合わせの本文（5言語。簡体字は繁体字から t2s.py で作る）。
+各ページは [見出し, 説明文（meta description）, 本文の HTML]。直したら python3 tools/build_legal.py を実行する。
+"""
+C = {
+  'ja': {
+    'privacy-policy.html': ['プライバシーポリシー', 'ゲーム学習トレーナー（ブラックジャック基本戦略トレーナー・バカラ トレーナー）のプライバシーポリシーです。Cookie、広告配信、アクセス解析、免責事項について記載しています。', """
+<p>ゲーム学習トレーナー（ブラックジャック基本戦略トレーナー、バカラ トレーナーなど、このサイトで公開しているトレーナーと記事。以下「当サイト」）では、利用者のプライバシーを尊重し、個人情報および利用情報の適切な保護に努めます。</p>
+
+<h2>1. 取得する情報について</h2>
+<p>当サイトでは、アクセス時にIPアドレス、ブラウザ情報、Cookie等の情報が、広告配信事業者などによって自動的に取得される場合があります。</p>
+<p>当サイトには入力フォームはなく、氏名・メールアドレスなどの個人情報を当サイトが直接取得することはありません。</p>
+
+<h2>2. 利用目的</h2>
+<p>取得した情報は、当サイトの運営、改善、不具合対応、利用状況の分析、広告配信の最適化のために利用します。</p>
+
+<h2>3. Cookieの使用について</h2>
+<p>当サイトでは、利便性向上、利用状況の把握、広告配信のためにCookieを使用する場合があります。Cookieにより氏名、住所、メールアドレス、電話番号などの個人を特定する情報が直接取得されることはありません。</p>
+<p>利用者はブラウザ設定によりCookieを無効にできますが、その場合は一部機能が利用しづらくなることがあります。</p>
+
+<h2>4. 学習データの保存について</h2>
+<p>各トレーナーの成績・復習リスト・設定は、利用者の端末内（ブラウザのローカルストレージ）にのみ保存され、当サイトや第三者のサーバーに送信されることはありません。保存したデータは、各トレーナーの設定画面にある学習記録の削除・「設定を初期値に戻す」、またはブラウザのサイトデータの削除により消去できます。</p>
+<p>また、オフラインでも利用できるよう、Service Worker によりページやデザインのファイルを端末内に一時保存します。</p>
+
+<h2>5. 広告配信について</h2>
+<p>当サイトは、第三者配信の広告サービス（Google AdSense）を利用する、または今後利用する場合があります。</p>
+<p>Googleなどの第三者配信事業者は、Cookieを使用して、ユーザーの過去のアクセス情報に基づき、適切な広告を表示することがあります。</p>
+<p>Googleが広告Cookieを使用することで、ユーザーが当サイトや他のサイトにアクセスした際の情報に基づいて、Googleおよびそのパートナーが適切な広告を表示できるようになります。</p>
+<p>ユーザーは、<a href="https://adssettings.google.com/" target="_blank" rel="noopener noreferrer">Googleの広告設定</a>によりパーソナライズド広告を無効にできます。また、<a href="https://www.aboutads.info/" target="_blank" rel="noopener noreferrer">aboutads.info</a> にアクセスすることで、第三者配信事業者によるパーソナライズド広告向けCookieを無効にすることもできます。</p>
+<p>欧州経済領域（EEA）・英国・スイスの利用者には、法令で必要な場合、広告用Cookieを使用する前に同意を求めます。</p>
+<p>Googleの広告におけるCookieの取り扱いについては、<a href="https://www.google.co.jp/policies/technologies/ads/" target="_blank" rel="noopener noreferrer">Googleの広告ポリシー</a>をご確認ください。</p>
+
+<h2>6. アクセス解析について</h2>
+<p>当サイトでは、アクセス解析ツールを利用する場合があります。これらのツールはトラフィックデータ収集のためにCookieを使用することがあります。</p>
+
+<h2>7. 免責事項</h2>
+<p>当サイトに掲載する情報は、できる限り正確な内容を提供するよう努めていますが、その正確性・完全性を保証するものではありません。</p>
+<p>当サイトの利用によって生じた損害等について、当サイト運営者は一切の責任を負いかねます。</p>
+<p>当サイトは、ゲームのルールと確率を学ぶための学習サイトであり、ギャンブルを勧めるものではありません。当サイトで紹介する戦略や確率は、勝利や利益を保証するものではありません。当サイトの情報をもとに行ったギャンブル等の結果（金銭的な損失を含む）について、当サイト運営者は一切の責任を負いません。</p>
+
+<h2>8. 外部リンクについて</h2>
+<p>当サイトには外部サイトへのリンクが含まれる場合があります。リンク先サイトで提供される情報、サービス等について当サイトは責任を負いません。</p>
+
+<h2>9. プライバシーポリシーの変更</h2>
+<p>本ポリシーの内容は、法令の変更や運営上の必要に応じて、予告なく変更することがあります。</p>
+
+<h2>10. お問い合わせ</h2>
+<p>本ポリシーに関するお問い合わせは、<a href="./contact.html">お問い合わせページ</a>で案内している連絡先（GitHub Issues）よりお願いいたします。なお、GitHub Issues に投稿された内容は公開され、GitHub社のプライバシーポリシーに従って取り扱われます。</p>
+
+<p class="enacted-date">制定日：2026年7月11日<br>改定日：2026年12月3日</p>
+"""],
+    'contact.html': ['お問い合わせ', 'ゲーム学習トレーナー（ブラックジャック基本戦略トレーナー・バカラ トレーナー）へのお問い合わせ方法のご案内です。不具合報告やご意見はGitHub Issuesで受け付けています。', """
+<p>
+アプリの不具合報告、ご意見・ご感想、掲載内容に関するお問い合わせなどは、下記の連絡先までお寄せください。内容を確認の上、必要に応じてご返信いたします。
+</p>
+
+<div class="contact-box">
+<h2>GitHub Issues（不具合報告・ご要望）</h2>
+<p>GitHubアカウントをお持ちの方は、Issues から投稿していただけます。受付先はアプリごとに分かれています。該当するアプリの Issues からお寄せください（サイト全体についてはどちらからでも構いません）。</p>
+<p><a href="https://github.com/happytaro0103/blackjack-trainer/issues" target="_blank" rel="noopener noreferrer">ブラックジャック基本戦略トレーナーの Issues を開く</a></p>
+<p><a href="https://github.com/happytaro0103/baccarat-trainer/issues" target="_blank" rel="noopener noreferrer">バカラ トレーナーの Issues を開く</a></p>
+</div>
+
+<div class="contact-box">
+<h2>運営者</h2>
+<p>運営者：happytaro0103<br>
+<a href="https://github.com/happytaro0103" target="_blank" rel="noopener noreferrer">GitHub プロフィール</a></p>
+</div>
+
+<p class="note">
+※ Issues に投稿された内容は公開されます。個人情報（氏名・メールアドレス・電話番号など）は書き込まないようご注意ください。<br>
+※ お問い合わせへの返信には、お時間をいただく場合があります。
+</p>
+"""],
+  },
+  'en': {
+    'privacy-policy.html': ['Privacy Policy', 'Privacy policy for Game Learning Trainer (Blackjack Basic Strategy Trainer and Baccarat Trainer), covering cookies, advertising, analytics and disclaimers.', """
+<p>Game Learning Trainer (the trainers and articles published on this site, such as the Blackjack Basic Strategy Trainer and the Baccarat Trainer; "this site") respects your privacy and works to protect personal and usage information appropriately.</p>
+
+<h2>1. Information collected</h2>
+<p>When you visit this site, information such as your IP address, browser information and cookies may be collected automatically by advertising providers and similar services.</p>
+<p>This site has no input forms and does not directly collect personal information such as your name or email address.</p>
+
+<h2>2. How information is used</h2>
+<p>Collected information is used to operate and improve this site, fix problems, analyze usage and optimize advertising.</p>
+
+<h2>3. Cookies</h2>
+<p>This site may use cookies for convenience, to understand usage and to serve ads. Cookies do not directly collect information that identifies you, such as your name, address, email address or phone number.</p>
+<p>You can disable cookies in your browser settings, but some features may become harder to use.</p>
+
+<h2>4. How your training data is stored</h2>
+<p>Each trainer's stats, review list and settings are stored only on your device (in the browser's local storage) and are never sent to this site's or any third party's servers. You can delete this data with the delete-records and "Restore default settings" options in each trainer's settings, or by clearing this site's data in your browser.</p>
+<p>To let the site work offline, a Service Worker temporarily stores page and design files on your device.</p>
+
+<h2>5. Advertising</h2>
+<p>This site uses, or may use in the future, a third-party advertising service (Google AdSense).</p>
+<p>Third-party vendors, including Google, use cookies to serve ads based on your prior visits to this site or other websites.</p>
+<p>Google's use of advertising cookies enables it and its partners to serve ads based on your visits to this site and/or other sites on the Internet.</p>
+<p>You may opt out of personalized advertising by visiting <a href="https://adssettings.google.com/" target="_blank" rel="noopener noreferrer">Google Ads Settings</a>. You can also opt out of third-party vendors' cookies for personalized advertising at <a href="https://www.aboutads.info/" target="_blank" rel="noopener noreferrer">aboutads.info</a>.</p>
+<p>Users in the European Economic Area, the United Kingdom and Switzerland are asked for consent before cookies are used for advertising, where required by law.</p>
+<p>For how Google uses cookies in advertising, see <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener noreferrer">Google's advertising policies</a>.</p>
+
+<h2>6. Analytics</h2>
+<p>This site may use analytics tools. These tools may use cookies to collect traffic data.</p>
+
+<h2>7. Disclaimer</h2>
+<p>We try to keep the information on this site accurate, but we do not guarantee its accuracy or completeness.</p>
+<p>The operator of this site accepts no responsibility for any damage arising from the use of this site.</p>
+<p>This site is a learning site about the rules and probabilities of games; it does not encourage gambling. The strategies and probabilities described on this site do not guarantee winning or profit. The operator of this site accepts no responsibility for the results of any gambling or other activity based on the information on this site, including financial losses.</p>
+
+<h2>8. External links</h2>
+<p>This site may contain links to external sites. We are not responsible for the information or services provided on linked sites.</p>
+
+<h2>9. Changes to this policy</h2>
+<p>This policy may be changed without notice due to changes in law or operational needs.</p>
+
+<h2>10. Contact</h2>
+<p>For questions about this policy, please use the contact method (GitHub Issues) listed on the <a href="./contact.html">contact page</a>. Posts on GitHub Issues are public and are handled under GitHub's privacy policy.</p>
+
+<p class="enacted-date">Established: July 11, 2026<br>Last updated: December 3, 2026</p>
+"""],
+    'contact.html': ['Contact', 'How to contact Game Learning Trainer (Blackjack Basic Strategy Trainer and Baccarat Trainer). Bug reports and feedback are welcome on GitHub Issues.', """
+<p>
+For bug reports, feedback, or questions about the content, please use the contact options below. We will review your message and reply if needed.
+</p>
+
+<div class="contact-box">
+<h2>GitHub Issues (bug reports and requests)</h2>
+<p>If you have a GitHub account, you can post on Issues. Each app has its own Issues page; please post on the one for the app concerned (for the site as a whole, either is fine).</p>
+<p><a href="https://github.com/happytaro0103/blackjack-trainer/issues" target="_blank" rel="noopener noreferrer">Open Issues for the Blackjack Basic Strategy Trainer</a></p>
+<p><a href="https://github.com/happytaro0103/baccarat-trainer/issues" target="_blank" rel="noopener noreferrer">Open Issues for the Baccarat Trainer</a></p>
+</div>
+
+<div class="contact-box">
+<h2>Operator</h2>
+<p>Operator: happytaro0103<br>
+<a href="https://github.com/happytaro0103" target="_blank" rel="noopener noreferrer">GitHub profile</a></p>
+</div>
+
+<p class="note">
+* Posts on Issues are public. Please do not include personal information (name, email address, phone number, etc.).<br>
+* Replies may take some time.
+</p>
+"""],
+  },
+  'es': {
+    'privacy-policy.html': ['Política de privacidad', 'Política de privacidad de Game Learning Trainer (Entrenador de estrategia básica de blackjack y Entrenador de baccarat): cookies, publicidad, analítica y descargo de responsabilidad.', """
+<p>Game Learning Trainer (los entrenadores y artículos publicados en este sitio, como el Entrenador de estrategia básica de blackjack y el Entrenador de baccarat; «este sitio») respeta tu privacidad y procura proteger adecuadamente la información personal y de uso.</p>
+
+<h2>1. Información recopilada</h2>
+<p>Cuando visitas este sitio, información como tu dirección IP, datos del navegador y cookies puede ser recopilada automáticamente por proveedores de publicidad y servicios similares.</p>
+<p>Este sitio no tiene formularios y no recopila directamente información personal como tu nombre o tu dirección de correo electrónico.</p>
+
+<h2>2. Uso de la información</h2>
+<p>La información recopilada se usa para operar y mejorar este sitio, corregir problemas, analizar el uso y optimizar la publicidad.</p>
+
+<h2>3. Cookies</h2>
+<p>Este sitio puede usar cookies por comodidad, para entender el uso y para mostrar anuncios. Las cookies no recopilan directamente información que te identifique, como tu nombre, dirección, correo electrónico o teléfono.</p>
+<p>Puedes desactivar las cookies en la configuración de tu navegador, pero algunas funciones pueden volverse más difíciles de usar.</p>
+
+<h2>4. Cómo se guardan tus datos de entrenamiento</h2>
+<p>Las estadísticas, la lista de repaso y los ajustes de cada entrenador se guardan solo en tu dispositivo (en el almacenamiento local del navegador) y nunca se envían a los servidores de este sitio ni de terceros. Puedes borrar estos datos con las opciones de borrar el registro y «Restablecer los ajustes» en los ajustes de cada entrenador, o borrando los datos de este sitio en tu navegador.</p>
+<p>Para que el sitio funcione sin conexión, un Service Worker guarda temporalmente archivos de páginas y de diseño en tu dispositivo.</p>
+
+<h2>5. Publicidad</h2>
+<p>Este sitio usa, o puede usar en el futuro, un servicio de publicidad de terceros (Google AdSense).</p>
+<p>Los proveedores externos, incluido Google, usan cookies para mostrar anuncios basados en tus visitas anteriores a este sitio o a otros sitios web.</p>
+<p>El uso de cookies publicitarias por parte de Google le permite a él y a sus socios mostrar anuncios basados en tus visitas a este sitio y/o a otros sitios de Internet.</p>
+<p>Puedes desactivar la publicidad personalizada en la <a href="https://adssettings.google.com/" target="_blank" rel="noopener noreferrer">configuración de anuncios de Google</a>. También puedes desactivar las cookies de proveedores externos para publicidad personalizada en <a href="https://www.aboutads.info/" target="_blank" rel="noopener noreferrer">aboutads.info</a>.</p>
+<p>A los usuarios del Espacio Económico Europeo, el Reino Unido y Suiza se les pide su consentimiento antes de usar cookies para publicidad, cuando la ley lo exige.</p>
+<p>Para saber cómo usa Google las cookies en publicidad, consulta las <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener noreferrer">políticas de publicidad de Google</a>.</p>
+
+<h2>6. Analítica</h2>
+<p>Este sitio puede usar herramientas de analítica. Estas herramientas pueden usar cookies para recopilar datos de tráfico.</p>
+
+<h2>7. Descargo de responsabilidad</h2>
+<p>Procuramos que la información de este sitio sea correcta, pero no garantizamos su exactitud ni que esté completa.</p>
+<p>El responsable de este sitio no acepta ninguna responsabilidad por los daños derivados de su uso.</p>
+<p>Este sitio es un sitio de aprendizaje sobre las reglas y probabilidades de los juegos; no fomenta las apuestas. Las estrategias y probabilidades que se explican en este sitio no garantizan ganar ni obtener beneficios. El responsable de este sitio no se hace responsable de los resultados de apuestas u otras actividades basadas en la información de este sitio, incluidas las pérdidas económicas.</p>
+
+<h2>8. Enlaces externos</h2>
+<p>Este sitio puede contener enlaces a sitios externos. No somos responsables de la información ni de los servicios que ofrezcan.</p>
+
+<h2>9. Cambios en esta política</h2>
+<p>Esta política puede cambiar sin previo aviso por cambios en la ley o por necesidades de funcionamiento.</p>
+
+<h2>10. Contacto</h2>
+<p>Para preguntas sobre esta política, usa el medio de contacto (GitHub Issues) indicado en la <a href="./contact.html">página de contacto</a>. Las publicaciones en GitHub Issues son públicas y se gestionan según la política de privacidad de GitHub.</p>
+
+<p class="enacted-date">Establecida: 11 de julio de 2026<br>Última actualización: 3 de diciembre de 2026</p>
+"""],
+    'contact.html': ['Contacto', 'Cómo contactar con Game Learning Trainer (Entrenador de estrategia básica de blackjack y Entrenador de baccarat). Los informes de errores y comentarios son bienvenidos en GitHub Issues.', """
+<p>Para informar de errores, enviar comentarios o hacer preguntas sobre el contenido, usa las opciones de contacto de abajo. Revisaremos tu mensaje y responderemos si es necesario.</p>
+
+<div class="contact-box">
+<h2>GitHub Issues (errores y sugerencias)</h2>
+<p>Si tienes una cuenta de GitHub, puedes publicar en Issues. Cada aplicación tiene su propia página de Issues; publica en la de la aplicación correspondiente (para el sitio en general, cualquiera de las dos sirve).</p>
+<p><a href="https://github.com/happytaro0103/blackjack-trainer/issues" target="_blank" rel="noopener noreferrer">Abrir Issues del Entrenador de estrategia básica de blackjack</a></p>
+<p><a href="https://github.com/happytaro0103/baccarat-trainer/issues" target="_blank" rel="noopener noreferrer">Abrir Issues del Entrenador de baccarat</a></p>
+</div>
+
+<div class="contact-box">
+<h2>Responsable</h2>
+<p>Responsable: happytaro0103<br>
+<a href="https://github.com/happytaro0103" target="_blank" rel="noopener noreferrer">Perfil de GitHub</a></p>
+</div>
+
+<p class="note">* Las publicaciones en Issues son públicas. No incluyas información personal (nombre, correo electrónico, teléfono, etc.).<br>
+* Las respuestas pueden tardar un tiempo.</p>
+"""],
+  },
+  'zh-Hant': {
+    'privacy-policy.html': ['隱私權政策', 'Game Learning Trainer（21點基本策略訓練器、百家樂訓練器）的隱私權政策，說明Cookie、廣告、流量分析與免責事項。', """
+<p>Game Learning Trainer（本網站公開的21點基本策略訓練器、百家樂訓練器等訓練器與文章，以下稱「本網站」）尊重使用者的隱私，並致力於妥善保護個人資料與使用資訊。</p>
+
+<h2>1. 取得的資訊</h2>
+<p>造訪本網站時，廣告服務商等可能會自動取得IP位址、瀏覽器資訊、Cookie等資訊。</p>
+<p>本網站沒有輸入表單，不會直接取得姓名、電子郵件地址等個人資料。</p>
+
+<h2>2. 使用目的</h2>
+<p>取得的資訊用於本網站的營運、改善、問題處理、使用狀況分析與廣告投放最佳化。</p>
+
+<h2>3. Cookie的使用</h2>
+<p>本網站可能為了提升便利性、了解使用狀況與投放廣告而使用Cookie。Cookie不會直接取得姓名、地址、電子郵件地址、電話號碼等可識別個人的資訊。</p>
+<p>使用者可以在瀏覽器設定中停用Cookie，但部分功能可能會變得不易使用。</p>
+
+<h2>4. 學習資料的儲存</h2>
+<p>各訓練器的成績、複習清單與設定只會儲存在使用者的裝置中（瀏覽器的本機儲存空間），不會傳送到本網站或第三方的伺服器。可以透過各訓練器設定畫面中的刪除學習紀錄、「恢復預設設定」，或刪除瀏覽器的網站資料來清除這些資料。</p>
+<p>此外，為了能在離線時使用，Service Worker會將頁面與設計檔案暫時儲存在裝置中。</p>
+
+<h2>5. 廣告</h2>
+<p>本網站使用或日後可能使用第三方廣告服務（Google AdSense）。</p>
+<p>包括Google在內的第三方廠商會使用Cookie，依據使用者過去造訪本網站或其他網站的紀錄投放廣告。</p>
+<p>Google使用廣告Cookie，讓Google及其合作夥伴能依據使用者造訪本網站及／或網路上其他網站的情形投放廣告。</p>
+<p>使用者可以前往<a href="https://adssettings.google.com/" target="_blank" rel="noopener noreferrer">Google廣告設定</a>停用個人化廣告，也可以前往<a href="https://www.aboutads.info/" target="_blank" rel="noopener noreferrer">aboutads.info</a>停用第三方廠商用於個人化廣告的Cookie。</p>
+<p>對於歐洲經濟區（EEA）、英國與瑞士的使用者，在法律要求的情況下，會在使用廣告Cookie前徵求同意。</p>
+<p>關於Google在廣告中如何使用Cookie，請參閱<a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener noreferrer">Google的廣告政策</a>。</p>
+
+<h2>6. 流量分析</h2>
+<p>本網站可能使用流量分析工具。這些工具可能會使用Cookie收集流量資料。</p>
+
+<h2>7. 免責事項</h2>
+<p>本網站盡力提供正確的資訊，但不保證其正確性與完整性。</p>
+<p>對於因使用本網站而產生的任何損害，本網站經營者概不負責。</p>
+<p>本網站是學習遊戲規則與機率的學習網站，並不鼓勵賭博。本網站介紹的策略與機率並不保證獲勝或獲利。對於依據本網站資訊進行賭博等行為的結果（包括金錢上的損失），本網站經營者概不負責。</p>
+
+<h2>8. 外部連結</h2>
+<p>本網站可能包含外部網站的連結。對於連結網站提供的資訊與服務，本網站不負任何責任。</p>
+
+<h2>9. 隱私權政策的變更</h2>
+<p>本政策可能因法令變更或營運需要而變更，恕不另行通知。</p>
+
+<h2>10. 聯絡方式</h2>
+<p>關於本政策的問題，請透過<a href="./contact.html">聯絡我們</a>頁面中的聯絡方式（GitHub Issues）聯繫。發佈在GitHub Issues的內容會公開，並依GitHub的隱私權政策處理。</p>
+
+<p class="enacted-date">制定日：2026年7月11日<br>最後更新：2026年12月3日</p>
+"""],
+    'contact.html': ['聯絡我們', 'Game Learning Trainer（21點基本策略訓練器、百家樂訓練器）的聯絡方式。歡迎透過GitHub Issues回報問題或提供意見。', """
+<p>回報程式問題、提供意見或詢問內容相關問題，請使用下列聯絡方式。確認內容後，必要時會回覆。</p>
+
+<div class="contact-box">
+<h2>GitHub Issues（問題回報與建議）</h2>
+<p>擁有GitHub帳號的使用者可以在Issues發文。每個應用程式有各自的Issues頁面，請在相關應用程式的Issues發文（關於整個網站的問題，在任一個發文都可以）。</p>
+<p><a href="https://github.com/happytaro0103/blackjack-trainer/issues" target="_blank" rel="noopener noreferrer">開啟21點基本策略訓練器的Issues</a></p>
+<p><a href="https://github.com/happytaro0103/baccarat-trainer/issues" target="_blank" rel="noopener noreferrer">開啟百家樂訓練器的Issues</a></p>
+</div>
+
+<div class="contact-box">
+<h2>經營者</h2>
+<p>經營者：happytaro0103<br>
+<a href="https://github.com/happytaro0103" target="_blank" rel="noopener noreferrer">GitHub個人頁面</a></p>
+</div>
+
+<p class="note">※ 發佈在Issues的內容會公開，請勿填寫個人資料（姓名、電子郵件地址、電話號碼等）。<br>
+※ 回覆可能需要一些時間。</p>
+"""],
+  },
+  'ko': {
+    'privacy-policy.html': ['개인정보 처리방침', 'Game Learning Trainer(블랙잭 기본 전략 트레이너·바카라 트레이너)의 개인정보 처리방침입니다. 쿠키, 광고, 분석, 면책 사항에 대해 설명합니다.', """
+<p>Game Learning Trainer(블랙잭 기본 전략 트레이너, 바카라 트레이너 등 이 사이트에서 공개하는 트레이너와 글. 이하 「이 사이트」)는 이용자의 개인정보를 존중하며, 개인정보와 이용 정보를 적절히 보호하기 위해 노력합니다.</p>
+
+<h2>1. 수집하는 정보</h2>
+<p>이 사이트에 접속하면 IP 주소, 브라우저 정보, 쿠키 등의 정보가 광고 사업자 등에 의해 자동으로 수집될 수 있습니다.</p>
+<p>이 사이트에는 입력 양식이 없으며, 이름이나 이메일 주소 같은 개인정보를 이 사이트가 직접 수집하지 않습니다.</p>
+
+<h2>2. 이용 목적</h2>
+<p>수집한 정보는 이 사이트의 운영·개선, 문제 대응, 이용 현황 분석, 광고 최적화를 위해 이용합니다.</p>
+
+<h2>3. 쿠키</h2>
+<p>이 사이트는 편의성 향상, 이용 현황 파악, 광고 게재를 위해 쿠키를 사용할 수 있습니다. 쿠키는 이름, 주소, 이메일 주소, 전화번호 등 개인을 식별하는 정보를 직접 수집하지 않습니다.</p>
+<p>브라우저 설정에서 쿠키를 끌 수 있지만, 일부 기능을 이용하기 어려워질 수 있습니다.</p>
+
+<h2>4. 학습 데이터의 저장</h2>
+<p>각 트레이너의 성적, 복습 목록, 설정은 이용자의 기기(브라우저의 로컬 저장소)에만 저장되며, 이 사이트나 제3자의 서버로 전송되지 않습니다. 각 트레이너 설정 화면의 학습 기록 삭제·「설정 초기화」 또는 브라우저에서 이 사이트의 데이터를 삭제하여 지울 수 있습니다.</p>
+<p>오프라인에서도 이용할 수 있도록 Service Worker가 페이지와 디자인 파일을 기기에 일시적으로 저장합니다.</p>
+
+<h2>5. 광고</h2>
+<p>이 사이트는 제3자 광고 서비스(Google AdSense)를 이용하고 있거나 앞으로 이용할 수 있습니다.</p>
+<p>Google을 포함한 제3자 공급업체는 쿠키를 사용하여 이용자가 이 사이트나 다른 웹사이트를 이전에 방문한 기록을 바탕으로 광고를 게재합니다.</p>
+<p>Google은 광고 쿠키를 사용함으로써 Google과 파트너가 이 사이트 및 인터넷의 다른 사이트 방문 기록을 바탕으로 광고를 게재할 수 있습니다.</p>
+<p><a href="https://adssettings.google.com/" target="_blank" rel="noopener noreferrer">Google 광고 설정</a>에서 맞춤 광고를 해제할 수 있습니다. 또한 <a href="https://www.aboutads.info/" target="_blank" rel="noopener noreferrer">aboutads.info</a>에서 제3자 공급업체의 맞춤 광고용 쿠키를 해제할 수 있습니다.</p>
+<p>유럽 경제 지역, 영국, 스위스의 이용자에게는 법률에서 요구하는 경우 광고용 쿠키를 사용하기 전에 동의를 구합니다.</p>
+<p>Google이 광고에서 쿠키를 사용하는 방식은 <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener noreferrer">Google 광고 정책</a>을 참고하세요.</p>
+
+<h2>6. 분석 도구</h2>
+<p>이 사이트는 분석 도구를 이용할 수 있습니다. 분석 도구는 트래픽 데이터를 수집하기 위해 쿠키를 사용할 수 있습니다.</p>
+
+<h2>7. 면책 사항</h2>
+<p>이 사이트의 정보는 가능한 한 정확하도록 노력하지만, 정확성이나 완전성을 보장하지는 않습니다.</p>
+<p>이 사이트의 운영자는 이 사이트의 이용으로 발생한 어떠한 손해에 대해서도 책임을 지지 않습니다.</p>
+<p>이 사이트는 게임의 규칙과 확률을 배우기 위한 학습 사이트이며, 도박을 권장하지 않습니다. 이 사이트에서 소개하는 전략과 확률은 승리나 이익을 보장하지 않습니다. 이 사이트의 정보를 바탕으로 한 도박 등의 결과(금전적 손실 포함)에 대해 이 사이트 운영자는 일절 책임지지 않습니다.</p>
+
+<h2>8. 외부 링크</h2>
+<p>이 사이트에는 외부 사이트로 가는 링크가 포함될 수 있습니다. 링크된 사이트에서 제공하는 정보나 서비스에 대해서는 책임을 지지 않습니다.</p>
+
+<h2>9. 방침의 변경</h2>
+<p>이 방침은 법령의 변경이나 운영상의 필요에 따라 예고 없이 변경될 수 있습니다.</p>
+
+<h2>10. 문의</h2>
+<p>이 방침에 관한 문의는 <a href="./contact.html">문의 페이지</a>에 적힌 방법(GitHub Issues)으로 해 주세요. GitHub Issues에 올린 글은 공개되며, GitHub의 개인정보 처리방침에 따라 처리됩니다.</p>
+
+<p class="enacted-date">제정일: 2026년 7월 11일<br>최종 수정일: 2026년 12월 3일</p>
+"""],
+    'contact.html': ['문의', 'Game Learning Trainer(블랙잭 기본 전략 트레이너·바카라 트레이너) 문의 방법. 버그 신고와 의견은 GitHub Issues로 보내 주세요.', """
+<p>
+버그 신고, 의견, 내용에 관한 질문은 아래 방법으로 연락해 주세요. 내용을 확인한 뒤 필요한 경우 답변합니다.
+</p>
+
+<div class="contact-box">
+<h2>GitHub Issues (버그 신고·요청)</h2>
+<p>GitHub 계정이 있으면 Issues에 글을 올릴 수 있습니다. 앱마다 Issues가 따로 있으니, 해당 앱의 Issues에 올려 주세요(사이트 전체에 관한 내용은 어느 쪽이든 괜찮습니다).</p>
+<p><a href="https://github.com/happytaro0103/blackjack-trainer/issues" target="_blank" rel="noopener noreferrer">블랙잭 기본 전략 트레이너의 Issues 열기</a></p>
+<p><a href="https://github.com/happytaro0103/baccarat-trainer/issues" target="_blank" rel="noopener noreferrer">바카라 트레이너의 Issues 열기</a></p>
+</div>
+
+<div class="contact-box">
+<h2>운영자</h2>
+<p>운영자: happytaro0103<br>
+<a href="https://github.com/happytaro0103" target="_blank" rel="noopener noreferrer">GitHub 프로필</a></p>
+</div>
+
+<p class="note">
+※ Issues에 올린 글은 공개됩니다. 개인정보(이름, 이메일 주소, 전화번호 등)는 적지 마세요.<br>
+※ 답변까지 시간이 걸릴 수 있습니다.
+</p>
+"""],
+  },
+}

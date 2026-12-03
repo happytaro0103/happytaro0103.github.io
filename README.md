@@ -8,8 +8,9 @@ happytaro0103 の GitHub Pages（ドメイン直下）です。
 
 ## このリポジトリの役割
 - `ads.txt`、`robots.txt` … ドメイン直下に置く必要があるファイル
-- `sitemap.xml` … サイトマップの目次（各アプリの sitemap.xml を並べる）。アプリを足したらここにも足す
+- `sitemap.xml` … サイトマップの目次（親ページの sitemap-site.xml と、各アプリの sitemap.xml を並べる）。アプリを足したらここにも足す
+- `privacy-policy.html`・`contact.html`（6言語。日本語以外は `en/` `es/` `ko/` `zh-hant/` `zh-hans/`）… 全アプリ共通のプライバシーポリシーとお問い合わせ。本文は `tools/legal_content.py` を直し、`python3 tools/build_legal.py` で作り直す（`sitemap-site.xml` も作られる。HTML を手で直さない）
 - `index.html` … トップページ（サイト名「ゲーム学習トレーナー」。各アプリへのリンクだけを置くシンプルな受け皿。カードゲームに限らず、今後ほかのゲームも足す。各トレーナーへの入口。AdSense・Search Console の所有者確認用のタグもここに置く）
 - `favicon.ico`（16・32・48px）・`site-icon-192.png`・`site-icon-512.png`・`apple-touch-icon.png` … 検索結果・ホーム画面・共有用のアイコン（背景 #0a3d2e。iPhone は透明な部分を黒で塗るため透明にしない）
-- そのほかの各 `.html` … 以前トレーナーを置いていたアドレスから、新しいアドレスへ移動するための転送ページ
+- そのほかの各 `.html`（`en/` の記事も）… 以前トレーナーを置いていたアドレスから、新しいアドレスへ移動するための転送ページ
 - `sw.js` … 以前登録された Service Worker を解除するためのファイル
