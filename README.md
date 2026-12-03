@@ -12,6 +12,6 @@ happytaro0103 の GitHub Pages（ドメイン直下）です。
 - `privacy-policy.html`・`contact.html`（6言語。日本語以外は `en/` `es/` `ko/` `zh-hant/` `zh-hans/`）… 全アプリ共通のプライバシーポリシーとお問い合わせ。本文は `tools/legal_content.py` を直し、`python3 tools/build_legal.py` で作り直す（`sitemap-site.xml` も作られる。HTML を手で直さない）
 - `index.html` … トップページ（サイト名「ゲーム学習トレーナー」。各アプリへのリンクだけを置くシンプルな受け皿。カードゲームに限らず、今後ほかのゲームも足す。各トレーナーへの入口。AdSense・Search Console の所有者確認用のタグもここに置く）
 - `manifest.webmanifest` … ホーム画面に追加したときの名前（短い名前「Games」、正式名「Game Learning Trainer」）。開き方はブラウザのまま
-- `favicon.ico`（16・32・48px）・`site-icon-192.png`・`site-icon-512.png`・`apple-touch-icon.png` … 検索結果・ホーム画面・共有用のアイコン（背景 #0a3d2e。iPhone は透明な部分を黒で塗るため透明にしない）
+- `favicon.ico`（16・32・48px）・`site-icon-192.png`・`site-icon-512.png`・`apple-touch-icon.png` … 検索結果・ホーム画面・共有用のアイコン（背景 #0a3d2e。iPhone は透明な部分を黒で塗るため透明にしない）。透明な512pxのロゴ1枚から、#0a3d2e の背景に重ねて作る。差し替えたら、読み込むアドレスの `?v=` の番号（index.html・manifest.webmanifest・tools/build_legal.py）を上げる（同じ名前の画像を Safari が覚えたまま使うため）
 - そのほかの各 `.html`（`en/` の記事も）… 以前トレーナーを置いていたアドレスから、新しいアドレスへ移動するための転送ページ
 - `sw.js` … 以前登録された Service Worker を解除するためのファイル
