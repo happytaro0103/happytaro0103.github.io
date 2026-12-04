@@ -369,133 +369,223 @@ HOME = {
 
 # 利用規約（規約・プライバシーのページの1枚目）。tools/build_site.py が C[言語]["terms.html"] に入れる
 TERMS = {
-  'ja': ['利用規約', 'ゲーム学習トレーナーの利用規約です。学習・娯楽目的のサイトであること、情報の正確性、損害の責任などについて記載しています。', """
+  'ja': ['利用規約', 'ゲーム学習トレーナーの利用規約です。学習・娯楽目的のサイトであること、情報の正確性、学習記録の保存、著作権、損害の責任などについて記載しています。', """
 <p>ゲーム学習トレーナー（このサイトで公開しているトレーナーと記事。以下「当サイト」）をご利用になる前に、次の内容をご確認ください。当サイトをご利用になった時点で、この規約に同意したものとみなします。</p>
 
 <h2>1. 学習・娯楽を目的としたサイトです</h2>
 <p>当サイトは、カードゲームのルールと確率を学ぶための、学習・娯楽を目的とした情報サイトです。ギャンブル（賭博）を勧めるものではありません。当サイトで実際のお金を賭けることはできません。</p>
 
 <h2>2. 勝利や利益を保証するものではありません</h2>
-<p>当サイトで紹介する戦略や確率は、ゲームの仕組みを理解するためのものです。どのように遊んでも、勝利や利益を保証するものではありません。基本戦略どおりに遊んでも、カジノ側が有利であることに変わりはありません。</p>
+<p>当サイトで紹介する戦略や確率は、ゲームの仕組みを理解するためのものです。どのように遊んでも、勝利や利益を保証するものではありません。当サイトの戦略どおりに遊んでも、カジノ側が有利であることに変わりはありません。</p>
 
 <h2>3. 情報の正確性について</h2>
 <p>当サイトは、できる限り正確な情報を提供するよう努めていますが、その正確性・完全性・最新性を保証するものではありません。ルールや配当は、カジノや地域によって異なることがあります。</p>
 
-<h2>4. 損害について</h2>
+<h2>4. 学習記録の保存について</h2>
+<p>トレーナーの学習記録と設定は、お使いの端末のブラウザの中だけに保存され、当サイト運営者のもとには送られません。ブラウザのデータの削除、端末の変更・故障などで消えることがあり、消えた記録は元に戻せません。大切な記録は、設定の「エクスポート」でファイルに控えを取ってください。記録が消えたことについて、当サイト運営者は責任を負いません。</p>
+
+<h2>5. 外部リンク・広告について</h2>
+<p>当サイトには、ほかのサイトへのリンクや広告が含まれることがあります。リンク先のサイトや広告の内容、そこで提供される商品・サービスについて、当サイト運営者は責任を負いません。</p>
+
+<h2>6. 著作権について</h2>
+<p>当サイトの文章・画像・プログラムなどの著作権は、当サイト運営者または正当な権利を持つ者に帰属します。法律で認められた範囲を超えて、無断で転載・複製・改変することを禁止します。</p>
+
+<h2>7. 損害について</h2>
 <p>当サイトの利用、または当サイトの情報をもとに行ったギャンブル等の結果（金銭的な損失を含む）について、当サイト運営者は一切の責任を負いません。</p>
 
-<h2>5. 法令の遵守について</h2>
+<h2>8. サイトの変更・停止について</h2>
+<p>当サイトの内容やアドレスは、予告なく変更することがあります。また、当サイトの公開を予告なく中断・終了することがあります。これらによって生じた不利益について、当サイト運営者は責任を負いません。</p>
+
+<h2>9. 法令の遵守について</h2>
 <p>賭博に関する法律は、国や地域によって異なります。お住まいの国や地域の法令に従ってください。日本国内では、法律で認められたものを除き、賭博は禁止されています。</p>
 
-<h2>6. のめり込みについて</h2>
-<p>ギャンブルにのめり込んでいると感じたら、ひとりで抱え込まず、家族や専門の相談窓口に相談してください。</p>
+<h2>10. のめり込みについて</h2>
+<p>ギャンブルにのめり込んでいると感じたら、ひとりで抱え込まず、家族や専門の相談窓口に相談してください。日本では、お住まいの都道府県・政令指定都市の精神保健福祉センターなどで相談できます。</p>
 
-<h2>7. 本規約の変更</h2>
-<p>本規約の内容は、必要に応じて予告なく変更することがあります。</p>
+<h2>11. 本規約の変更</h2>
+<p>本規約の内容は、必要に応じて予告なく変更することがあります。変更後の規約は、このページに掲載した時点から効力を持ちます。変更したときは、このページの日付を更新します。</p>
+
+<h2>12. 準拠法・裁判管轄</h2>
+<p>本規約は、日本の法律に従って解釈されます。当サイトに関して争いが生じた場合は、東京地方裁判所を第一審の専属的合意管轄裁判所とします。</p>
+
+<h2>13. 規約の言語</h2>
+<p>本規約は日本語で作成しており、日本語の規約を正文とします。ほかの言語の規約は参考のための翻訳です。日本語の規約と翻訳の内容に違いがある場合は、日本語の規約が優先します。</p>
 
 <p class="enacted-date">制定日：2026年12月4日</p>
 """],
-  'en': ['Terms of Use', 'Terms of use for Game Learning Trainer: a site for learning and entertainment, accuracy of information, responsibility for damages and more.', """
+  'en': ['Terms of Use', 'Terms of use for Game Learning Trainer: a site for learning and entertainment, accuracy of information, saving learning records, copyright, responsibility for damages and more.', """
 <p>Please read the following before using Game Learning Trainer (the trainers and articles published on this site; "this site"). By using this site, you agree to these terms.</p>
 
 <h2>1. A site for learning and entertainment</h2>
 <p>This site is an information site for learning the rules and probabilities of card games, for learning and entertainment. It does not encourage gambling. You cannot bet real money on this site.</p>
 
 <h2>2. No guarantee of winning or profit</h2>
-<p>The strategies and probabilities on this site are meant to help you understand how the games work. No way of playing guarantees winning or profit. Even if you play by basic strategy, the casino still has the edge.</p>
+<p>The strategies and probabilities on this site are meant to help you understand how the games work. No way of playing guarantees winning or profit. Even if you play by the strategies on this site, the casino still has the edge.</p>
 
 <h2>3. Accuracy of information</h2>
 <p>We try to provide accurate information, but we do not guarantee that it is accurate, complete or up to date. Rules and payouts may differ between casinos and regions.</p>
 
-<h2>4. Damages</h2>
+<h2>4. Saving your learning records</h2>
+<p>The trainers' learning records and settings are saved only in the browser on your device and are not sent to the operator of this site. They may be lost if you clear your browser data, change devices or your device breaks, and lost records cannot be restored. To keep a copy of important records, use "Export" in Settings to save them to a file. The operator of this site accepts no responsibility for lost records.</p>
+
+<h2>5. External links and ads</h2>
+<p>This site may contain links to other sites and advertisements. The operator of this site accepts no responsibility for the content of linked sites or ads, or for the products and services offered there.</p>
+
+<h2>6. Copyright</h2>
+<p>The copyright in the text, images, programs and other content of this site belongs to the operator of this site or other rightful owners. Reproducing, copying or modifying them without permission, beyond what the law allows, is prohibited.</p>
+
+<h2>7. Damages</h2>
 <p>The operator of this site accepts no responsibility for the use of this site or for the results of gambling or other activities based on its information (including financial losses).</p>
 
-<h2>5. Following the law</h2>
+<h2>8. Changes to or suspension of this site</h2>
+<p>The content and addresses of this site may change without notice. This site may also be suspended or closed without notice. The operator of this site accepts no responsibility for any disadvantage caused by this.</p>
+
+<h2>9. Following the law</h2>
 <p>Gambling laws differ by country and region. Please follow the laws where you live. In Japan, gambling is prohibited except where permitted by law.</p>
 
-<h2>6. If gambling becomes a problem</h2>
-<p>If you feel that gambling is getting out of control, don't keep it to yourself. Talk to your family or a professional support service.</p>
+<h2>10. If gambling becomes a problem</h2>
+<p>If you feel that gambling is getting out of control, don't keep it to yourself. Talk to your family or a professional support service, such as a public support service where you live.</p>
 
-<h2>7. Changes to these terms</h2>
-<p>We may change these terms without notice when necessary.</p>
+<h2>11. Changes to these terms</h2>
+<p>We may change these terms without notice when necessary. Changed terms take effect when they are posted on this page. When we change them, we update the date on this page.</p>
+
+<h2>12. Governing law and jurisdiction</h2>
+<p>These terms are governed by the laws of Japan. Any dispute relating to this site shall be subject to the exclusive jurisdiction of the Tokyo District Court as the court of first instance.</p>
+
+<h2>13. Language of these terms</h2>
+<p>These terms are written in Japanese, and the Japanese version is the official text. Versions in other languages, including this one, are translations for reference only. If there is any difference between the Japanese version and a translation, the Japanese version prevails.</p>
 
 <p class="enacted-date">Established: December 4, 2026</p>
 """],
-  'es': ['Términos de uso', 'Términos de uso de Game Learning Trainer: un sitio para aprender y entretenerse, exactitud de la información, responsabilidad por daños y más.', """
+  'es': ['Términos de uso', 'Términos de uso de Game Learning Trainer: un sitio para aprender y entretenerse, exactitud de la información, cómo se guarda el registro de aprendizaje, derechos de autor, responsabilidad por daños y más.', """
 <p>Antes de usar Game Learning Trainer (los entrenadores y artículos publicados en este sitio; «este sitio»), lee lo siguiente. Al usar este sitio, aceptas estos términos.</p>
 
 <h2>1. Un sitio para aprender y entretenerse</h2>
 <p>Este sitio es un sitio informativo para aprender las reglas y probabilidades de los juegos de cartas, con fines de aprendizaje y entretenimiento. No fomenta los juegos de apuestas. En este sitio no se puede apostar dinero real.</p>
 
 <h2>2. No garantizamos ganancias</h2>
-<p>Las estrategias y probabilidades de este sitio sirven para entender cómo funcionan los juegos. Ninguna forma de jugar garantiza ganar ni obtener beneficios. Aunque juegues con la estrategia básica, la ventaja sigue siendo del casino.</p>
+<p>Las estrategias y probabilidades de este sitio sirven para entender cómo funcionan los juegos. Ninguna forma de jugar garantiza ganar ni obtener beneficios. Aunque juegues con las estrategias de este sitio, la ventaja sigue siendo del casino.</p>
 
 <h2>3. Exactitud de la información</h2>
 <p>Procuramos ofrecer información correcta, pero no garantizamos que sea exacta, completa ni actual. Las reglas y los pagos pueden variar según el casino y la región.</p>
 
-<h2>4. Daños</h2>
+<h2>4. Cómo se guarda el registro de aprendizaje</h2>
+<p>El registro de aprendizaje y los ajustes de los entrenadores se guardan solo en el navegador de tu dispositivo y no se envían al responsable de este sitio. Pueden perderse si borras los datos del navegador, cambias de dispositivo o este se estropea, y lo perdido no se puede recuperar. Para guardar una copia de un registro importante, usa «Exportar» en Ajustes. El responsable de este sitio no acepta ninguna responsabilidad por la pérdida de registros.</p>
+
+<h2>5. Enlaces externos y anuncios</h2>
+<p>Este sitio puede contener enlaces a otros sitios y anuncios. El responsable de este sitio no acepta ninguna responsabilidad por el contenido de los sitios enlazados ni de los anuncios, ni por los productos y servicios que se ofrezcan en ellos.</p>
+
+<h2>6. Derechos de autor</h2>
+<p>Los derechos de autor de los textos, imágenes, programas y demás contenidos de este sitio pertenecen a su responsable o a sus legítimos titulares. Se prohíbe reproducirlos, copiarlos o modificarlos sin permiso, más allá de lo que permita la ley.</p>
+
+<h2>7. Daños</h2>
 <p>El responsable de este sitio no acepta ninguna responsabilidad por el uso de este sitio ni por los resultados de apuestas u otras actividades basadas en su información (incluidas las pérdidas económicas).</p>
 
-<h2>5. Cumplimiento de la ley</h2>
+<h2>8. Cambios o suspensión del sitio</h2>
+<p>El contenido y las direcciones de este sitio pueden cambiar sin previo aviso. El sitio también puede suspenderse o cerrarse sin previo aviso. El responsable de este sitio no acepta ninguna responsabilidad por los perjuicios que esto cause.</p>
+
+<h2>9. Cumplimiento de la ley</h2>
 <p>Las leyes sobre los juegos de apuestas varían según el país y la región. Cumple las leyes del lugar donde vives. En Japón, los juegos de apuestas están prohibidos salvo en los casos permitidos por la ley.</p>
 
-<h2>6. Si el juego se convierte en un problema</h2>
-<p>Si sientes que el juego se te va de las manos, no lo guardes para ti: habla con tu familia o con un servicio de ayuda especializado.</p>
+<h2>10. Si el juego se convierte en un problema</h2>
+<p>Si sientes que el juego se te va de las manos, no lo guardes para ti: habla con tu familia o con un servicio de ayuda especializado, como un servicio público de ayuda de tu zona.</p>
 
-<h2>7. Cambios en estos términos</h2>
-<p>Podemos cambiar estos términos sin previo aviso cuando sea necesario.</p>
+<h2>11. Cambios en estos términos</h2>
+<p>Podemos cambiar estos términos sin previo aviso cuando sea necesario. Los términos modificados entran en vigor cuando se publican en esta página. Cuando los cambiemos, actualizaremos la fecha de esta página.</p>
+
+<h2>12. Ley aplicable y jurisdicción</h2>
+<p>Estos términos se rigen por las leyes de Japón. Cualquier controversia relacionada con este sitio se someterá a la jurisdicción exclusiva del Tribunal de Distrito de Tokio como tribunal de primera instancia.</p>
+
+<h2>13. Idioma de estos términos</h2>
+<p>Estos términos están redactados en japonés, y la versión en japonés es el texto oficial. Las versiones en otros idiomas, incluida esta, son traducciones solo de referencia. Si hay alguna diferencia entre la versión en japonés y una traducción, prevalece la versión en japonés.</p>
 
 <p class="enacted-date">Establecidos: 4 de diciembre de 2026</p>
 """],
-  'zh-Hant': ['使用條款', 'Game Learning Trainer的使用條款，說明本網站以學習與娛樂為目的、資訊的正確性與損害的責任等。', """
+  'zh-Hant': ['使用條款', 'Game Learning Trainer的使用條款，說明本網站以學習與娛樂為目的、資訊的正確性、學習紀錄的儲存、著作權與損害的責任等。', """
 <p>使用Game Learning Trainer（本網站公開的訓練器與文章，以下稱「本網站」）之前，請先確認以下內容。使用本網站即表示您同意本條款。</p>
 
 <h2>1. 本網站以學習與娛樂為目的</h2>
 <p>本網站是學習紙牌遊戲規則與機率、以學習與娛樂為目的的資訊網站，並不鼓勵賭博。本網站無法以真實金錢下注。</p>
 
 <h2>2. 不保證獲勝或獲利</h2>
-<p>本網站介紹的策略與機率，是為了理解遊戲的運作方式。無論怎麼玩，都不保證獲勝或獲利。即使依照基本策略遊玩，賭場仍然具有優勢。</p>
+<p>本網站介紹的策略與機率，是為了理解遊戲的運作方式。無論怎麼玩，都不保證獲勝或獲利。即使依照本網站的策略遊玩，賭場仍然具有優勢。</p>
 
 <h2>3. 關於資訊的正確性</h2>
 <p>本網站盡力提供正確的資訊，但不保證其正確性、完整性與即時性。規則與賠率可能因賭場或地區而異。</p>
 
-<h2>4. 關於損害</h2>
+<h2>4. 關於學習紀錄的儲存</h2>
+<p>訓練器的學習紀錄與設定只儲存在您裝置的瀏覽器中，不會傳送給本網站經營者。清除瀏覽器資料、更換裝置或裝置故障時，紀錄可能會消失，消失的紀錄無法復原。重要的紀錄，請用設定中的「匯出」存成檔案備份。對於紀錄的消失，本網站經營者概不負責。</p>
+
+<h2>5. 關於外部連結與廣告</h2>
+<p>本網站可能包含其他網站的連結與廣告。對於連結網站與廣告的內容，以及其中提供的商品與服務，本網站經營者概不負責。</p>
+
+<h2>6. 關於著作權</h2>
+<p>本網站的文章、圖片、程式等的著作權，屬於本網站經營者或其他合法權利人。禁止在法律允許的範圍之外，未經許可轉載、複製或修改。</p>
+
+<h2>7. 關於損害</h2>
 <p>對於使用本網站，或依據本網站資訊進行賭博等行為的結果（包括金錢上的損失），本網站經營者概不負責。</p>
 
-<h2>5. 關於遵守法令</h2>
+<h2>8. 關於網站的變更與停止</h2>
+<p>本網站的內容與網址可能會變更，恕不另行通知。本網站也可能暫停或結束公開，恕不另行通知。對於因此產生的不利，本網站經營者概不負責。</p>
+
+<h2>9. 關於遵守法令</h2>
 <p>有關賭博的法律因國家與地區而異。請遵守您所在國家或地區的法令。在日本，除法律允許者外，賭博是被禁止的。</p>
 
-<h2>6. 關於沉迷</h2>
-<p>如果您覺得自己沉迷於賭博，請不要獨自承受，向家人或專業的諮詢機構求助。</p>
+<h2>10. 關於沉迷</h2>
+<p>如果您覺得自己沉迷於賭博，請不要獨自承受，向家人或專業的諮詢機構求助，例如您所在地區的公共諮詢窗口。</p>
 
-<h2>7. 本條款的變更</h2>
-<p>本條款的內容可能視需要變更，恕不另行通知。</p>
+<h2>11. 本條款的變更</h2>
+<p>本條款的內容可能視需要變更，恕不另行通知。變更後的條款自刊登於本頁面時起生效。變更時，會更新本頁面的日期。</p>
+
+<h2>12. 準據法與管轄法院</h2>
+<p>本條款依照日本法律解釋。與本網站有關的爭議，以東京地方法院為第一審的專屬合意管轄法院。</p>
+
+<h2>13. 條款的語言</h2>
+<p>本條款以日文撰寫，並以日文版為正式文本。其他語言的版本（包括本頁）僅為參考用的翻譯。日文版與翻譯的內容有差異時，以日文版為準。</p>
 
 <p class="enacted-date">制定日：2026年12月4日</p>
 """],
-  'ko': ['이용약관', 'Game Learning Trainer의 이용약관입니다. 학습·오락 목적의 사이트라는 점, 정보의 정확성, 손해에 대한 책임 등에 대해 설명합니다.', """
+  'ko': ['이용약관', 'Game Learning Trainer의 이용약관입니다. 학습·오락 목적의 사이트라는 점, 정보의 정확성, 학습 기록의 저장, 저작권, 손해에 대한 책임 등에 대해 설명합니다.', """
 <p>Game Learning Trainer(이 사이트에서 공개하는 트레이너와 글. 이하 「이 사이트」)를 이용하기 전에 다음 내용을 확인해 주세요. 이 사이트를 이용하면 이 약관에 동의한 것으로 간주합니다.</p>
 
 <h2>1. 학습·오락을 위한 사이트입니다</h2>
 <p>이 사이트는 카드 게임의 규칙과 확률을 배우기 위한, 학습·오락 목적의 정보 사이트입니다. 도박을 권장하지 않습니다. 이 사이트에서는 실제 돈을 걸 수 없습니다.</p>
 
 <h2>2. 승리나 이익을 보장하지 않습니다</h2>
-<p>이 사이트에서 소개하는 전략과 확률은 게임의 구조를 이해하기 위한 것입니다. 어떻게 플레이하더라도 승리나 이익을 보장하지 않습니다. 기본 전략대로 플레이해도 카지노가 유리하다는 점은 변하지 않습니다.</p>
+<p>이 사이트에서 소개하는 전략과 확률은 게임의 구조를 이해하기 위한 것입니다. 어떻게 플레이하더라도 승리나 이익을 보장하지 않습니다. 이 사이트의 전략대로 플레이하더라도 카지노가 유리하다는 점은 변하지 않습니다.</p>
 
 <h2>3. 정보의 정확성</h2>
 <p>이 사이트는 가능한 한 정확한 정보를 제공하도록 노력하지만, 정확성·완전성·최신성을 보장하지는 않습니다. 규칙과 배당은 카지노나 지역에 따라 다를 수 있습니다.</p>
 
-<h2>4. 손해</h2>
+<h2>4. 학습 기록의 저장</h2>
+<p>트레이너의 학습 기록과 설정은 사용 중인 기기의 브라우저 안에만 저장되며, 이 사이트의 운영자에게 전송되지 않습니다. 브라우저 데이터 삭제, 기기 변경·고장 등으로 사라질 수 있으며, 사라진 기록은 복구할 수 없습니다. 중요한 기록은 설정의 「내보내기」로 파일에 사본을 저장해 두세요. 기록이 사라진 것에 대해 이 사이트의 운영자는 책임을 지지 않습니다.</p>
+
+<h2>5. 외부 링크·광고</h2>
+<p>이 사이트에는 다른 사이트로의 링크나 광고가 포함될 수 있습니다. 링크된 사이트나 광고의 내용, 그곳에서 제공되는 상품·서비스에 대해 이 사이트의 운영자는 책임을 지지 않습니다.</p>
+
+<h2>6. 저작권</h2>
+<p>이 사이트의 글·이미지·프로그램 등의 저작권은 이 사이트의 운영자 또는 정당한 권리를 가진 자에게 있습니다. 법률로 허용된 범위를 넘어 무단으로 전재·복제·변경하는 것을 금지합니다.</p>
+
+<h2>7. 손해</h2>
 <p>이 사이트의 이용 또는 이 사이트의 정보를 바탕으로 한 도박 등의 결과(금전적 손실 포함)에 대해 이 사이트의 운영자는 일절 책임을 지지 않습니다.</p>
 
-<h2>5. 법령 준수</h2>
+<h2>8. 사이트의 변경·중지</h2>
+<p>이 사이트의 내용과 주소는 예고 없이 변경될 수 있습니다. 또한 이 사이트의 공개를 예고 없이 중단·종료할 수 있습니다. 이로 인해 생긴 불이익에 대해 이 사이트의 운영자는 책임을 지지 않습니다.</p>
+
+<h2>9. 법령 준수</h2>
 <p>도박에 관한 법률은 나라와 지역에 따라 다릅니다. 거주하는 나라나 지역의 법령을 따라 주세요. 일본에서는 법률로 허용된 것을 제외하고 도박이 금지되어 있습니다.</p>
 
-<h2>6. 도박에 빠졌다고 느껴질 때</h2>
-<p>도박에 빠져 있다고 느껴지면 혼자 고민하지 말고 가족이나 전문 상담 기관에 상담해 주세요.</p>
+<h2>10. 도박에 빠졌다고 느껴질 때</h2>
+<p>도박에 빠져 있다고 느껴지면 혼자 고민하지 말고 가족이나 전문 상담 기관(거주 지역의 공공 상담 창구 등)에 상담해 주세요.</p>
 
-<h2>7. 약관의 변경</h2>
-<p>이 약관의 내용은 필요에 따라 예고 없이 변경될 수 있습니다.</p>
+<h2>11. 약관의 변경</h2>
+<p>이 약관의 내용은 필요에 따라 예고 없이 변경될 수 있습니다. 변경된 약관은 이 페이지에 게시한 시점부터 효력을 가집니다. 변경할 때는 이 페이지의 날짜를 갱신합니다.</p>
+
+<h2>12. 준거법·관할 법원</h2>
+<p>이 약관은 일본 법률에 따라 해석됩니다. 이 사이트와 관련하여 분쟁이 생긴 경우에는 도쿄 지방법원을 제1심의 전속적 합의 관할 법원으로 합니다.</p>
+
+<h2>13. 약관의 언어</h2>
+<p>이 약관은 일본어로 작성되었으며, 일본어 약관을 정본으로 합니다. 다른 언어의 약관(이 페이지 포함)은 참고용 번역입니다. 일본어 약관과 번역의 내용이 다른 경우에는 일본어 약관이 우선합니다.</p>
 
 <p class="enacted-date">제정일: 2026년 12월 4일</p>
 """],
