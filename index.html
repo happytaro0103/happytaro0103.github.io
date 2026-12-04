@@ -44,12 +44,15 @@
         padding:calc(env(safe-area-inset-top) + 8px) 0 0; }
   a{ color:var(--link); }
   /* フッター: プライバシーポリシー・お問い合わせと言語の選択（各アプリの記事ページと同じ） */
-  footer{ flex-shrink:0; width:100%; margin-top:16px; border-top:1px solid var(--border); text-align:center; line-height:normal;
-          padding:8px calc(env(safe-area-inset-right) + 12px) max(16px, env(safe-area-inset-bottom)) calc(env(safe-area-inset-left) + 12px);
-          display:flex; flex-wrap:wrap; justify-content:center; align-items:center; column-gap:14px; row-gap:4px; }
+  /* 横幅・間隔もトレーナーと同じ: 画面の左右に 10px の余白（上の線が端まで届かない）、項目の間は 10px・区切り線の左右は 8px
+     （幅375px でも1行に収まるように詰めた値） */
+  footer{ flex-shrink:0; align-self:stretch; margin:16px calc(env(safe-area-inset-right) + 10px) 0 calc(env(safe-area-inset-left) + 10px);
+          border-top:1px solid var(--border); text-align:center; line-height:normal;
+          padding:8px 12px max(16px, env(safe-area-inset-bottom));
+          display:flex; flex-wrap:wrap; justify-content:center; align-items:center; column-gap:10px; row-gap:4px; }
   footer .footer-links{ display:flex; justify-content:center; align-items:center; flex-wrap:wrap; row-gap:4px; margin:0; font-size:0.75rem; }
   footer .footer-links a{ color:var(--muted); text-decoration:none; white-space:nowrap; }
-  footer .footer-links a:not(:first-child){ border-left:1px solid var(--border); padding-left:12px; margin-left:12px; }
+  footer .footer-links a:not(:first-child){ border-left:1px solid var(--border); padding-left:8px; margin-left:8px; }
   .lang-picker{ display:inline-flex; align-items:center; gap:5px; color:var(--muted); font-size:0.75rem; cursor:pointer; }
   .lang-picker select{ background:var(--surface); color:#fff; border:1px solid var(--border); border-radius:8px; padding:3px 6px; font-size:0.75rem; font-family:inherit; }
   .lang-picker select option{ color:#000; }
