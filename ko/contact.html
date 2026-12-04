@@ -2,7 +2,7 @@
 <html lang="ko">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
 <meta name="theme-color" content="#0a3d2e">
 <meta name="google-adsense-account" content="ca-pub-8958269603705149">
 <title>문의 | Game Learning Trainer</title>
@@ -36,6 +36,7 @@
         font-family:-apple-system,BlinkMacSystemFont,"Hiragino Sans","Hiragino Kaku Gothic ProN","Noto Sans JP","Segoe UI","Yu Gothic UI",Meiryo,sans-serif;
         padding:calc(env(safe-area-inset-top) + 8px) 0 0; }
   a{ color:var(--link); }
+  html, body, *{ touch-action:manipulation; }   /* ダブルタップでの拡大をしない（ピンチは PINCH_JS で止める。各アプリと同じ） */
   /* フッター: プライバシーポリシー・お問い合わせと言語の選択（各アプリの記事ページと同じ） */
   /* 横幅・間隔もトレーナーと同じ: 画面の左右に 10px の余白（上の線が端まで届かない）、項目の間は 10px・区切り線の左右は 8px
      （幅375px でも1行に収まるように詰めた値） */
@@ -112,5 +113,14 @@
   <p class="footer-links"><a href="./terms.html">약관·개인정보</a><a href="./contact.html" aria-current="page">문의</a></p>
   <label class="lang-picker" title="Language"><svg class="globe" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M2 12h20M12 2c2.8 2.9 4.2 6.2 4.2 10S14.8 19.1 12 22M12 2C9.2 4.9 7.8 8.2 7.8 12s1.4 7.1 4.2 10" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><select aria-label="Language / 言語" onchange="location.href=this.options[this.selectedIndex].dataset.href"><option value="ja" lang="ja" data-href="../contact.html">日本語</option><option value="en" lang="en" data-href="../en/contact.html">English</option><option value="zh-Hans" lang="zh-Hans" data-href="../zh-hans/contact.html">简体中文</option><option value="zh-Hant" lang="zh-Hant" data-href="../zh-hant/contact.html">繁體中文</option><option value="ko" lang="ko" data-href="../ko/contact.html" selected>한국어</option><option value="es" lang="es" data-href="../es/contact.html">Español</option></select></label>
 </footer>
+<script>
+/* 2本指・ダブルタップでの拡大の無効化（各アプリと同じ） */
+(function(){
+['gesturestart','gesturechange','gestureend'].forEach(function(t){document.addEventListener(t,function(e){e.preventDefault();},{passive:false});});
+document.addEventListener('touchmove',function(e){if(e.touches.length>1)e.preventDefault();},{passive:false});
+/* ダブルタップでの拡大の念のための対策: 素早い2回目のタップは普通のタップとして扱う */
+var lt=0,st=null;document.addEventListener('touchstart',function(e){st=e.touches.length===1?{x:e.touches[0].clientX,y:e.touches[0].clientY}:null;},{passive:true});
+document.addEventListener('touchend',function(e){var c=e.changedTouches[0];if(!st||!c||Math.abs(c.clientX-st.x)>=10||Math.abs(c.clientY-st.y)>=10)return;var n=Date.now();if(n-lt<350&&!e.target.closest('select,input,textarea')){e.preventDefault();var t=e.target.closest('button,a,summary,label');if(t)t.click();}lt=n;},{passive:false});})();
+</script>
 </body>
 </html>
