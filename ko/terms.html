@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="theme-color" content="#0a3d2e">
+<meta name="google-adsense-account" content="ca-pub-8958269603705149">
+<title>이용약관 | Game Learning Trainer</title>
+<meta name="description" content="Game Learning Trainer의 이용약관입니다. 학습·오락 목적의 사이트라는 점, 정보의 정확성, 손해에 대한 책임 등에 대해 설명합니다.">
+<link rel="canonical" href="https://happytaro0103.github.io/ko/terms.html">
+<link rel="alternate" hreflang="ja" href="https://happytaro0103.github.io/terms.html">
+<link rel="alternate" hreflang="en" href="https://happytaro0103.github.io/en/terms.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://happytaro0103.github.io/zh-hans/terms.html">
+<link rel="alternate" hreflang="zh-Hant" href="https://happytaro0103.github.io/zh-hant/terms.html">
+<link rel="alternate" hreflang="ko" href="https://happytaro0103.github.io/ko/terms.html">
+<link rel="alternate" hreflang="es" href="https://happytaro0103.github.io/es/terms.html">
+<link rel="alternate" hreflang="x-default" href="https://happytaro0103.github.io/terms.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Game Learning Trainer">
+<meta property="og:title" content="이용약관 | Game Learning Trainer">
+<meta property="og:description" content="Game Learning Trainer의 이용약관입니다. 학습·오락 목적의 사이트라는 점, 정보의 정확성, 손해에 대한 책임 등에 대해 설명합니다.">
+<meta property="og:url" content="https://happytaro0103.github.io/ko/terms.html">
+<meta property="og:image" content="https://happytaro0103.github.io/site-icon-512.png?v=3">
+<link rel="icon" href="/favicon.ico?v=3" sizes="48x48">
+<link rel="icon" type="image/png" href="/site-icon-192.png?v=3" sizes="192x192">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=3">
+<style>
+  :root{ --bg:#0a3d2e; --bg2:#072b20; --link:#8fd6b4; --surface:rgba(255,255,255,0.06); --border:rgba(255,255,255,0.12); --muted:rgba(255,255,255,0.66); }
+  *{ box-sizing:border-box; }
+  html{ -webkit-text-size-adjust:100%; text-size-adjust:100%; }
+  /* 画面の作りは各アプリのトレーナーと同じ: body を画面の四辺に固定し、中の欄だけをスクロールする。
+     html には高さ・スクロールの指定をしない（付けると Safari の下のバーの裏で背景のグラデーションが塗り直され、明るい緑の帯が出る） */
+  html, body{ margin:0; overscroll-behavior:none; }
+  body{ position:fixed; top:0; right:0; bottom:0; left:0; overflow:hidden; color:#fff; display:flex; flex-direction:column; align-items:center;
+        background:linear-gradient(180deg,var(--bg) 0%,var(--bg2) 100%) var(--bg); -webkit-font-smoothing:antialiased;
+        font-family:-apple-system,BlinkMacSystemFont,"Hiragino Sans","Hiragino Kaku Gothic ProN","Noto Sans JP","Segoe UI","Yu Gothic UI",Meiryo,sans-serif;
+        padding:calc(env(safe-area-inset-top) + 8px) 0 0; }
+  a{ color:var(--link); }
+  /* フッター: プライバシーポリシー・お問い合わせと言語の選択（各アプリの記事ページと同じ） */
+  /* 横幅・間隔もトレーナーと同じ: 画面の左右に 10px の余白（上の線が端まで届かない）、項目の間は 10px・区切り線の左右は 8px
+     （幅375px でも1行に収まるように詰めた値） */
+  footer{ flex-shrink:0; align-self:stretch; margin:16px calc(env(safe-area-inset-right) + 10px) 0 calc(env(safe-area-inset-left) + 10px);
+          border-top:1px solid var(--border); text-align:center; line-height:normal;
+          padding:8px 12px max(16px, env(safe-area-inset-bottom));
+          display:flex; flex-wrap:wrap; justify-content:center; align-items:center; column-gap:10px; row-gap:4px; }
+  footer .footer-links{ display:flex; justify-content:center; align-items:center; flex-wrap:wrap; row-gap:4px; margin:0; font-size:0.75rem; }
+  footer .footer-links a{ color:var(--muted); text-decoration:none; white-space:nowrap; }
+  footer .footer-links a:not(:first-child){ border-left:1px solid var(--border); padding-left:8px; margin-left:8px; }
+  .lang-picker{ display:inline-flex; align-items:center; gap:5px; color:var(--muted); font-size:0.75rem; cursor:pointer; }
+  .lang-picker select{ background:var(--surface); color:#fff; border:1px solid var(--border); border-radius:8px; padding:3px 6px; font-size:0.75rem; font-family:inherit; }
+  .lang-picker select option{ color:#000; }
+  select{ -webkit-tap-highlight-color:transparent; }
+  select:focus{ outline:none; }
+
+  /* ブラックジャック版の記事ページ（guide.css）と同じ大きさ・余白・にじみにそろえる（値は記事ページと同じ）。
+     ヘッダーとフッターは上下に残して、本文の欄だけをスクロールする */
+  body{ line-height:1.85;
+        padding:calc(env(safe-area-inset-top) + 8px) calc(env(safe-area-inset-right) + 10px) 0 calc(env(safe-area-inset-left) + 10px); }
+  /* 一番上のサイト名: 各アプリと同じ「ゲーム学習トレーナー / ページ名」。親ページへのリンクは普通の太さの緑・下線なし */
+  header{ flex-shrink:0; width:100%; max-width:720px; margin:0 auto 6px; text-align:center; text-wrap:balance;
+          font-size:clamp(0.85rem,2.2vw,1.15rem); line-height:normal; letter-spacing:0.02em; opacity:0.92; }
+  header .site-parent{ font-weight:400; text-decoration:none; }
+  /* 本文の欄: 上下の端では本文がだんだん消える（にじみ。記事ページと同じ 14px） */
+  .page-content{ flex:1; min-height:0; width:100%; overflow-y:auto; -webkit-overflow-scrolling:touch; overscroll-behavior:contain;
+                 padding:14px 6px;
+                 -webkit-mask-image:linear-gradient(180deg,transparent 0,#000 14px,#000 calc(100% - 14px),transparent 100%);
+                 mask-image:linear-gradient(180deg,transparent 0,#000 14px,#000 calc(100% - 14px),transparent 100%); }
+  /* 本文の枠: 記事ページと同じ薄い枠・角の丸み・内側の余白 */
+  main{ max-width:760px; margin:0 auto; background:var(--surface); border:1px solid var(--border); border-radius:20px;
+        padding:clamp(18px,5vw,36px); overflow-wrap:anywhere; }
+  h1{ font-size:clamp(1.2rem,4vw,1.6rem); line-height:1.4; margin:0 0 6px; }
+  h2{ font-size:clamp(1rem,3vw,1.2rem); margin:30px 0 10px; padding-bottom:4px; border-bottom:1px solid var(--border); }
+  p{ font-size:0.95rem; }
+  main a{ text-underline-offset:2px; }
+  .contact-box{ border-top:1px solid var(--border); padding-top:4px; margin-top:16px; }
+  .note, .enacted-date{ color:var(--muted); font-size:0.85rem; }
+  footer{ flex-shrink:0; margin:6px 0 0; }
+
+  .tabs{ flex-shrink:0; display:flex; width:100%; max-width:760px; margin:0 auto 2px; padding:3px; gap:3px;
+         background:var(--surface); border:1px solid var(--border); border-radius:999px; }
+  .tabs button{ flex:1; min-width:0; border:0; border-radius:999px; padding:7px 8px; background:transparent; color:var(--muted);
+                font:inherit; font-size:0.85rem; line-height:1.3; cursor:pointer; -webkit-tap-highlight-color:transparent; }
+  .tabs button[aria-selected="true"]{ background:rgba(255,255,255,0.14); color:#fff; font-weight:600; }
+  .tabs button:focus{ outline:none; }
+  .page-content.pager{ display:flex; overflow-x:auto; overflow-y:hidden; scroll-snap-type:x mandatory; scrollbar-width:none;
+                       padding:0; -webkit-mask-image:none; mask-image:none; }
+  .page-content.pager::-webkit-scrollbar{ display:none; }
+  .pager > section{ flex:0 0 100%; min-width:0; overflow-y:auto; -webkit-overflow-scrolling:touch; overscroll-behavior:contain;
+                    scroll-snap-align:start; scroll-snap-stop:always; padding:14px 6px;
+                    -webkit-mask-image:linear-gradient(180deg,transparent 0,#000 14px,#000 calc(100% - 14px),transparent 100%);
+                    mask-image:linear-gradient(180deg,transparent 0,#000 14px,#000 calc(100% - 14px),transparent 100%); }
+</style>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8958269603705149" crossorigin="anonymous"></script>
+</head>
+<body>
+<header><a class="site-parent" href="https://happytaro0103.github.io/ko/">Game Learning Trainer</a> / 약관·개인정보</header>
+<div class="tabs" role="tablist"><button type="button" role="tab" aria-selected="true" data-file="terms.html" data-title="이용약관 | Game Learning Trainer">이용약관</button><button type="button" role="tab" aria-selected="false" data-file="privacy-policy.html" data-title="개인정보 처리방침 | Game Learning Trainer">개인정보 처리방침</button></div>
+<div class="page-content pager">
+<section role="tabpanel" aria-label="이용약관"><main><article>
+<h1>이용약관</h1>
+<p>Game Learning Trainer(이 사이트에서 공개하는 트레이너와 글. 이하 「이 사이트」)를 이용하기 전에 다음 내용을 확인해 주세요. 이 사이트를 이용하면 이 약관에 동의한 것으로 간주합니다.</p>
+
+<h2>1. 학습·오락을 위한 사이트입니다</h2>
+<p>이 사이트는 카드 게임의 규칙과 확률을 배우기 위한, 학습·오락 목적의 정보 사이트입니다. 도박을 권장하지 않습니다. 이 사이트에서는 실제 돈을 걸 수 없습니다.</p>
+
+<h2>2. 승리나 이익을 보장하지 않습니다</h2>
+<p>이 사이트에서 소개하는 전략과 확률은 게임의 구조를 이해하기 위한 것입니다. 어떻게 플레이하더라도 승리나 이익을 보장하지 않습니다. 기본 전략대로 플레이해도 카지노가 유리하다는 점은 변하지 않습니다.</p>
+
+<h2>3. 정보의 정확성</h2>
+<p>이 사이트는 가능한 한 정확한 정보를 제공하도록 노력하지만, 정확성·완전성·최신성을 보장하지는 않습니다. 규칙과 배당은 카지노나 지역에 따라 다를 수 있습니다.</p>
+
+<h2>4. 손해</h2>
+<p>이 사이트의 이용 또는 이 사이트의 정보를 바탕으로 한 도박 등의 결과(금전적 손실 포함)에 대해 이 사이트의 운영자는 일절 책임을 지지 않습니다.</p>
+
+<h2>5. 법령 준수</h2>
+<p>도박에 관한 법률은 나라와 지역에 따라 다릅니다. 거주하는 나라나 지역의 법령을 따라 주세요. 일본에서는 법률로 허용된 것을 제외하고 도박이 금지되어 있습니다.</p>
+
+<h2>6. 도박에 빠졌다고 느껴질 때</h2>
+<p>도박에 빠져 있다고 느껴지면 혼자 고민하지 말고 가족이나 전문 상담 기관에 상담해 주세요.</p>
+
+<h2>7. 약관의 변경</h2>
+<p>이 약관의 내용은 필요에 따라 예고 없이 변경될 수 있습니다.</p>
+
+<p class="enacted-date">제정일: 2026년 12월 4일</p>
+</article></main></section>
+<section role="tabpanel" aria-label="개인정보 처리방침"><main><article>
+<h1>개인정보 처리방침</h1>
+<p>Game Learning Trainer(이 사이트에서 공개하는 트레이너와 글. 이하 「이 사이트」)는 이용자의 개인정보를 존중하며, 개인정보와 이용 정보를 적절히 보호하기 위해 노력합니다.</p>
+
+<h2>1. 수집하는 정보</h2>
+<p>이 사이트에 접속하면 IP 주소, 브라우저 정보, 쿠키 등의 정보가 광고 사업자 등에 의해 자동으로 수집될 수 있습니다.</p>
+<p>이 사이트에는 입력 양식이 없으며, 이름이나 이메일 주소 같은 개인정보를 이 사이트가 직접 수집하지 않습니다.</p>
+
+<h2>2. 이용 목적</h2>
+<p>수집한 정보는 이 사이트의 운영·개선, 문제 대응, 이용 현황 분석, 광고 최적화를 위해 이용합니다.</p>
+
+<h2>3. 쿠키</h2>
+<p>이 사이트는 편의성 향상, 이용 현황 파악, 광고 게재를 위해 쿠키를 사용할 수 있습니다. 쿠키는 이름, 주소, 이메일 주소, 전화번호 등 개인을 식별하는 정보를 직접 수집하지 않습니다.</p>
+<p>브라우저 설정에서 쿠키를 끌 수 있지만, 일부 기능을 이용하기 어려워질 수 있습니다.</p>
+
+<h2>4. 학습 데이터의 저장</h2>
+<p>각 트레이너의 성적, 복습 목록, 설정은 이용자의 기기(브라우저의 로컬 저장소)에만 저장되며, 이 사이트나 제3자의 서버로 전송되지 않습니다. 각 트레이너 설정 화면의 학습 기록 삭제·「설정 초기화」 또는 브라우저에서 이 사이트의 데이터를 삭제하여 지울 수 있습니다.</p>
+<p>오프라인에서도 이용할 수 있도록 Service Worker가 페이지와 디자인 파일을 기기에 일시적으로 저장합니다.</p>
+
+<h2>5. 광고</h2>
+<p>이 사이트는 제3자 광고 서비스(Google AdSense)를 이용하고 있거나 앞으로 이용할 수 있습니다.</p>
+<p>Google을 포함한 제3자 공급업체는 쿠키를 사용하여 이용자가 이 사이트나 다른 웹사이트를 이전에 방문한 기록을 바탕으로 광고를 게재합니다.</p>
+<p>Google은 광고 쿠키를 사용함으로써 Google과 파트너가 이 사이트 및 인터넷의 다른 사이트 방문 기록을 바탕으로 광고를 게재할 수 있습니다.</p>
+<p><a href="https://adssettings.google.com/" target="_blank" rel="noopener noreferrer">Google 광고 설정</a>에서 맞춤 광고를 해제할 수 있습니다. 또한 <a href="https://www.aboutads.info/" target="_blank" rel="noopener noreferrer">aboutads.info</a>에서 제3자 공급업체의 맞춤 광고용 쿠키를 해제할 수 있습니다.</p>
+<p>유럽 경제 지역, 영국, 스위스의 이용자에게는 법률에서 요구하는 경우 광고용 쿠키를 사용하기 전에 동의를 구합니다.</p>
+<p>Google이 광고에서 쿠키를 사용하는 방식은 <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener noreferrer">Google 광고 정책</a>을 참고하세요.</p>
+
+<h2>6. 분석 도구</h2>
+<p>이 사이트는 분석 도구를 이용할 수 있습니다. 분석 도구는 트래픽 데이터를 수집하기 위해 쿠키를 사용할 수 있습니다.</p>
+
+<h2>7. 면책 사항</h2>
+<p>면책 사항은 <a href="./terms.html" data-tab="0">이용약관</a>을 확인해 주세요.</p>
+
+<h2>8. 외부 링크</h2>
+<p>이 사이트에는 외부 사이트로 가는 링크가 포함될 수 있습니다. 링크된 사이트에서 제공하는 정보나 서비스에 대해서는 책임을 지지 않습니다.</p>
+
+<h2>9. 방침의 변경</h2>
+<p>이 방침은 법령의 변경이나 운영상의 필요에 따라 예고 없이 변경될 수 있습니다.</p>
+
+<h2>10. 문의</h2>
+<p>이 방침에 관한 문의는 <a href="./contact.html">문의 페이지</a>에 적힌 방법(GitHub Issues)으로 해 주세요. GitHub Issues에 올린 글은 공개되며, GitHub의 개인정보 처리방침에 따라 처리됩니다.</p>
+
+<p class="enacted-date">제정일: 2026년 7월 11일<br>최종 수정일: 2026년 12월 4일</p>
+</article></main></section>
+</div>
+<footer>
+  <p class="footer-links"><a href="./terms.html" aria-current="page">약관·개인정보</a><a href="./contact.html">문의</a></p>
+  <label class="lang-picker" title="Language"><svg class="globe" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M2 12h20M12 2c2.8 2.9 4.2 6.2 4.2 10S14.8 19.1 12 22M12 2C9.2 4.9 7.8 8.2 7.8 12s1.4 7.1 4.2 10" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><select aria-label="Language / 言語" onchange="location.href=this.options[this.selectedIndex].dataset.href"><option value="ja" lang="ja" data-href="../terms.html">日本語</option><option value="en" lang="en" data-href="../en/terms.html">English</option><option value="zh-Hans" lang="zh-Hans" data-href="../zh-hans/terms.html">简体中文</option><option value="zh-Hant" lang="zh-Hant" data-href="../zh-hant/terms.html">繁體中文</option><option value="ko" lang="ko" data-href="../ko/terms.html" selected>한국어</option><option value="es" lang="es" data-href="../es/terms.html">Español</option></select></label>
+</footer>
+<script>
+(function(){
+  var pager = document.querySelector('.pager'), tabs = [].slice.call(document.querySelectorAll('.tabs button')), cur = 0;
+  function show(i){
+    cur = i;
+    tabs.forEach(function(t, j){ t.setAttribute('aria-selected', j === i ? 'true' : 'false'); });
+    var f = tabs[i].dataset.file;
+    try { history.replaceState(null, '', './' + f); } catch(e) {}
+    document.title = tabs[i].dataset.title;
+    document.querySelectorAll('.lang-picker option').forEach(function(o){ o.dataset.href = o.dataset.href.replace(/[^/]*$/, f); });
+  }
+  pager.scrollLeft = pager.clientWidth * cur;
+  tabs.forEach(function(t, i){ t.addEventListener('click', function(){ pager.scrollTo({ left: pager.clientWidth * i, behavior: 'smooth' }); show(i); }); });
+  document.querySelectorAll('a[data-tab]').forEach(function(a){ a.addEventListener('click', function(e){ e.preventDefault(); tabs[+a.dataset.tab].click(); }); });
+  pager.addEventListener('scroll', function(){ var i = Math.round(pager.scrollLeft / pager.clientWidth); if(i !== cur) show(i); }, { passive: true });
+  addEventListener('resize', function(){ pager.scrollLeft = pager.clientWidth * cur; });
+})();
+</script>
+</body>
+</html>

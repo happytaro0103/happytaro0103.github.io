@@ -1,7 +1,8 @@
-"""親ページのトップページと、共通のプライバシーポリシー・お問い合わせ（どれも6言語）、親ページのサイトマップを作る。
+"""親ページのトップページと、共通の規約・プライバシー（利用規約とプライバシーポリシーを切りかえる1つのページ）・お問い合わせ（どれも6言語）、親ページのサイトマップを作る。
 使い方: python3 tools/build_site.py（リポジトリのどこからでも実行可）
 文言は tools/legal_content.py を直す（HTML を手で直さない）。簡体字中国語は繁体字から tools/t2s.py で作る。
-ブラックジャック版・バカラ版のフッターの「プライバシーポリシー」「お問い合わせ」は、ここで作るページを指す。
+ブラックジャック版・バカラ版のフッターの「規約・プライバシー」「お問い合わせ」は、ここで作るページを指す。
+規約・プライバシーは terms.html（利用規約が先に出る）と privacy-policy.html（プライバシーポリシーが先に出る）の2つのアドレスで同じページを作る。
 フッター（リンクと言語の選択）は、ブラックジャック版・バカラ版の記事ページと同じ形にする。
 """
 import os, sys, html
@@ -9,20 +10,23 @@ sys.dont_write_bytecode = True
 NS = os.path.dirname(os.path.abspath(__file__))
 REPO = os.path.dirname(NS)
 sys.path.insert(0, NS)
-from legal_content import C, HOME
+from legal_content import C, HOME, TERMS
 from t2s import to_hans
 
 BASE = "https://happytaro0103.github.io/"
-PAGES = ["privacy-policy.html", "contact.html"]
+PAGES = ["terms.html", "contact.html"]            # フッターのリンク先
+POLICY = ["terms.html", "privacy-policy.html"]     # 規約・プライバシーのページの面の並び（上の切りかえの順）
 ICON_V = "3"   # ロゴ・アイコンの画像を差し替えたら上げる（同じ名前の画像を Safari が覚えたまま使うため）
 ORDER = ["ja", "en", "zh-Hans", "zh-Hant", "ko", "es"]   # 言語の並び（ブラックジャック版・バカラ版と同じ）
 LANG = {
-    "ja": dict(dir="", name="日本語", site="ゲーム学習トレーナー", foot=("プライバシーポリシー", "お問い合わせ")),
-    "en": dict(dir="en/", name="English", site="Game Learning Trainer", foot=("Privacy policy", "Contact")),
-    "es": dict(dir="es/", name="Español", site="Game Learning Trainer", foot=("Política de privacidad", "Contacto")),
-    "zh-Hant": dict(dir="zh-hant/", name="繁體中文", site="Game Learning Trainer", foot=("隱私權政策", "聯絡我們")),
-    "ko": dict(dir="ko/", name="한국어", site="Game Learning Trainer", foot=("개인정보 처리방침", "문의")),
+    "ja": dict(dir="", name="日本語", site="ゲーム学習トレーナー", foot=("規約・プライバシー", "お問い合わせ")),
+    "en": dict(dir="en/", name="English", site="Game Learning Trainer", foot=("Terms & Privacy", "Contact")),
+    "es": dict(dir="es/", name="Español", site="Game Learning Trainer", foot=("Términos y privacidad", "Contacto")),
+    "zh-Hant": dict(dir="zh-hant/", name="繁體中文", site="Game Learning Trainer", foot=("條款與隱私", "聯絡我們")),
+    "ko": dict(dir="ko/", name="한국어", site="Game Learning Trainer", foot=("약관·개인정보", "문의")),
 }
+for _l in TERMS:
+    C[_l]["terms.html"] = TERMS[_l]
 LANG["zh-Hans"] = dict(LANG["zh-Hant"], dir="zh-hans/", name="简体中文", foot=tuple(to_hans(x) for x in LANG["zh-Hant"]["foot"]))
 C["zh-Hans"] = {fn: [to_hans(x) for x in v] for fn, v in C["zh-Hant"].items()}
 HOME["zh-Hans"] = {k: (to_hans(v) if isinstance(v, str) else [[to_hans(a), to_hans(b)] for a, b in v]) for k, v in HOME["zh-Hant"].items()}
@@ -113,6 +117,24 @@ CSS_LEGAL = """
   footer{ flex-shrink:0; margin:6px 0 0; }
 """
 
+# 規約・プライバシー: 上の切りかえ（タップ・横のスワイプ）で、利用規約とプライバシーポリシーをめくる。
+# 面ごとに縦にスクロールし、上下のにじみ・本文の枠は CSS_LEGAL と同じ
+CSS_TABS = """
+  .tabs{ flex-shrink:0; display:flex; width:100%; max-width:760px; margin:0 auto 2px; padding:3px; gap:3px;
+         background:var(--surface); border:1px solid var(--border); border-radius:999px; }
+  .tabs button{ flex:1; min-width:0; border:0; border-radius:999px; padding:7px 8px; background:transparent; color:var(--muted);
+                font:inherit; font-size:0.85rem; line-height:1.3; cursor:pointer; -webkit-tap-highlight-color:transparent; }
+  .tabs button[aria-selected="true"]{ background:rgba(255,255,255,0.14); color:#fff; font-weight:600; }
+  .tabs button:focus{ outline:none; }
+  .page-content.pager{ display:flex; overflow-x:auto; overflow-y:hidden; scroll-snap-type:x mandatory; scrollbar-width:none;
+                       padding:0; -webkit-mask-image:none; mask-image:none; }
+  .page-content.pager::-webkit-scrollbar{ display:none; }
+  .pager > section{ flex:0 0 100%; min-width:0; overflow-y:auto; -webkit-overflow-scrolling:touch; overscroll-behavior:contain;
+                    scroll-snap-align:start; scroll-snap-stop:always; padding:14px 6px;
+                    -webkit-mask-image:linear-gradient(180deg,transparent 0,#000 14px,#000 calc(100% - 14px),transparent 100%);
+                    mask-image:linear-gradient(180deg,transparent 0,#000 14px,#000 calc(100% - 14px),transparent 100%); }
+"""
+
 
 def head_common(lang, url, title, desc, alts):
     L = LANG[lang]
@@ -141,10 +163,11 @@ def alternates(fn):
 
 
 def footer(lang, fn):
-    """フッター: プライバシーポリシー｜お問い合わせ と 言語の選択。fn は今のページ（トップページは ""）"""
+    """フッター: 規約・プライバシー｜お問い合わせ と 言語の選択。fn は今のページ（トップページは ""）"""
     L = LANG[lang]
     up = "./" if L["dir"] == "" else "../"
-    links = "".join(f'<a href="./{p}"{" aria-current=\"page\"" if p == fn else ""}>{L["foot"][i]}</a>' for i, p in enumerate(PAGES))
+    cur = "terms.html" if fn in POLICY else fn
+    links = "".join(f'<a href="./{p}"{" aria-current=\"page\"" if p == cur else ""}>{L["foot"][i]}</a>' for i, p in enumerate(PAGES))
     opts = "".join(f'<option value="{l}" lang="{l}" data-href="{up + LANG[l]["dir"] + fn}"{" selected" if l == lang else ""}>{LANG[l]["name"]}</option>' for l in ORDER)
     return f'''<footer>
   <p class="footer-links">{links}</p>
@@ -207,6 +230,51 @@ def home(lang):
 '''
 
 
+def policies(lang, fn):
+    """規約・プライバシーのページ。fn（terms.html / privacy-policy.html）の面を開いた状態で表示する。
+    めくると、アドレス・タブの名前・言語の選択の行き先も、その面のものに書きかえる"""
+    L = LANG[lang]
+    idx = POLICY.index(fn)
+    title, desc, _ = C[lang][fn]
+    url = BASE + L["dir"] + fn
+    tabs = "".join(f'<button type="button" role="tab" aria-selected="{"true" if i == idx else "false"}" data-file="{p}" data-title="{html.escape(C[lang][p][0] + " | " + L["site"], quote=True)}">{C[lang][p][0]}</button>' for i, p in enumerate(POLICY))
+    secs = "".join(f'<section role="tabpanel" aria-label="{C[lang][p][0]}"><main><article>\n<h1>{C[lang][p][0]}</h1>\n{C[lang][p][2].strip()}\n</article></main></section>\n' for p in POLICY)
+    return f'''<!DOCTYPE html>
+<html lang="{lang}">
+<head>
+{head_common(lang, url, f"{title} | {L['site']}", desc, alternates(fn))}
+<style>{CSS_COMMON}{CSS_LEGAL}{CSS_TABS}</style>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8958269603705149" crossorigin="anonymous"></script>
+</head>
+<body>
+<header><a class="site-parent" href="{BASE + L["dir"]}">{L["site"]}</a> / {L["foot"][0]}</header>
+<div class="tabs" role="tablist">{tabs}</div>
+<div class="page-content pager">
+{secs}</div>
+{footer(lang, fn)}
+<script>
+(function(){{
+  var pager = document.querySelector('.pager'), tabs = [].slice.call(document.querySelectorAll('.tabs button')), cur = {idx};
+  function show(i){{
+    cur = i;
+    tabs.forEach(function(t, j){{ t.setAttribute('aria-selected', j === i ? 'true' : 'false'); }});
+    var f = tabs[i].dataset.file;
+    try {{ history.replaceState(null, '', './' + f); }} catch(e) {{}}
+    document.title = tabs[i].dataset.title;
+    document.querySelectorAll('.lang-picker option').forEach(function(o){{ o.dataset.href = o.dataset.href.replace(/[^/]*$/, f); }});
+  }}
+  pager.scrollLeft = pager.clientWidth * cur;
+  tabs.forEach(function(t, i){{ t.addEventListener('click', function(){{ pager.scrollTo({{ left: pager.clientWidth * i, behavior: 'smooth' }}); show(i); }}); }});
+  document.querySelectorAll('a[data-tab]').forEach(function(a){{ a.addEventListener('click', function(e){{ e.preventDefault(); tabs[+a.dataset.tab].click(); }}); }});
+  pager.addEventListener('scroll', function(){{ var i = Math.round(pager.scrollLeft / pager.clientWidth); if(i !== cur) show(i); }}, {{ passive: true }});
+  addEventListener('resize', function(){{ pager.scrollLeft = pager.clientWidth * cur; }});
+}})();
+</script>
+</body>
+</html>
+'''
+
+
 def legal(lang, fn):
     L = LANG[lang]
     title, desc, body = C[lang][fn]
@@ -238,14 +306,16 @@ for lang in ORDER:
     d = os.path.join(REPO, LANG[lang]["dir"])
     os.makedirs(d, exist_ok=True)
     open(os.path.join(d, "index.html"), "w", encoding="utf-8").write(home(lang))
-    for fn in PAGES:
-        open(os.path.join(d, fn), "w", encoding="utf-8").write(legal(lang, fn))
+    for fn in POLICY:
+        open(os.path.join(d, fn), "w", encoding="utf-8").write(policies(lang, fn))
+    open(os.path.join(d, "contact.html"), "w", encoding="utf-8").write(legal(lang, "contact.html"))
 
 # 親ページのサイトマップ（トップページと共通のページ）。sitemap.xml（目次）から読まれる
-urls = [BASE + LANG[l]["dir"] + fn for fn in [""] + PAGES for l in ORDER]
+SITEMAP = ["", "terms.html", "privacy-policy.html", "contact.html"]
+urls = [BASE + LANG[l]["dir"] + fn for fn in SITEMAP for l in ORDER]
 with open(os.path.join(REPO, "sitemap-site.xml"), "w", encoding="utf-8") as f:
     f.write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n')
     for u in urls:
         f.write(f"  <url><loc>{u}</loc></url>\n")
     f.write("</urlset>\n")
-print(f"{len(ORDER) * (len(PAGES) + 1)} ページと sitemap-site.xml を作りました")
+print(f"{len(ORDER) * len(SITEMAP)} ページと sitemap-site.xml を作りました")
