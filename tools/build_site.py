@@ -88,25 +88,29 @@ CSS_HOME = """
 
 # プライバシーポリシー・お問い合わせ
 CSS_LEGAL = """
-  /* ヘッダーとフッターは上下に残して本文だけをスクロールする（ブラックジャック版の記事ページと同じ作り） */
-  body{ line-height:1.8; padding-top:calc(env(safe-area-inset-top) + 24px); }
-  header, main{ width:100%; max-width:640px; padding:0 calc(env(safe-area-inset-right) + 16px) 0 calc(env(safe-area-inset-left) + 16px); }
-  header{ flex-shrink:0; }
+  /* ブラックジャック版の記事ページ（guide.css）と同じ大きさ・余白・にじみにそろえる（値は記事ページと同じ）。
+     ヘッダーとフッターは上下に残して、本文の欄だけをスクロールする */
+  body{ line-height:1.85;
+        padding:calc(env(safe-area-inset-top) + 8px) calc(env(safe-area-inset-right) + 10px) 0 calc(env(safe-area-inset-left) + 10px); }
+  /* 一番上のサイト名: 各アプリと同じ「ゲーム学習トレーナー / ページ名」。親ページへのリンクは普通の太さの緑・下線なし */
+  header{ flex-shrink:0; width:100%; max-width:720px; margin:0 auto 6px; text-align:center; text-wrap:balance;
+          font-size:clamp(0.85rem,2.2vw,1.15rem); line-height:normal; letter-spacing:0.02em; opacity:0.92; }
+  header .site-parent{ font-weight:400; text-decoration:none; }
   /* 本文の欄: 上下の端では本文がだんだん消える（にじみ。記事ページと同じ 14px） */
   .page-content{ flex:1; min-height:0; width:100%; overflow-y:auto; -webkit-overflow-scrolling:touch; overscroll-behavior:contain;
-                 display:flex; flex-direction:column; align-items:center; padding:10px 0 14px;
+                 padding:14px 6px;
                  -webkit-mask-image:linear-gradient(180deg,transparent 0,#000 14px,#000 calc(100% - 14px),transparent 100%);
                  mask-image:linear-gradient(180deg,transparent 0,#000 14px,#000 calc(100% - 14px),transparent 100%); }
-  footer{ flex-shrink:0; }
-  /* 一番上のサイト名: 各アプリと同じ「ゲーム学習トレーナー / ページ名」。親ページへのリンクは普通の太さの緑・下線なし */
-  header{ text-align:center; font-size:min(0.85rem, 3.9vw); letter-spacing:0.02em; margin-bottom:2px; text-wrap:balance; }
-  header .site-parent{ font-weight:400; text-decoration:none; }
-  h1{ font-size:1.25rem; margin:0 0 16px; }
-  h2{ font-size:1rem; margin:24px 0 8px; }
-  p{ margin:0 0 12px; font-size:0.95rem; }
+  /* 本文の枠: 記事ページと同じ薄い枠・角の丸み・内側の余白 */
+  main{ max-width:760px; margin:0 auto; background:var(--surface); border:1px solid var(--border); border-radius:20px;
+        padding:clamp(18px,5vw,36px); overflow-wrap:anywhere; }
+  h1{ font-size:clamp(1.2rem,4vw,1.6rem); line-height:1.4; margin:0 0 6px; }
+  h2{ font-size:clamp(1rem,3vw,1.2rem); margin:30px 0 10px; padding-bottom:4px; border-bottom:1px solid var(--border); }
+  p{ font-size:0.95rem; }
+  main a{ text-underline-offset:2px; }
   .contact-box{ border-top:1px solid var(--border); padding-top:4px; margin-top:16px; }
   .note, .enacted-date{ color:var(--muted); font-size:0.85rem; }
-  footer{ margin-top:0; }
+  footer{ flex-shrink:0; margin:6px 0 0; }
 """
 
 
