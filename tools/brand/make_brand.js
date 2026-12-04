@@ -7,7 +7,7 @@
 //   {頭}icon-512.png・{頭}icon-192.png … ホーム画面に追加したとき（PWA）。緑の背景に記号（幅の84%）
 //   apple-touch-icon.png（180）        … iPhone のホーム画面
 //   favicon.ico（16・32・48）           … ブラウザのタブ・Google 検索。余白をほぼなくす（記号が幅の94〜96%）
-//   ロゴ（既定 icon-menu.png、480×480）… メニューの上のロゴ。背景は透明、記号＋文字＋金の線とひし形
+//   ロゴ（既定 icon-menu.png、480×480）… メニューの上のロゴ。背景は透明、記号＋文字（飾りの線は付けない）
 // 記号は symbol.png（白・背景透明）、文字の書体は Playfair Display 600（SIL Open Font License、OFL.txt）。
 // 必要なもの: Playwright（クラウドの作業環境には最初から入っている）。
 const { chromium } = require('playwright');
@@ -67,17 +67,16 @@ function ico(pngs){
   w('apple-touch-icon.png', await icon(page, 180, 0.84));
   w('favicon.ico', ico([[16, await icon(page, 16, 0.96)], [32, await icon(page, 32, 0.94)], [48, await icon(page, 48, 0.94)]]));
 
-  // ロゴ: 320×320 の枠に、記号（幅196）・文字・金の線とひし形を縦に並べ、1.5倍（480×480）で書き出す
+  // ロゴ: 320×320 の枠に、記号（幅214）と文字を縦に並べ、1.5倍（480×480）で書き出す
   const esc = s => s.replace(/[&<>"]/g, c => ({ '&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;' }[c]));
   await page.setContent(`<style>@font-face{font-family:L;src:url(${FONT})}
 html,body{margin:0;background:transparent}
 .w{width:320px;height:320px;display:flex;flex-direction:column;align-items:center;justify-content:center}
-img{width:196px;height:auto;display:block}
-.t{font-family:L;color:#f4f1e8;font-size:46px;line-height:1;letter-spacing:0.04em;padding-left:0.04em;margin-top:18px;white-space:nowrap}
-svg{display:block;margin-top:12px}</style>
+img{width:214px;height:auto;display:block}
+.t{font-family:L;color:#f4f1e8;font-size:50px;line-height:1;letter-spacing:0.04em;padding-left:0.04em;margin-top:18px;white-space:nowrap}
+</style>
 <div class="w"><img src="${SYM}"><div class="t">${esc(word)}</div>
-<svg width="230" height="14" viewBox="0 0 230 14"><defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#e8c766" stop-opacity="0"/><stop offset=".5" stop-color="#e8c766"/><stop offset="1" stop-color="#e8c766" stop-opacity="0"/></linearGradient></defs>
-<rect x="0" y="6" width="104" height="2" fill="url(#g)"/><rect x="126" y="6" width="104" height="2" fill="url(#g)"/><path d="M115 0 L121 7 L115 14 L109 7 Z" fill="#e8c766"/></svg></div>`);
+</div>`);
   await page.evaluate(() => document.fonts.ready);
   const tw = await page.evaluate(() => document.querySelector('.t').getBoundingClientRect().width);
   if(tw > 300) console.warn('注意: 文字が長く、ロゴの幅（300）を超えています（' + Math.round(tw) + '）。短い言葉にしてください');
