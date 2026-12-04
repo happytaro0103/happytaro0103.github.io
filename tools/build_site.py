@@ -35,14 +35,17 @@ GLOBE = ('<svg class="globe" viewBox="0 0 24 24" width="16" height="16" aria-hid
 CSS_COMMON = """
   :root{ --bg:#0a3d2e; --bg2:#072b20; --link:#8fd6b4; --surface:rgba(255,255,255,0.06); --border:rgba(255,255,255,0.12); --muted:rgba(255,255,255,0.66); }
   *{ box-sizing:border-box; }
-  html{ -webkit-text-size-adjust:100%; text-size-adjust:100%; min-height:100%; }
-  body{ margin:0; min-height:100vh; min-height:100dvh; color:#fff; display:flex; flex-direction:column; align-items:center;
+  html{ -webkit-text-size-adjust:100%; text-size-adjust:100%; }
+  /* 画面の作りは各アプリのトレーナーと同じ: body を画面の四辺に固定し、中の欄だけをスクロールする。
+     html には高さ・スクロールの指定をしない（付けると Safari の下のバーの裏で背景のグラデーションが塗り直され、明るい緑の帯が出る） */
+  html, body{ margin:0; overscroll-behavior:none; }
+  body{ position:fixed; top:0; right:0; bottom:0; left:0; overflow:hidden; color:#fff; display:flex; flex-direction:column; align-items:center;
         background:linear-gradient(180deg,var(--bg) 0%,var(--bg2) 100%) var(--bg); -webkit-font-smoothing:antialiased;
         font-family:-apple-system,BlinkMacSystemFont,"Hiragino Sans","Hiragino Kaku Gothic ProN","Noto Sans JP","Segoe UI","Yu Gothic UI",Meiryo,sans-serif;
         padding:calc(env(safe-area-inset-top) + 8px) 0 0; }
   a{ color:var(--link); }
   /* フッター: プライバシーポリシー・お問い合わせと言語の選択（各アプリの記事ページと同じ） */
-  footer{ width:100%; margin-top:16px; border-top:1px solid var(--border); text-align:center; line-height:normal;
+  footer{ flex-shrink:0; width:100%; margin-top:16px; border-top:1px solid var(--border); text-align:center; line-height:normal;
           padding:8px calc(env(safe-area-inset-right) + 12px) max(16px, env(safe-area-inset-bottom)) calc(env(safe-area-inset-left) + 12px);
           display:flex; flex-wrap:wrap; justify-content:center; align-items:center; column-gap:14px; row-gap:4px; }
   footer .footer-links{ display:flex; justify-content:center; align-items:center; flex-wrap:wrap; row-gap:4px; margin:0; font-size:0.75rem; }
@@ -59,7 +62,9 @@ CSS_COMMON = """
 CSS_HOME = """
   body{ line-height:1.6; }
   h1{ font-size:clamp(0.85rem,2.2vw,1.15rem); font-weight:600; letter-spacing:0.02em; opacity:0.92; margin:0 0 6px; text-align:center; }
-  .wrap{ width:100%; max-width:560px; flex:1; display:flex; flex-direction:column; align-items:center;
+  h1{ flex-shrink:0; }
+  /* ロゴ・アプリの一覧・注意書きの欄。画面に収まらないときは、この欄だけがスクロールする */
+  .wrap{ width:100%; max-width:560px; flex:1; min-height:0; overflow-y:auto; -webkit-overflow-scrolling:touch; overscroll-behavior:contain; display:flex; flex-direction:column; align-items:center;
          padding:0 calc(env(safe-area-inset-right) + 10px) 0 calc(env(safe-area-inset-left) + 10px); }
   .site-logo{ width:clamp(120px,38vw,180px); height:clamp(120px,38vw,180px); margin:8px 0 14px; }
   /* アプリの一覧: 解説ガイドの目次と同じ見た目（枠の中に、緑の題名・灰色の説明・右に›・区切り線） */
@@ -80,11 +85,8 @@ CSS_HOME = """
 
 # プライバシーポリシー・お問い合わせ
 CSS_LEGAL = """
-  /* 画面の高さに固定し、ヘッダーとフッターは上下に残して本文だけをスクロールする（ブラックジャック版の記事ページと同じ作り）。
-     背景のグラデーションも画面の高さに合わせて塗られるので、各アプリのメニューと同じ色に見える。
-     固定は body だけで行い、html には高さ・スクロールの指定をしない（付けると Safari の下のバーの裏に明るい緑の帯が出る） */
-  html, body{ overscroll-behavior:none; }
-  body{ position:fixed; top:0; right:0; bottom:0; left:0; min-height:0; overflow:hidden; line-height:1.8; padding-top:calc(env(safe-area-inset-top) + 24px); }
+  /* ヘッダーとフッターは上下に残して本文だけをスクロールする（ブラックジャック版の記事ページと同じ作り） */
+  body{ line-height:1.8; padding-top:calc(env(safe-area-inset-top) + 24px); }
   header, main{ width:100%; max-width:640px; padding:0 calc(env(safe-area-inset-right) + 16px) 0 calc(env(safe-area-inset-left) + 16px); }
   header{ flex-shrink:0; }
   /* 本文の欄: 上下の端では本文がだんだん消える（にじみ。記事ページと同じ 14px） */
