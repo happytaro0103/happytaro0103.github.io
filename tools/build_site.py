@@ -1,0 +1,229 @@
+"""親ページのトップページと、共通のプライバシーポリシー・お問い合わせ（どれも6言語）、親ページのサイトマップを作る。
+使い方: python3 tools/build_site.py（リポジトリのどこからでも実行可）
+文言は tools/legal_content.py を直す（HTML を手で直さない）。簡体字中国語は繁体字から tools/t2s.py で作る。
+ブラックジャック版・バカラ版のフッターの「プライバシーポリシー」「お問い合わせ」は、ここで作るページを指す。
+フッター（リンクと言語の選択）は、ブラックジャック版・バカラ版の記事ページと同じ形にする。
+"""
+import os, sys, html
+sys.dont_write_bytecode = True
+NS = os.path.dirname(os.path.abspath(__file__))
+REPO = os.path.dirname(NS)
+sys.path.insert(0, NS)
+from legal_content import C, HOME
+from t2s import to_hans
+
+BASE = "https://happytaro0103.github.io/"
+PAGES = ["privacy-policy.html", "contact.html"]
+ICON_V = "3"   # ロゴ・アイコンの画像を差し替えたら上げる（同じ名前の画像を Safari が覚えたまま使うため）
+ORDER = ["ja", "en", "zh-Hans", "zh-Hant", "ko", "es"]   # 言語の並び（ブラックジャック版・バカラ版と同じ）
+LANG = {
+    "ja": dict(dir="", name="日本語", site="ゲーム学習トレーナー", foot=("プライバシーポリシー", "お問い合わせ")),
+    "en": dict(dir="en/", name="English", site="Game Learning Trainer", foot=("Privacy policy", "Contact")),
+    "es": dict(dir="es/", name="Español", site="Game Learning Trainer", foot=("Política de privacidad", "Contacto")),
+    "zh-Hant": dict(dir="zh-hant/", name="繁體中文", site="Game Learning Trainer", foot=("隱私權政策", "聯絡我們")),
+    "ko": dict(dir="ko/", name="한국어", site="Game Learning Trainer", foot=("개인정보 처리방침", "문의")),
+}
+LANG["zh-Hans"] = dict(LANG["zh-Hant"], dir="zh-hans/", name="简体中文", foot=tuple(to_hans(x) for x in LANG["zh-Hant"]["foot"]))
+C["zh-Hans"] = {fn: [to_hans(x) for x in v] for fn, v in C["zh-Hant"].items()}
+HOME["zh-Hans"] = {k: (to_hans(v) if isinstance(v, str) else [[to_hans(a), to_hans(b)] for a, b in v]) for k, v in HOME["zh-Hant"].items()}
+APPS = ["https://happytaro0103.github.io/blackjack-trainer/", "https://happytaro0103.github.io/baccarat-trainer/"]
+
+GLOBE = ('<svg class="globe" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="1.8"/>'
+         '<path d="M2 12h20M12 2c2.8 2.9 4.2 6.2 4.2 10S14.8 19.1 12 22M12 2C9.2 4.9 7.8 8.2 7.8 12s1.4 7.1 4.2 10" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>')
+
+# どのページにも共通の部分（色・フッター）。フッターはブラックジャック版の記事ページ（guide.css）と同じ見た目
+CSS_COMMON = """
+  :root{ --bg:#0a3d2e; --bg2:#072b20; --link:#8fd6b4; --surface:rgba(255,255,255,0.06); --border:rgba(255,255,255,0.12); --muted:rgba(255,255,255,0.66); }
+  *{ box-sizing:border-box; }
+  html{ -webkit-text-size-adjust:100%; text-size-adjust:100%; min-height:100%; }
+  body{ margin:0; min-height:100vh; min-height:100dvh; color:#fff; display:flex; flex-direction:column; align-items:center;
+        background:linear-gradient(180deg,var(--bg) 0%,var(--bg2) 100%) var(--bg); -webkit-font-smoothing:antialiased;
+        font-family:-apple-system,BlinkMacSystemFont,"Hiragino Sans","Hiragino Kaku Gothic ProN","Noto Sans JP","Segoe UI","Yu Gothic UI",Meiryo,sans-serif;
+        padding:calc(env(safe-area-inset-top) + 8px) 0 0; }
+  a{ color:var(--link); }
+  /* フッター: プライバシーポリシー・お問い合わせと言語の選択（各アプリの記事ページと同じ） */
+  footer{ width:100%; margin-top:16px; border-top:1px solid var(--border); text-align:center; line-height:normal;
+          padding:8px calc(env(safe-area-inset-right) + 12px) max(16px, env(safe-area-inset-bottom)) calc(env(safe-area-inset-left) + 12px);
+          display:flex; flex-wrap:wrap; justify-content:center; align-items:center; column-gap:14px; row-gap:4px; }
+  footer .footer-links{ display:flex; justify-content:center; align-items:center; flex-wrap:wrap; row-gap:4px; margin:0; font-size:0.75rem; }
+  footer .footer-links a{ color:var(--muted); text-decoration:none; white-space:nowrap; }
+  footer .footer-links a:not(:first-child){ border-left:1px solid var(--border); padding-left:12px; margin-left:12px; }
+  .lang-picker{ display:inline-flex; align-items:center; gap:5px; color:var(--muted); font-size:0.75rem; cursor:pointer; }
+  .lang-picker select{ background:var(--surface); color:#fff; border:1px solid var(--border); border-radius:8px; padding:3px 6px; font-size:0.75rem; font-family:inherit; }
+  .lang-picker select option{ color:#000; }
+  select{ -webkit-tap-highlight-color:transparent; }
+  select:focus{ outline:none; }
+"""
+
+# トップページ: 上から サイト名・GAMES ロゴ・アプリの一覧・注意書き・フッター（各アプリのメニューと解説ガイドの目次にそろえる）
+CSS_HOME = """
+  body{ line-height:1.6; }
+  h1{ font-size:clamp(0.85rem,2.2vw,1.15rem); font-weight:600; letter-spacing:0.02em; opacity:0.92; margin:0 0 6px; text-align:center; }
+  .wrap{ width:100%; max-width:560px; flex:1; display:flex; flex-direction:column; align-items:center;
+         padding:0 calc(env(safe-area-inset-right) + 10px) 0 calc(env(safe-area-inset-left) + 10px); }
+  .site-logo{ width:clamp(120px,38vw,180px); height:clamp(120px,38vw,180px); margin:8px 0 14px; }
+  /* アプリの一覧: 解説ガイドの目次と同じ見た目（枠の中に、緑の題名・灰色の説明・右に›・区切り線） */
+  main{ width:100%; background:var(--surface); border:1px solid var(--border); border-radius:20px; padding:6px 18px; }
+  ul.apps{ list-style:none; margin:0; padding:0; }
+  ul.apps li + li{ border-top:1px solid var(--border); }
+  ul.apps a{ display:flex; align-items:center; gap:12px; padding:14px 2px; text-decoration:none; color:#fff; }
+  ul.apps a::after{ content:"›"; margin-left:auto; padding-left:8px; color:var(--link); font-size:1.4em; line-height:1; flex-shrink:0; }
+  ul.apps .t{ display:block; color:var(--link); line-height:1.5; }
+  ul.apps .d{ display:block; color:var(--muted); font-size:0.85rem; line-height:1.6; text-wrap:pretty; }
+  /* 日本語・中国語は言葉の切れ目（<wbr>）でだけ改行する */
+  :lang(ja) ul.apps .d, :lang(zh) ul.apps .d, :lang(ja) .disclaimer, :lang(zh) .disclaimer{ word-break:keep-all; overflow-wrap:anywhere; }
+  .disclaimer{ font-size:0.75rem; text-align:center; opacity:0.5; margin:14px 0 0; text-wrap:balance; }
+  /* 高さの低い画面ではロゴを小さくして、1画面に収める（アプリのメニューと同じ） */
+  @media (max-height:700px){ .site-logo{ width:96px; height:96px; margin:4px 0 10px; } }
+  @media (max-height:450px){ .site-logo{ width:64px; height:64px; margin:0 0 6px; } }
+"""
+
+# プライバシーポリシー・お問い合わせ
+CSS_LEGAL = """
+  body{ line-height:1.8; padding-top:calc(env(safe-area-inset-top) + 24px); }
+  header, main{ width:100%; max-width:640px; padding:0 calc(env(safe-area-inset-right) + 16px) 0 calc(env(safe-area-inset-left) + 16px); }
+  main{ flex:1; }
+  /* 一番上のサイト名: 各アプリと同じ「ゲーム学習トレーナー / ページ名」。親ページへのリンクは普通の太さの緑・下線なし */
+  header{ text-align:center; font-size:min(0.85rem, 3.9vw); letter-spacing:0.02em; margin-bottom:12px; text-wrap:balance; }
+  header .site-parent{ font-weight:400; text-decoration:none; }
+  h1{ font-size:1.25rem; margin:0 0 16px; }
+  h2{ font-size:1rem; margin:24px 0 8px; }
+  p{ margin:0 0 12px; font-size:0.95rem; }
+  .contact-box{ border-top:1px solid var(--border); padding-top:4px; margin-top:16px; }
+  .note, .enacted-date{ color:var(--muted); font-size:0.85rem; }
+  footer{ margin-top:32px; }
+"""
+
+
+def head_common(lang, url, title, desc, alts):
+    L = LANG[lang]
+    return f'''<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="google-adsense-account" content="ca-pub-8958269603705149">
+<title>{title}</title>
+<meta name="description" content="{html.escape(desc, quote=True)}">
+<link rel="canonical" href="{url}">
+{alts}
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="{L["site"]}">
+<meta property="og:title" content="{title}">
+<meta property="og:description" content="{html.escape(desc, quote=True)}">
+<meta property="og:url" content="{url}">
+<meta property="og:image" content="{BASE}site-icon-512.png?v={ICON_V}">
+<link rel="icon" href="/favicon.ico?v={ICON_V}" sizes="48x48">
+<link rel="icon" type="image/png" href="/site-icon-192.png?v={ICON_V}" sizes="192x192">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png?v={ICON_V}">'''
+
+
+def alternates(fn):
+    a = "\n".join(f'<link rel="alternate" hreflang="{l}" href="{BASE + LANG[l]["dir"] + fn}">' for l in ORDER)
+    return a + f'\n<link rel="alternate" hreflang="x-default" href="{BASE + fn}">'
+
+
+def footer(lang, fn):
+    """フッター: プライバシーポリシー｜お問い合わせ と 言語の選択。fn は今のページ（トップページは ""）"""
+    L = LANG[lang]
+    up = "./" if L["dir"] == "" else "../"
+    links = "".join(f'<a href="./{p}"{" aria-current=\"page\"" if p == fn else ""}>{L["foot"][i]}</a>' for i, p in enumerate(PAGES))
+    opts = "".join(f'<option value="{l}" lang="{l}" data-href="{up + LANG[l]["dir"] + fn}"{" selected" if l == lang else ""}>{LANG[l]["name"]}</option>' for l in ORDER)
+    return f'''<footer>
+  <p class="footer-links">{links}</p>
+  <label class="lang-picker" title="Language">{GLOBE}<select aria-label="Language / 言語" onchange="location.href=this.options[this.selectedIndex].dataset.href">{opts}</select></label>
+</footer>'''
+
+
+def wbr(s):
+    """文言の「|」を、日本語・中国語では改行してよい位置（<wbr>）に、ほかの言語では何もなしにする"""
+    return html.escape(s, quote=False).replace("|", "<wbr>")
+
+
+def home(lang):
+    L, H = LANG[lang], HOME[lang]
+    url = BASE + L["dir"]
+    title = "ゲーム学習トレーナー | Game Learning Trainer" if lang == "ja" else H["site"]
+    q = "" if lang == "ja" else "?lang=" + lang   # アプリはこの言語で開く
+    items = "\n".join(
+        f'      <li><a{" id=\"openBJ\"" if i == 0 else ""} href="{APPS[i] + q}"><span><span class="t">{html.escape(name)}</span><span class="d">{wbr(d)}</span></span></a></li>'
+        for i, (name, d) in enumerate(H["apps"]))
+    # 日本語（ドメインの一番上）だけに置くもの: 所有者確認のタグ、検索結果のサイト名
+    top = ''
+    if lang == "ja":
+        top = '''<!-- サイトの所有者確認用（Search Console・AdSense）。AdSense はドメインのトップページで確認するため、ここに置く -->
+<meta name="google-site-verification" content="qkZHKfx9IrwYdXMTGgzPEJfvsBAdCzm8cgZHOSYMVjU" />
+<!-- 検索結果に出るサイト名（Google はサイトの一番上のページのこの情報を使う） -->
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "ゲーム学習トレーナー", "alternateName": ["Game Learning Trainer"], "url": "https://happytaro0103.github.io/"}</script>
+'''
+    script = ''
+    if lang == "ja":
+        script = '''<script>
+// 以前のアドレスに付いていた ?lang=… などは、ブラックジャック版へのリンクに引き継ぐ（自動では移動しない）
+(function(){ if(location.search){ var a=document.getElementById('openBJ'); a.href = a.href + location.search; } })();
+</script>
+'''
+    return f'''<!DOCTYPE html>
+<html lang="{lang}">
+<head>
+{top}{head_common(lang, url, title, H["desc"], alternates(""))}
+<!-- ホーム画面に追加したときの名前（英語の短い名前。アイコンの GAMES ロゴと同じ言葉）。開き方はブラウザのまま（各アプリのホーム画面の設定とぶつからないように） -->
+<meta name="apple-mobile-web-app-title" content="Games">
+<link rel="manifest" href="/manifest.webmanifest">
+<style>{CSS_COMMON}{CSS_HOME}</style>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8958269603705149" crossorigin="anonymous"></script>
+</head>
+<body>
+<h1>{H["site"]}</h1>
+<div class="wrap">
+  <img class="site-logo" src="/site-logo.png?v={ICON_V}" alt="{html.escape(H["logo"], quote=True)}">
+  <main>
+    <ul class="apps">
+{items}
+    </ul>
+  </main>
+  <p class="disclaimer">{wbr(H["note"])}</p>
+</div>
+{footer(lang, "")}
+{script}</body>
+</html>
+'''
+
+
+def legal(lang, fn):
+    L = LANG[lang]
+    title, desc, body = C[lang][fn]
+    url = BASE + L["dir"] + fn
+    return f'''<!DOCTYPE html>
+<html lang="{lang}">
+<head>
+{head_common(lang, url, f"{title} | {L['site']}", desc, alternates(fn))}
+<style>{CSS_COMMON}{CSS_LEGAL}</style>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8958269603705149" crossorigin="anonymous"></script>
+</head>
+<body>
+<header><a class="site-parent" href="{BASE + L["dir"]}">{L["site"]}</a> / {title}</header>
+<main>
+<article>
+<h1>{title}</h1>
+{body.strip()}
+</article>
+</main>
+{footer(lang, fn)}
+</body>
+</html>
+'''
+
+
+for lang in ORDER:
+    d = os.path.join(REPO, LANG[lang]["dir"])
+    os.makedirs(d, exist_ok=True)
+    open(os.path.join(d, "index.html"), "w", encoding="utf-8").write(home(lang))
+    for fn in PAGES:
+        open(os.path.join(d, fn), "w", encoding="utf-8").write(legal(lang, fn))
+
+# 親ページのサイトマップ（トップページと共通のページ）。sitemap.xml（目次）から読まれる
+urls = [BASE + LANG[l]["dir"] + fn for fn in [""] + PAGES for l in ORDER]
+with open(os.path.join(REPO, "sitemap-site.xml"), "w", encoding="utf-8") as f:
+    f.write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n')
+    for u in urls:
+        f.write(f"  <url><loc>{u}</loc></url>\n")
+    f.write("</urlset>\n")
+print(f"{len(ORDER) * (len(PAGES) + 1)} ページと sitemap-site.xml を作りました")

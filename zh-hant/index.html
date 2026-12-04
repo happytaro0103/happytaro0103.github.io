@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="google-adsense-account" content="ca-pub-8958269603705149">
+<title>Game Learning Trainer</title>
+<meta name="description" content="透過解題學習遊戲規則與機率的免費練習工具。提供21點（基本策略）與百家樂（點數算法與第三張牌規則），皆支援6種語言。">
+<link rel="canonical" href="https://happytaro0103.github.io/zh-hant/">
+<link rel="alternate" hreflang="ja" href="https://happytaro0103.github.io/">
+<link rel="alternate" hreflang="en" href="https://happytaro0103.github.io/en/">
+<link rel="alternate" hreflang="zh-Hans" href="https://happytaro0103.github.io/zh-hans/">
+<link rel="alternate" hreflang="zh-Hant" href="https://happytaro0103.github.io/zh-hant/">
+<link rel="alternate" hreflang="ko" href="https://happytaro0103.github.io/ko/">
+<link rel="alternate" hreflang="es" href="https://happytaro0103.github.io/es/">
+<link rel="alternate" hreflang="x-default" href="https://happytaro0103.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Game Learning Trainer">
+<meta property="og:title" content="Game Learning Trainer">
+<meta property="og:description" content="透過解題學習遊戲規則與機率的免費練習工具。提供21點（基本策略）與百家樂（點數算法與第三張牌規則），皆支援6種語言。">
+<meta property="og:url" content="https://happytaro0103.github.io/zh-hant/">
+<meta property="og:image" content="https://happytaro0103.github.io/site-icon-512.png?v=3">
+<link rel="icon" href="/favicon.ico?v=3" sizes="48x48">
+<link rel="icon" type="image/png" href="/site-icon-192.png?v=3" sizes="192x192">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=3">
+<!-- ホーム画面に追加したときの名前（英語の短い名前。アイコンの GAMES ロゴと同じ言葉）。開き方はブラウザのまま（各アプリのホーム画面の設定とぶつからないように） -->
+<meta name="apple-mobile-web-app-title" content="Games">
+<link rel="manifest" href="/manifest.webmanifest">
+<style>
+  :root{ --bg:#0a3d2e; --bg2:#072b20; --link:#8fd6b4; --surface:rgba(255,255,255,0.06); --border:rgba(255,255,255,0.12); --muted:rgba(255,255,255,0.66); }
+  *{ box-sizing:border-box; }
+  html{ -webkit-text-size-adjust:100%; text-size-adjust:100%; min-height:100%; }
+  body{ margin:0; min-height:100vh; min-height:100dvh; color:#fff; display:flex; flex-direction:column; align-items:center;
+        background:linear-gradient(180deg,var(--bg) 0%,var(--bg2) 100%) var(--bg); -webkit-font-smoothing:antialiased;
+        font-family:-apple-system,BlinkMacSystemFont,"Hiragino Sans","Hiragino Kaku Gothic ProN","Noto Sans JP","Segoe UI","Yu Gothic UI",Meiryo,sans-serif;
+        padding:calc(env(safe-area-inset-top) + 8px) 0 0; }
+  a{ color:var(--link); }
+  /* フッター: プライバシーポリシー・お問い合わせと言語の選択（各アプリの記事ページと同じ） */
+  footer{ width:100%; margin-top:16px; border-top:1px solid var(--border); text-align:center; line-height:normal;
+          padding:8px calc(env(safe-area-inset-right) + 12px) max(16px, env(safe-area-inset-bottom)) calc(env(safe-area-inset-left) + 12px);
+          display:flex; flex-wrap:wrap; justify-content:center; align-items:center; column-gap:14px; row-gap:4px; }
+  footer .footer-links{ display:flex; justify-content:center; align-items:center; flex-wrap:wrap; row-gap:4px; margin:0; font-size:0.75rem; }
+  footer .footer-links a{ color:var(--muted); text-decoration:none; white-space:nowrap; }
+  footer .footer-links a:not(:first-child){ border-left:1px solid var(--border); padding-left:12px; margin-left:12px; }
+  .lang-picker{ display:inline-flex; align-items:center; gap:5px; color:var(--muted); font-size:0.75rem; cursor:pointer; }
+  .lang-picker select{ background:var(--surface); color:#fff; border:1px solid var(--border); border-radius:8px; padding:3px 6px; font-size:0.75rem; font-family:inherit; }
+  .lang-picker select option{ color:#000; }
+  select{ -webkit-tap-highlight-color:transparent; }
+  select:focus{ outline:none; }
+
+  body{ line-height:1.6; }
+  h1{ font-size:clamp(0.85rem,2.2vw,1.15rem); font-weight:600; letter-spacing:0.02em; opacity:0.92; margin:0 0 6px; text-align:center; }
+  .wrap{ width:100%; max-width:560px; flex:1; display:flex; flex-direction:column; align-items:center;
+         padding:0 calc(env(safe-area-inset-right) + 10px) 0 calc(env(safe-area-inset-left) + 10px); }
+  .site-logo{ width:clamp(120px,38vw,180px); height:clamp(120px,38vw,180px); margin:8px 0 14px; }
+  /* アプリの一覧: 解説ガイドの目次と同じ見た目（枠の中に、緑の題名・灰色の説明・右に›・区切り線） */
+  main{ width:100%; background:var(--surface); border:1px solid var(--border); border-radius:20px; padding:6px 18px; }
+  ul.apps{ list-style:none; margin:0; padding:0; }
+  ul.apps li + li{ border-top:1px solid var(--border); }
+  ul.apps a{ display:flex; align-items:center; gap:12px; padding:14px 2px; text-decoration:none; color:#fff; }
+  ul.apps a::after{ content:"›"; margin-left:auto; padding-left:8px; color:var(--link); font-size:1.4em; line-height:1; flex-shrink:0; }
+  ul.apps .t{ display:block; color:var(--link); line-height:1.5; }
+  ul.apps .d{ display:block; color:var(--muted); font-size:0.85rem; line-height:1.6; text-wrap:pretty; }
+  /* 日本語・中国語は言葉の切れ目（<wbr>）でだけ改行する */
+  :lang(ja) ul.apps .d, :lang(zh) ul.apps .d, :lang(ja) .disclaimer, :lang(zh) .disclaimer{ word-break:keep-all; overflow-wrap:anywhere; }
+  .disclaimer{ font-size:0.75rem; text-align:center; opacity:0.5; margin:14px 0 0; text-wrap:balance; }
+  /* 高さの低い画面ではロゴを小さくして、1画面に収める（アプリのメニューと同じ） */
+  @media (max-height:700px){ .site-logo{ width:96px; height:96px; margin:4px 0 10px; } }
+  @media (max-height:450px){ .site-logo{ width:64px; height:64px; margin:0 0 6px; } }
+</style>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8958269603705149" crossorigin="anonymous"></script>
+</head>
+<body>
+<h1>Game Learning Trainer</h1>
+<div class="wrap">
+  <img class="site-logo" src="/site-logo.png?v=3" alt="Game Learning Trainer 標誌">
+  <main>
+    <ul class="apps">
+      <li><a id="openBJ" href="https://happytaro0103.github.io/blackjack-trainer/?lang=zh-Hant"><span><span class="t">21點</span><span class="d">透過解題，<wbr>學會要牌、停牌等<wbr>正確的判斷。<wbr>附實戰練習、<wbr>策略表與解說</span></span></a></li>
+      <li><a href="https://happytaro0103.github.io/baccarat-trainer/?lang=zh-Hant"><span><span class="t">百家樂</span><span class="d">透過解題，<wbr>學會點數的算法與<wbr>第三張牌的規則。<wbr>附實戰練習與解說</span></span></a></li>
+    </ul>
+  </main>
+  <p class="disclaimer">本站為學習與娛樂目的的資訊網站，<wbr>並非鼓勵賭博。</p>
+</div>
+<footer>
+  <p class="footer-links"><a href="./privacy-policy.html">隱私權政策</a><a href="./contact.html">聯絡我們</a></p>
+  <label class="lang-picker" title="Language"><svg class="globe" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M2 12h20M12 2c2.8 2.9 4.2 6.2 4.2 10S14.8 19.1 12 22M12 2C9.2 4.9 7.8 8.2 7.8 12s1.4 7.1 4.2 10" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><select aria-label="Language / 言語" onchange="location.href=this.options[this.selectedIndex].dataset.href"><option value="ja" lang="ja" data-href="../">日本語</option><option value="en" lang="en" data-href="../en/">English</option><option value="zh-Hans" lang="zh-Hans" data-href="../zh-hans/">简体中文</option><option value="zh-Hant" lang="zh-Hant" data-href="../zh-hant/" selected>繁體中文</option><option value="ko" lang="ko" data-href="../ko/">한국어</option><option value="es" lang="es" data-href="../es/">Español</option></select></label>
+</footer>
+</body>
+</html>
