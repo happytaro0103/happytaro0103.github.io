@@ -16,7 +16,7 @@ from t2s import to_hans
 BASE = "https://happytaro0103.github.io/"
 PAGES = ["terms.html", "contact.html"]            # フッターのリンク先
 POLICY = ["terms.html", "privacy-policy.html"]     # 規約・プライバシーのページの面の並び（上の切りかえの順）
-ICON_V = "5"   # ロゴ・アイコンの画像を差し替えたら上げる（同じ名前の画像を Safari が覚えたまま使うため）。検索用の favicon.ico・site-icon-192.png には付けない（Google のためアドレスを固定）
+ICON_V = "6"   # ロゴ・アイコンの画像を差し替えたら上げる（同じ名前の画像を Safari が覚えたまま使うため）。検索用の favicon.ico・site-icon-192.png には付けない（Google のためアドレスを固定）
 ORDER = ["ja", "en", "zh-Hans", "zh-Hant", "ko", "es"]   # 言語の並び（ブラックジャック版・バカラ版と同じ）
 LANG = {
     "ja": dict(dir="", name="日本語", site="ゲーム学習トレーナー", foot=("規約・プライバシー", "お問い合わせ")),
@@ -74,7 +74,8 @@ CSS_HOME = """
   /* ロゴ・アプリの一覧・注意書きの欄。画面に収まらないときは、この欄だけがスクロールする */
   .wrap{ width:100%; max-width:560px; flex:1; min-height:0; overflow-y:auto; -webkit-overflow-scrolling:touch; overscroll-behavior:contain; display:flex; flex-direction:column; align-items:center;
          padding:0 calc(env(safe-area-inset-right) + 10px) 0 calc(env(safe-area-inset-left) + 10px); }
-  .site-logo{ width:clamp(120px,38vw,180px); height:clamp(120px,38vw,180px); margin:8px 0 14px; }
+  /* ロゴは文字だけの横長の画像。高さで大きさを決め、横幅は画像に合わせる */
+  .site-logo{ width:auto; height:clamp(44px,12vw,56px); margin:10px 0 16px; }
   /* アプリの一覧: 解説ガイドの目次と同じ見た目（枠の中に、緑の題名・灰色の説明・右に›・区切り線） */
   main{ width:100%; background:var(--surface); border:1px solid var(--border); border-radius:20px; padding:6px 18px; }
   ul.apps{ list-style:none; margin:0; padding:0; }
@@ -87,8 +88,8 @@ CSS_HOME = """
   :lang(ja) ul.apps .d, :lang(zh) ul.apps .d, :lang(ja) .disclaimer, :lang(zh) .disclaimer{ word-break:keep-all; overflow-wrap:anywhere; }
   .disclaimer{ font-size:0.75rem; text-align:center; opacity:0.5; margin:14px 0 0; text-wrap:balance; }
   /* 高さの低い画面ではロゴを小さくして、1画面に収める（アプリのメニューと同じ） */
-  @media (max-height:700px){ .site-logo{ width:96px; height:96px; margin:4px 0 10px; } }
-  @media (max-height:450px){ .site-logo{ width:64px; height:64px; margin:0 0 6px; } }
+  @media (max-height:700px){ .site-logo{ width:auto; height:40px; margin:4px 0 12px; } }
+  @media (max-height:450px){ .site-logo{ width:auto; height:28px; margin:0 0 8px; } }
 """
 
 # プライバシーポリシー・お問い合わせ

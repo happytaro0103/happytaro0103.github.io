@@ -1,14 +1,15 @@
-// 全アプリ共通のアイコンとロゴを作る道具。
-// 使い方:  node tools/brand/make_brand.js 出力フォルダ ロゴの文字 [--logo=ロゴのファイル名] [--icon-prefix=アイコン名の頭]
+// 全アプリ共通の作り方で、アイコンとロゴを作る道具。
+// 使い方:  node tools/brand/make_brand.js 出力フォルダ ロゴの文字 [--logo=ロゴのファイル名] [--icon-prefix=アイコン名の頭] [--letter=アイコンの文字] [--bg=背景の色]
 //   例) 親ページ   : node tools/brand/make_brand.js . Games --logo=site-logo.png --icon-prefix=site-
 //       BJ        : node tools/brand/make_brand.js ../blackjack Blackjack
 //       バカラ     : node tools/brand/make_brand.js ../baccarat Baccarat
-// 作るもの（アイコンはどのアプリも同じ絵。ロゴだけ下の文字が変わる）:
-//   {頭}icon-512.png・{頭}icon-192.png … ホーム画面に追加したとき（PWA）。緑の背景に記号（幅の84%）
+// 作るもの:
+//   {頭}icon-512.png・{頭}icon-192.png … ホーム画面に追加したとき（PWA）。緑の背景に頭文字（文字の高さが幅の約55%）
 //   apple-touch-icon.png（180）        … iPhone のホーム画面
-//   favicon.ico（16・32・48）           … ブラウザのタブ・Google 検索。余白をほぼなくす（記号が幅の94〜96%）
-//   ロゴ（既定 icon-menu.png、480×480）… メニューの上のロゴ。背景は透明、記号＋文字（飾りの線は付けない）
-// 記号は symbol.png（白・背景透明）、文字の書体は Playfair Display 600（SIL Open Font License、OFL.txt）。
+//   favicon.ico（16・32・48）           … ブラウザのタブ・Google 検索。小さくても読めるよう頭文字を大きめにする
+//   ロゴ（既定 icon-menu.png）          … メニューの上のロゴ。背景は透明、文字だけ（高さ 189px＝表示の3倍。横幅は文字に合わせる）
+// アイコンの文字は、ロゴの文字の頭文字（--letter で変えられる）。背景は画面の背景と同じ緑（--bg で変えられる）。
+// 文字の書体は Playfair Display 600（SIL Open Font License、OFL.txt）。
 // 必要なもの: Playwright（クラウドの作業環境には最初から入っている）。
 const { chromium } = require('playwright');
 const fs = require('fs'), path = require('path');
@@ -16,30 +17,30 @@ const fs = require('fs'), path = require('path');
 const args = process.argv.slice(2);
 const opt = Object.fromEntries(args.filter(a => a.startsWith('--')).map(a => a.slice(2).split('=')));
 const [outDir, word] = args.filter(a => !a.startsWith('--'));
-if(!outDir || !word){ console.error('使い方: node tools/brand/make_brand.js 出力フォルダ ロゴの文字 [--logo=…] [--icon-prefix=…]'); process.exit(1); }
+if(!outDir || !word){ console.error('使い方: node tools/brand/make_brand.js 出力フォルダ ロゴの文字 [--logo=…] [--icon-prefix=…] [--letter=…] [--bg=…]'); process.exit(1); }
 const LOGO = opt.logo || 'icon-menu.png', PRE = opt['icon-prefix'] || '';
-const BG = '#0a3d2e';                 // 画面の背景と同じ緑
-const HERE = __dirname;
-const b64 = f => fs.readFileSync(path.join(HERE, f)).toString('base64');
-const SYM = 'data:image/png;base64,' + b64('symbol.png');
-const FONT = 'data:font/woff2;base64,' + b64('playfair-display-600.woff2');
+const LETTER = opt.letter || word[0];
+const BG = opt.bg || '#0a3d2e';       // 画面の背景と同じ緑
+const FG = '#f4f1e8';                 // 文字の色（クリーム色）
+const FONT = 'data:font/woff2;base64,' + fs.readFileSync(path.join(__dirname, 'playfair-display-600.woff2')).toString('base64');
 
-// アイコン: 大きく描いてから半分ずつ縮める（小さい大きさでも線がにじまない）
-async function icon(page, size, ratio){
-  const url = await page.evaluate(async ({ size, ratio, SYM, BG }) => {
-    const img = new Image(); img.src = SYM; await img.decode();
+// アイコン: 大きく描いてから半分ずつ縮める（小さい大きさでも線がにじまない）。scale は文字の大きさ（幅に対する割合）
+async function icon(page, size, scale){
+  const url = await page.evaluate(({ size, scale, LETTER, BG, FG }) => {
     let s = size; while(s < 1024) s *= 2;
     let c = document.createElement('canvas'); c.width = c.height = s;
-    let x = c.getContext('2d'); x.fillStyle = BG; x.fillRect(0, 0, s, s);
-    x.imageSmoothingQuality = 'high';
-    const w = s * ratio, h = img.height * w / img.width;
-    x.drawImage(img, (s - w) / 2, (s - h) / 2, w, h);
+    const x = c.getContext('2d'); x.fillStyle = BG; x.fillRect(0, 0, s, s);
+    x.fillStyle = FG; x.font = `600 ${s * scale}px L`; x.textBaseline = 'alphabetic';
+    // 文字の形の上下左右の端を測って、ちょうど真ん中に置く
+    const m = x.measureText(LETTER);
+    const w = m.actualBoundingBoxLeft + m.actualBoundingBoxRight, h = m.actualBoundingBoxAscent + m.actualBoundingBoxDescent;
+    x.fillText(LETTER, (s - w) / 2 + m.actualBoundingBoxLeft, (s - h) / 2 + m.actualBoundingBoxAscent);
     while(s > size){
       const n = Math.max(size, s / 2), d = document.createElement('canvas'); d.width = d.height = n;
       const y = d.getContext('2d'); y.imageSmoothingQuality = 'high'; y.drawImage(c, 0, 0, n, n); c = d; s = n;
     }
     return c.toDataURL('image/png');
-  }, { size, ratio, SYM, BG });
+  }, { size, scale, LETTER, BG, FG });
   return Buffer.from(url.split(',')[1], 'base64');
 }
 
@@ -59,27 +60,19 @@ function ico(pngs){
 
 (async () => {
   const browser = await chromium.launch();
-  const page = await browser.newPage({ viewport: { width: 320, height: 320 }, deviceScaleFactor: 1.5 });
-  await page.setContent('<html><body></body></html>');
-  const w = (f, buf) => { fs.writeFileSync(path.join(outDir, f), buf); console.log('作成:', path.join(outDir, f)); };
-  w(PRE + 'icon-512.png', await icon(page, 512, 0.84));
-  w(PRE + 'icon-192.png', await icon(page, 192, 0.84));
-  w('apple-touch-icon.png', await icon(page, 180, 0.84));
-  w('favicon.ico', ico([[16, await icon(page, 16, 0.96)], [32, await icon(page, 32, 0.94)], [48, await icon(page, 48, 0.94)]]));
-
-  // ロゴ: 320×320 の枠に、記号（幅214）と文字を縦に並べ、1.5倍（480×480）で書き出す
+  const page = await browser.newPage({ viewport: { width: 800, height: 200 }, deviceScaleFactor: 3 });
   const esc = s => s.replace(/[&<>"]/g, c => ({ '&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;' }[c]));
   await page.setContent(`<style>@font-face{font-family:L;src:url(${FONT})}
 html,body{margin:0;background:transparent}
-.w{width:320px;height:320px;display:flex;flex-direction:column;align-items:center;justify-content:center}
-img{width:214px;height:auto;display:block}
-.t{font-family:L;color:#f4f1e8;font-size:50px;line-height:1;letter-spacing:0.04em;padding-left:0.04em;margin-top:18px;white-space:nowrap}
-</style>
-<div class="w"><img src="${SYM}"><div class="t">${esc(word)}</div>
-</div>`);
+.t{display:inline-block;font-family:L;font-weight:600;color:${FG};font-size:50px;line-height:1.26;letter-spacing:0.04em;padding:0 0.04em 0 0.08em;white-space:nowrap}
+</style><div class="t">${esc(word)}</div>`);
   await page.evaluate(() => document.fonts.ready);
-  const tw = await page.evaluate(() => document.querySelector('.t').getBoundingClientRect().width);
-  if(tw > 300) console.warn('注意: 文字が長く、ロゴの幅（300）を超えています（' + Math.round(tw) + '）。短い言葉にしてください');
-  w(LOGO, await page.screenshot({ omitBackground: true }));
+  const w = (f, buf) => { fs.writeFileSync(path.join(outDir, f), buf); console.log('作成:', path.join(outDir, f)); };
+  w(PRE + 'icon-512.png', await icon(page, 512, 0.78));
+  w(PRE + 'icon-192.png', await icon(page, 192, 0.78));
+  w('apple-touch-icon.png', await icon(page, 180, 0.78));
+  w('favicon.ico', ico([[16, await icon(page, 16, 0.92)], [32, await icon(page, 32, 0.92)], [48, await icon(page, 48, 0.9)]]));
+  // ロゴ: 文字だけ（背景は透明）。横長の画像になるので、表示は高さで大きさを決める
+  w(LOGO, await page.locator('.t').screenshot({ omitBackground: true }));
   await browser.close();
 })();

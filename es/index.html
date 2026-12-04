@@ -20,11 +20,11 @@
 <meta property="og:title" content="Game Learning Trainer">
 <meta property="og:description" content="Entrenadores gratuitos para aprender las reglas y probabilidades de los juegos respondiendo preguntas: Blackjack (estrategia básica) y Baccarat (puntos y reglas de la tercera carta), ambos en seis idiomas.">
 <meta property="og:url" content="https://happytaro0103.github.io/es/">
-<meta property="og:image" content="https://happytaro0103.github.io/site-icon-512.png?v=5">
+<meta property="og:image" content="https://happytaro0103.github.io/site-icon-512.png?v=6">
 <!-- 検索結果のアイコン（Google）は、このアドレスから取られる。Google は「アドレスを変えないこと」としているので、版の番号（?v=）を付けず、今後も変えない -->
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="icon" type="image/png" href="/site-icon-192.png" sizes="192x192">
-<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=5">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=6">
 <!-- ホーム画面に追加したときの名前（英語の短い名前。アイコンの GAMES ロゴと同じ言葉）。開き方はブラウザのまま（各アプリのホーム画面の設定とぶつからないように） -->
 <meta name="apple-mobile-web-app-title" content="Games">
 <link rel="manifest" href="/manifest.webmanifest">
@@ -63,7 +63,8 @@
   /* ロゴ・アプリの一覧・注意書きの欄。画面に収まらないときは、この欄だけがスクロールする */
   .wrap{ width:100%; max-width:560px; flex:1; min-height:0; overflow-y:auto; -webkit-overflow-scrolling:touch; overscroll-behavior:contain; display:flex; flex-direction:column; align-items:center;
          padding:0 calc(env(safe-area-inset-right) + 10px) 0 calc(env(safe-area-inset-left) + 10px); }
-  .site-logo{ width:clamp(120px,38vw,180px); height:clamp(120px,38vw,180px); margin:8px 0 14px; }
+  /* ロゴは文字だけの横長の画像。高さで大きさを決め、横幅は画像に合わせる */
+  .site-logo{ width:auto; height:clamp(44px,12vw,56px); margin:10px 0 16px; }
   /* アプリの一覧: 解説ガイドの目次と同じ見た目（枠の中に、緑の題名・灰色の説明・右に›・区切り線） */
   main{ width:100%; background:var(--surface); border:1px solid var(--border); border-radius:20px; padding:6px 18px; }
   ul.apps{ list-style:none; margin:0; padding:0; }
@@ -76,15 +77,15 @@
   :lang(ja) ul.apps .d, :lang(zh) ul.apps .d, :lang(ja) .disclaimer, :lang(zh) .disclaimer{ word-break:keep-all; overflow-wrap:anywhere; }
   .disclaimer{ font-size:0.75rem; text-align:center; opacity:0.5; margin:14px 0 0; text-wrap:balance; }
   /* 高さの低い画面ではロゴを小さくして、1画面に収める（アプリのメニューと同じ） */
-  @media (max-height:700px){ .site-logo{ width:96px; height:96px; margin:4px 0 10px; } }
-  @media (max-height:450px){ .site-logo{ width:64px; height:64px; margin:0 0 6px; } }
+  @media (max-height:700px){ .site-logo{ width:auto; height:40px; margin:4px 0 12px; } }
+  @media (max-height:450px){ .site-logo{ width:auto; height:28px; margin:0 0 8px; } }
 </style>
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8958269603705149" crossorigin="anonymous"></script>
 </head>
 <body>
 <h1>Game Learning Trainer</h1>
 <div class="wrap">
-  <img class="site-logo" src="/site-logo.png?v=5" alt="Logotipo de Game Learning Trainer">
+  <img class="site-logo" src="/site-logo.png?v=6" alt="Logotipo de Game Learning Trainer">
   <main>
     <ul class="apps">
       <li><a id="openBJ" href="https://happytaro0103.github.io/blackjack/?lang=es"><span><span class="t">Blackjack</span><span class="d">Aprende la jugada correcta —pedir, plantarse y más— respondiendo preguntas. Con práctica de partida, tabla de estrategia y guías</span></span></a></li>
