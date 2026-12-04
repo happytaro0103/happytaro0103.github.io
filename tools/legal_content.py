@@ -1,5 +1,5 @@
-"""共通のプライバシーポリシー・お問い合わせの本文（5言語。簡体字は繁体字から t2s.py で作る）。
-各ページは [見出し, 説明文（meta description）, 本文の HTML]。直したら python3 tools/build_legal.py を実行する。
+"""共通のプライバシーポリシー・お問い合わせの本文と、トップページの文言 HOME（5言語。簡体字は繁体字から t2s.py で作る）。
+各ページは [見出し, 説明文（meta description）, 本文の HTML]。直したら python3 tools/build_site.py を実行する。
 """
 C = {
   'ja': {
@@ -344,4 +344,34 @@ For bug reports, feedback, or questions about the content, please use the contac
 </p>
 """],
   },
+}
+
+# トップページ（親ページ）の文言（5言語。簡体字は繁体字から t2s.py で作る）
+# site: サイト名 / desc: 検索用の説明文 / apps: [アプリ名, 一覧の説明] をブラックジャック・バカラの順 / note: 注意書き（\n の位置で改行してよい）
+HOME = {
+  'ja': dict(site='ゲーム学習トレーナー', logo='ゲーム学習トレーナーのロゴ',
+    desc='ゲームのルールと確率を、問題を解いて学べる無料のトレーナー集。ブラックジャック（基本戦略）とバカラ（点数の数え方と3枚目のルール）があり、どちらも6言語に対応しています。',
+    apps=[['ブラックジャック', 'ヒットやスタンドなど、|どの判断が正しいかを|問題を解いて覚える。|実戦練習・|戦略表・|解説つき'],
+          ['バカラ', '点数の数え方と|3枚目のルールを、|問題を解いて覚える。|実戦練習・|解説つき']],
+    note='学習・娯楽目的の情報サイトです。|ギャンブルを勧めるものではありません。'),
+  'en': dict(site='Game Learning Trainer', logo='Game Learning Trainer logo',
+    desc='Free trainers for learning game rules and odds by answering questions: Blackjack (basic strategy) and Baccarat (counting points and the third-card rules), both in six languages.',
+    apps=[['Blackjack', 'Learn the right play — hit, stand and more — by answering questions. With practice play, a strategy chart and guides'],
+          ['Baccarat', 'Learn how to count points and the third-card rules by answering questions. With practice play and guides']],
+    note='A site for learning and entertainment. |It does not encourage gambling.'),
+  'es': dict(site='Game Learning Trainer', logo='Logotipo de Game Learning Trainer',
+    desc='Entrenadores gratuitos para aprender las reglas y probabilidades de los juegos respondiendo preguntas: Blackjack (estrategia básica) y Baccarat (puntos y reglas de la tercera carta), ambos en seis idiomas.',
+    apps=[['Blackjack', 'Aprende la jugada correcta —pedir, plantarse y más— respondiendo preguntas. Con práctica de partida, tabla de estrategia y guías'],
+          ['Baccarat', 'Aprende a contar los puntos y las reglas de la tercera carta respondiendo preguntas. Con práctica en vivo y guías']],
+    note='Sitio de aprendizaje y entretenimiento. |No fomenta los juegos de azar.'),
+  'zh-Hant': dict(site='Game Learning Trainer', logo='Game Learning Trainer 標誌',
+    desc='透過解題學習遊戲規則與機率的免費練習工具。提供21點（基本策略）與百家樂（點數算法與第三張牌規則），皆支援6種語言。',
+    apps=[['21點', '透過解題，|學會要牌、停牌等|正確的判斷。|附實戰練習、|策略表與解說'],
+          ['百家樂', '透過解題，|學會點數的算法與|第三張牌的規則。|附實戰練習與解說']],
+    note='本站為學習與娛樂目的的資訊網站，|並非鼓勵賭博。'),
+  'ko': dict(site='Game Learning Trainer', logo='Game Learning Trainer 로고',
+    desc='문제를 풀면서 게임의 규칙과 확률을 배우는 무료 트레이너 모음입니다. 블랙잭(기본 전략)과 바카라(점수 계산법과 세 번째 카드 규칙)가 있으며, 모두 6개 언어를 지원합니다.',
+    apps=[['블랙잭', '문제를 풀면서 히트·스탠드 등 올바른 판단을 익힙니다. 실전 연습·전략표·해설 포함'],
+          ['바카라', '문제를 풀면서 점수 계산법과 세 번째 카드 규칙을 익힙니다. 실전 연습·해설 포함']],
+    note='학습·오락 목적의 정보 사이트입니다. |도박을 권하지 않습니다.'),
 }

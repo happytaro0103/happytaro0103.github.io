@@ -24,31 +24,44 @@
 <link rel="icon" type="image/png" href="/site-icon-192.png?v=3" sizes="192x192">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=3">
 <style>
-  :root{ --bg:#0a3d2e; --sub:rgba(255,255,255,0.66); --link:#8fd6b4; --line:rgba(255,255,255,0.12); }
+  :root{ --bg:#0a3d2e; --bg2:#072b20; --link:#8fd6b4; --surface:rgba(255,255,255,0.06); --border:rgba(255,255,255,0.12); --muted:rgba(255,255,255,0.66); }
   *{ box-sizing:border-box; }
-  html{ -webkit-text-size-adjust:100%; text-size-adjust:100%; }
-  body{ margin:0; min-height:100vh; background:var(--bg); color:#fff; line-height:1.8;
-        font-family:"Hiragino Kaku Gothic ProN","Yu Gothic",Meiryo,sans-serif;
-        padding:calc(env(safe-area-inset-top) + 24px) 16px calc(env(safe-area-inset-bottom) + 16px); }
-  main, header, footer{ max-width:640px; margin-left:auto; margin-right:auto; }
+  html{ -webkit-text-size-adjust:100%; text-size-adjust:100%; min-height:100%; }
+  body{ margin:0; min-height:100vh; min-height:100dvh; color:#fff; display:flex; flex-direction:column; align-items:center;
+        background:linear-gradient(180deg,var(--bg) 0%,var(--bg2) 100%) var(--bg); -webkit-font-smoothing:antialiased;
+        font-family:-apple-system,BlinkMacSystemFont,"Hiragino Sans","Hiragino Kaku Gothic ProN","Noto Sans JP","Segoe UI","Yu Gothic UI",Meiryo,sans-serif;
+        padding:calc(env(safe-area-inset-top) + 8px) 0 0; }
+  a{ color:var(--link); }
+  /* フッター: プライバシーポリシー・お問い合わせと言語の選択（各アプリの記事ページと同じ） */
+  footer{ width:100%; margin-top:16px; border-top:1px solid var(--border); text-align:center; line-height:normal;
+          padding:8px calc(env(safe-area-inset-right) + 12px) max(16px, env(safe-area-inset-bottom)) calc(env(safe-area-inset-left) + 12px);
+          display:flex; flex-wrap:wrap; justify-content:center; align-items:center; column-gap:14px; row-gap:4px; }
+  footer .footer-links{ display:flex; justify-content:center; align-items:center; flex-wrap:wrap; row-gap:4px; margin:0; font-size:0.75rem; }
+  footer .footer-links a{ color:var(--muted); text-decoration:none; white-space:nowrap; }
+  footer .footer-links a:not(:first-child){ border-left:1px solid var(--border); padding-left:12px; margin-left:12px; }
+  .lang-picker{ display:inline-flex; align-items:center; gap:5px; color:var(--muted); font-size:0.75rem; cursor:pointer; }
+  .lang-picker select{ background:var(--surface); color:#fff; border:1px solid var(--border); border-radius:8px; padding:3px 6px; font-size:0.75rem; font-family:inherit; }
+  .lang-picker select option{ color:#000; }
+  select{ -webkit-tap-highlight-color:transparent; }
+  select:focus{ outline:none; }
+
+  body{ line-height:1.8; padding-top:calc(env(safe-area-inset-top) + 24px); }
+  header, main{ width:100%; max-width:640px; padding:0 calc(env(safe-area-inset-right) + 16px) 0 calc(env(safe-area-inset-left) + 16px); }
+  main{ flex:1; }
   /* 一番上のサイト名: 各アプリと同じ「ゲーム学習トレーナー / ページ名」。親ページへのリンクは普通の太さの緑・下線なし */
   header{ text-align:center; font-size:min(0.85rem, 3.9vw); letter-spacing:0.02em; margin-bottom:12px; text-wrap:balance; }
   header .site-parent{ font-weight:400; text-decoration:none; }
-  a{ color:var(--link); }
   h1{ font-size:1.25rem; margin:0 0 16px; }
   h2{ font-size:1rem; margin:24px 0 8px; }
   p{ margin:0 0 12px; font-size:0.95rem; }
-  .contact-box{ border-top:1px solid var(--line); padding-top:4px; margin-top:16px; }
-  .note, .enacted-date{ color:var(--sub); font-size:0.85rem; }
-  footer{ margin-top:32px; padding-top:12px; border-top:1px solid var(--line); font-size:0.75rem; color:var(--sub); }
-  footer p{ margin:0 0 8px; font-size:0.75rem; }
-  footer a{ color:var(--sub); margin-right:14px; }
-  footer a[aria-current]{ color:#fff; text-decoration:none; }
+  .contact-box{ border-top:1px solid var(--border); padding-top:4px; margin-top:16px; }
+  .note, .enacted-date{ color:var(--muted); font-size:0.85rem; }
+  footer{ margin-top:32px; }
 </style>
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8958269603705149" crossorigin="anonymous"></script>
 </head>
 <body>
-<header><a class="site-parent" href="https://happytaro0103.github.io/">Game Learning Trainer</a> / Contacto</header>
+<header><a class="site-parent" href="https://happytaro0103.github.io/es/">Game Learning Trainer</a> / Contacto</header>
 <main>
 <article>
 <h1>Contacto</h1>
@@ -72,8 +85,8 @@
 </article>
 </main>
 <footer>
-  <p><a href="./privacy-policy.html">Política de privacidad</a></p>
-  <p>Idioma: <a href="../contact.html" lang="ja">日本語</a><a href="../en/contact.html" lang="en">English</a><a href="../zh-hans/contact.html" lang="zh-Hans">简体中文</a><a href="../zh-hant/contact.html" lang="zh-Hant">繁體中文</a><a href="../ko/contact.html" lang="ko">한국어</a><a href="../es/contact.html" lang="es" aria-current="page">Español</a></p>
+  <p class="footer-links"><a href="./privacy-policy.html">Política de privacidad</a><a href="./contact.html" aria-current="page">Contacto</a></p>
+  <label class="lang-picker" title="Language"><svg class="globe" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M2 12h20M12 2c2.8 2.9 4.2 6.2 4.2 10S14.8 19.1 12 22M12 2C9.2 4.9 7.8 8.2 7.8 12s1.4 7.1 4.2 10" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><select aria-label="Language / 言語" onchange="location.href=this.options[this.selectedIndex].dataset.href"><option value="ja" lang="ja" data-href="../contact.html">日本語</option><option value="en" lang="en" data-href="../en/contact.html">English</option><option value="zh-Hans" lang="zh-Hans" data-href="../zh-hans/contact.html">简体中文</option><option value="zh-Hant" lang="zh-Hant" data-href="../zh-hant/contact.html">繁體中文</option><option value="ko" lang="ko" data-href="../ko/contact.html">한국어</option><option value="es" lang="es" data-href="../es/contact.html" selected>Español</option></select></label>
 </footer>
 </body>
 </html>
