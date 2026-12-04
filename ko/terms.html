@@ -58,9 +58,12 @@
   body{ line-height:1.85;
         padding:calc(env(safe-area-inset-top) + 8px) calc(env(safe-area-inset-right) + 10px) 0 calc(env(safe-area-inset-left) + 10px); }
   /* 一番上のサイト名: 各アプリと同じ「ゲーム学習トレーナー / ページ名」。親ページへのリンクは普通の太さの緑・下線なし */
-  header{ flex-shrink:0; width:100%; max-width:720px; margin:0 auto 6px; text-align:center; text-wrap:balance;
+  /* 左ぞろえで1行。狭いときは「ゲーム学習トレーナー」を「…」で省く（各アプリの上段と同じ） */
+  header{ flex-shrink:0; width:100%; max-width:720px; margin:0 auto 6px; display:flex; white-space:nowrap; min-width:0; text-align:left;
           font-size:clamp(0.85rem,2.2vw,1.15rem); line-height:normal; letter-spacing:0.02em; opacity:0.92; }
-  header .site-parent{ font-weight:400; text-decoration:none; }
+  header > *{ flex-shrink:0; }
+  header > .site-parent{ flex-shrink:1; min-width:3em; overflow:hidden; text-overflow:ellipsis; font-weight:400; text-decoration:none; }
+  header .sep{ white-space:pre; }
   /* 本文の欄: 上下の端では本文がだんだん消える（にじみ。記事ページと同じ 14px） */
   .page-content{ flex:1; min-height:0; width:100%; overflow-y:auto; -webkit-overflow-scrolling:touch; overscroll-behavior:contain;
                  padding:14px 6px;
@@ -94,7 +97,7 @@
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8958269603705149" crossorigin="anonymous"></script>
 </head>
 <body>
-<header><a class="site-parent" href="https://happytaro0103.github.io/ko/">Game Learning Trainer</a> / 약관·개인정보</header>
+<header><a class="site-parent" href="https://happytaro0103.github.io/ko/">Game Learning Trainer</a><span class="sep"> / </span><span>약관·개인정보</span></header>
 <div class="tabs" role="tablist"><button type="button" role="tab" aria-selected="true" data-file="terms.html" data-title="이용약관 | Game Learning Trainer">이용약관</button><button type="button" role="tab" aria-selected="false" data-file="privacy-policy.html" data-title="개인정보 처리방침 | Game Learning Trainer">개인정보 처리방침</button></div>
 <div class="page-content pager">
 <section role="tabpanel" aria-label="이용약관"><main><article>
