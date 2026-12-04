@@ -30,7 +30,7 @@ for _l in TERMS:
 LANG["zh-Hans"] = dict(LANG["zh-Hant"], dir="zh-hans/", name="简体中文", foot=tuple(to_hans(x) for x in LANG["zh-Hant"]["foot"]))
 C["zh-Hans"] = {fn: [to_hans(x) for x in v] for fn, v in C["zh-Hant"].items()}
 HOME["zh-Hans"] = {k: (to_hans(v) if isinstance(v, str) else [[to_hans(a), to_hans(b)] for a, b in v]) for k, v in HOME["zh-Hant"].items()}
-APPS = ["https://happytaro0103.github.io/blackjack/", "https://happytaro0103.github.io/baccarat-trainer/"]
+APPS = ["https://happytaro0103.github.io/blackjack/", "https://happytaro0103.github.io/baccarat/"]
 
 GLOBE = ('<svg class="globe" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="1.8"/>'
          '<path d="M2 12h20M12 2c2.8 2.9 4.2 6.2 4.2 10S14.8 19.1 12 22M12 2C9.2 4.9 7.8 8.2 7.8 12s1.4 7.1 4.2 10" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>')
