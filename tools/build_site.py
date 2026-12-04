@@ -81,9 +81,10 @@ CSS_HOME = """
 # プライバシーポリシー・お問い合わせ
 CSS_LEGAL = """
   /* 画面の高さに固定し、ヘッダーとフッターは上下に残して本文だけをスクロールする（ブラックジャック版の記事ページと同じ作り）。
-     背景のグラデーションも画面の高さに合わせて塗られるので、各アプリのメニューと同じ色に見える */
-  html, body{ height:100%; overflow:hidden; }
-  body{ position:fixed; top:0; right:0; bottom:0; left:0; min-height:0; line-height:1.8; padding-top:calc(env(safe-area-inset-top) + 24px); }
+     背景のグラデーションも画面の高さに合わせて塗られるので、各アプリのメニューと同じ色に見える。
+     固定は body だけで行い、html には高さ・スクロールの指定をしない（付けると Safari の下のバーの裏に明るい緑の帯が出る） */
+  html, body{ overscroll-behavior:none; }
+  body{ position:fixed; top:0; right:0; bottom:0; left:0; min-height:0; overflow:hidden; line-height:1.8; padding-top:calc(env(safe-area-inset-top) + 24px); }
   header, main{ width:100%; max-width:640px; padding:0 calc(env(safe-area-inset-right) + 16px) 0 calc(env(safe-area-inset-left) + 16px); }
   header{ flex-shrink:0; }
   /* 本文の欄: 上下の端では本文がだんだん消える（にじみ。記事ページと同じ 14px） */
