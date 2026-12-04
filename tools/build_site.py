@@ -69,8 +69,8 @@ CSS_COMMON = """
 # トップページ: 上から サイト名・GAMES ロゴ・アプリの一覧・注意書き・フッター（各アプリのメニューと解説ガイドの目次にそろえる）
 CSS_HOME = """
   body{ line-height:1.6; }
-  h1{ font-size:clamp(0.85rem,2.2vw,1.15rem); font-weight:400; line-height:normal; letter-spacing:0.02em; opacity:0.92; margin:0 0 6px; text-align:center; }
-  h1{ flex-shrink:0; }
+  h1{ font-size:clamp(0.85rem,2.2vw,1.15rem); font-weight:400; line-height:normal; letter-spacing:0.02em; opacity:0.92; margin:0 0 6px; text-align:left; }
+  h1{ flex-shrink:0; align-self:stretch; padding:0 calc(env(safe-area-inset-right) + 10px) 0 calc(env(safe-area-inset-left) + 10px); }
   /* ロゴ・アプリの一覧・注意書きの欄。画面に収まらないときは、この欄だけがスクロールする */
   .wrap{ width:100%; max-width:560px; flex:1; min-height:0; overflow-y:auto; -webkit-overflow-scrolling:touch; overscroll-behavior:contain; display:flex; flex-direction:column; align-items:center;
          padding:0 calc(env(safe-area-inset-right) + 10px) 0 calc(env(safe-area-inset-left) + 10px); }
@@ -98,9 +98,12 @@ CSS_LEGAL = """
   body{ line-height:1.85;
         padding:calc(env(safe-area-inset-top) + 8px) calc(env(safe-area-inset-right) + 10px) 0 calc(env(safe-area-inset-left) + 10px); }
   /* 一番上のサイト名: 各アプリと同じ「ゲーム学習トレーナー / ページ名」。親ページへのリンクは普通の太さの緑・下線なし */
-  header{ flex-shrink:0; width:100%; max-width:720px; margin:0 auto 6px; text-align:center; text-wrap:balance;
+  /* 左ぞろえで1行。狭いときは「ゲーム学習トレーナー」を「…」で省く（各アプリの上段と同じ） */
+  header{ flex-shrink:0; width:100%; max-width:720px; margin:0 auto 6px; display:flex; white-space:nowrap; min-width:0; text-align:left;
           font-size:clamp(0.85rem,2.2vw,1.15rem); line-height:normal; letter-spacing:0.02em; opacity:0.92; }
-  header .site-parent{ font-weight:400; text-decoration:none; }
+  header > *{ flex-shrink:0; }
+  header > .site-parent{ flex-shrink:1; min-width:3em; overflow:hidden; text-overflow:ellipsis; font-weight:400; text-decoration:none; }
+  header .sep{ white-space:pre; }
   /* 本文の欄: 上下の端では本文がだんだん消える（にじみ。記事ページと同じ 14px） */
   .page-content{ flex:1; min-height:0; width:100%; overflow-y:auto; -webkit-overflow-scrolling:touch; overscroll-behavior:contain;
                  padding:14px 6px;
@@ -260,7 +263,7 @@ def policies(lang, fn):
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8958269603705149" crossorigin="anonymous"></script>
 </head>
 <body>
-<header><a class="site-parent" href="{BASE + L["dir"]}">{L["site"]}</a> / {L["foot"][0]}</header>
+<header><a class="site-parent" href="{BASE + L["dir"]}">{L["site"]}</a><span class="sep"> / </span><span>{L["foot"][0]}</span></header>
 <div class="tabs" role="tablist">{tabs}</div>
 <div class="page-content pager">
 {secs}</div>
@@ -300,7 +303,7 @@ def legal(lang, fn):
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8958269603705149" crossorigin="anonymous"></script>
 </head>
 <body>
-<header><a class="site-parent" href="{BASE + L["dir"]}">{L["site"]}</a> / {title}</header>
+<header><a class="site-parent" href="{BASE + L["dir"]}">{L["site"]}</a><span class="sep"> / </span><span>{title}</span></header>
 <div class="page-content">
 <main>
 <article>
