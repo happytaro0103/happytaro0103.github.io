@@ -16,7 +16,7 @@ from t2s import to_hans
 BASE = "https://happytaro0103.github.io/"
 PAGES = ["terms.html", "contact.html"]            # フッターのリンク先
 POLICY = ["terms.html", "privacy-policy.html"]     # 規約・プライバシーのページの面の並び（上の切りかえの順）
-ICON_V = "4"   # ロゴ・アイコンの画像を差し替えたら上げる（同じ名前の画像を Safari が覚えたまま使うため）
+ICON_V = "5"   # ロゴ・アイコンの画像を差し替えたら上げる（同じ名前の画像を Safari が覚えたまま使うため）
 ORDER = ["ja", "en", "zh-Hans", "zh-Hant", "ko", "es"]   # 言語の並び（ブラックジャック版・バカラ版と同じ）
 LANG = {
     "ja": dict(dir="", name="日本語", site="ゲーム学習トレーナー", foot=("規約・プライバシー", "お問い合わせ")),
