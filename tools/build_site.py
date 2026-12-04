@@ -16,7 +16,7 @@ from t2s import to_hans
 BASE = "https://happytaro0103.github.io/"
 PAGES = ["terms.html", "contact.html"]            # フッターのリンク先
 POLICY = ["terms.html", "privacy-policy.html"]     # 規約・プライバシーのページの面の並び（上の切りかえの順）
-ICON_V = "5"   # ロゴ・アイコンの画像を差し替えたら上げる（同じ名前の画像を Safari が覚えたまま使うため）
+ICON_V = "5"   # ロゴ・アイコンの画像を差し替えたら上げる（同じ名前の画像を Safari が覚えたまま使うため）。検索用の favicon.ico・site-icon-192.png には付けない（Google のためアドレスを固定）
 ORDER = ["ja", "en", "zh-Hans", "zh-Hant", "ko", "es"]   # 言語の並び（ブラックジャック版・バカラ版と同じ）
 LANG = {
     "ja": dict(dir="", name="日本語", site="ゲーム学習トレーナー", foot=("規約・プライバシー", "お問い合わせ")),
@@ -169,8 +169,9 @@ def head_common(lang, url, title, desc, alts):
 <meta property="og:description" content="{html.escape(desc, quote=True)}">
 <meta property="og:url" content="{url}">
 <meta property="og:image" content="{BASE}site-icon-512.png?v={ICON_V}">
-<link rel="icon" href="/favicon.ico?v={ICON_V}" sizes="48x48">
-<link rel="icon" type="image/png" href="/site-icon-192.png?v={ICON_V}" sizes="192x192">
+<!-- 検索結果のアイコン（Google）は、このアドレスから取られる。Google は「アドレスを変えないこと」としているので、版の番号（?v=）を付けず、今後も変えない -->
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" href="/site-icon-192.png" sizes="192x192">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png?v={ICON_V}">'''
 
 
