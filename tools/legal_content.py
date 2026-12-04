@@ -3,8 +3,8 @@
 """
 C = {
   'ja': {
-    'privacy-policy.html': ['プライバシーポリシー', 'ゲーム学習トレーナー（ブラックジャック基本戦略トレーナー・バカラ トレーナー）のプライバシーポリシーです。Cookie、広告配信、アクセス解析、免責事項について記載しています。', """
-<p>ゲーム学習トレーナー（ブラックジャック基本戦略トレーナー、バカラ トレーナーなど、このサイトで公開しているトレーナーと記事。以下「当サイト」）では、利用者のプライバシーを尊重し、個人情報および利用情報の適切な保護に努めます。</p>
+    'privacy-policy.html': ['プライバシーポリシー', 'ゲーム学習トレーナーのプライバシーポリシーです。Cookie、広告配信、アクセス解析、学習データの保存について記載しています。', """
+<p>ゲーム学習トレーナー（このサイトで公開しているトレーナーと記事。以下「当サイト」）では、利用者のプライバシーを尊重し、個人情報および利用情報の適切な保護に努めます。</p>
 
 <h2>1. 取得する情報について</h2>
 <p>当サイトでは、アクセス時にIPアドレス、ブラウザ情報、Cookie等の情報が、広告配信事業者などによって自動的に取得される場合があります。</p>
@@ -33,9 +33,7 @@ C = {
 <p>当サイトでは、アクセス解析ツールを利用する場合があります。これらのツールはトラフィックデータ収集のためにCookieを使用することがあります。</p>
 
 <h2>7. 免責事項</h2>
-<p>当サイトに掲載する情報は、できる限り正確な内容を提供するよう努めていますが、その正確性・完全性を保証するものではありません。</p>
-<p>当サイトの利用によって生じた損害等について、当サイト運営者は一切の責任を負いかねます。</p>
-<p>当サイトは、ゲームのルールと確率を学ぶための学習サイトであり、ギャンブルを勧めるものではありません。当サイトで紹介する戦略や確率は、勝利や利益を保証するものではありません。当サイトの情報をもとに行ったギャンブル等の結果（金銭的な損失を含む）について、当サイト運営者は一切の責任を負いません。</p>
+<p>免責事項は、<a href="./terms.html" data-tab="0">利用規約</a>をご確認ください。</p>
 
 <h2>8. 外部リンクについて</h2>
 <p>当サイトには外部サイトへのリンクが含まれる場合があります。リンク先サイトで提供される情報、サービス等について当サイトは責任を負いません。</p>
@@ -46,9 +44,9 @@ C = {
 <h2>10. お問い合わせ</h2>
 <p>本ポリシーに関するお問い合わせは、<a href="./contact.html">お問い合わせページ</a>で案内している連絡先（GitHub Issues）よりお願いいたします。なお、GitHub Issues に投稿された内容は公開され、GitHub社のプライバシーポリシーに従って取り扱われます。</p>
 
-<p class="enacted-date">制定日：2026年7月11日<br>改定日：2026年12月3日</p>
+<p class="enacted-date">制定日：2026年7月11日<br>改定日：2026年12月4日</p>
 """],
-    'contact.html': ['お問い合わせ', 'ゲーム学習トレーナー（ブラックジャック基本戦略トレーナー・バカラ トレーナー）へのお問い合わせ方法のご案内です。不具合報告やご意見はGitHub Issuesで受け付けています。', """
+    'contact.html': ['お問い合わせ', 'ゲーム学習トレーナーへのお問い合わせ方法のご案内です。不具合報告やご意見はGitHub Issuesで受け付けています。', """
 <p>
 アプリの不具合報告、ご意見・ご感想、掲載内容に関するお問い合わせなどは、下記の連絡先までお寄せください。内容を確認の上、必要に応じてご返信いたします。
 </p>
@@ -56,8 +54,8 @@ C = {
 <div class="contact-box">
 <h2>GitHub Issues（不具合報告・ご要望）</h2>
 <p>GitHubアカウントをお持ちの方は、Issues から投稿していただけます。受付先はアプリごとに分かれています。該当するアプリの Issues からお寄せください（サイト全体についてはどちらからでも構いません）。</p>
-<p><a href="https://github.com/happytaro0103/blackjack-trainer/issues" target="_blank" rel="noopener noreferrer">ブラックジャック基本戦略トレーナーの Issues を開く</a></p>
-<p><a href="https://github.com/happytaro0103/baccarat-trainer/issues" target="_blank" rel="noopener noreferrer">バカラ トレーナーの Issues を開く</a></p>
+<p><a href="https://github.com/happytaro0103/blackjack-trainer/issues" target="_blank" rel="noopener noreferrer">ブラックジャックの Issues を開く</a></p>
+<p><a href="https://github.com/happytaro0103/baccarat-trainer/issues" target="_blank" rel="noopener noreferrer">バカラの Issues を開く</a></p>
 </div>
 
 <div class="contact-box">
@@ -73,8 +71,8 @@ C = {
 """],
   },
   'en': {
-    'privacy-policy.html': ['Privacy Policy', 'Privacy policy for Game Learning Trainer (Blackjack Basic Strategy Trainer and Baccarat Trainer), covering cookies, advertising, analytics and disclaimers.', """
-<p>Game Learning Trainer (the trainers and articles published on this site, such as the Blackjack Basic Strategy Trainer and the Baccarat Trainer; "this site") respects your privacy and works to protect personal and usage information appropriately.</p>
+    'privacy-policy.html': ['Privacy Policy', 'Privacy policy for Game Learning Trainer, covering cookies, advertising, analytics and saved learning data.', """
+<p>Game Learning Trainer (the trainers and articles published on this site; "this site") respects your privacy and works to protect personal and usage information appropriately.</p>
 
 <h2>1. Information collected</h2>
 <p>When you visit this site, information such as your IP address, browser information and cookies may be collected automatically by advertising providers and similar services.</p>
@@ -103,9 +101,7 @@ C = {
 <p>This site may use analytics tools. These tools may use cookies to collect traffic data.</p>
 
 <h2>7. Disclaimer</h2>
-<p>We try to keep the information on this site accurate, but we do not guarantee its accuracy or completeness.</p>
-<p>The operator of this site accepts no responsibility for any damage arising from the use of this site.</p>
-<p>This site is a learning site about the rules and probabilities of games; it does not encourage gambling. The strategies and probabilities described on this site do not guarantee winning or profit. The operator of this site accepts no responsibility for the results of any gambling or other activity based on the information on this site, including financial losses.</p>
+<p>For our disclaimer, please see the <a href="./terms.html" data-tab="0">Terms of Use</a>.</p>
 
 <h2>8. External links</h2>
 <p>This site may contain links to external sites. We are not responsible for the information or services provided on linked sites.</p>
@@ -116,9 +112,9 @@ C = {
 <h2>10. Contact</h2>
 <p>For questions about this policy, please use the contact method (GitHub Issues) listed on the <a href="./contact.html">contact page</a>. Posts on GitHub Issues are public and are handled under GitHub's privacy policy.</p>
 
-<p class="enacted-date">Established: July 11, 2026<br>Last updated: December 3, 2026</p>
+<p class="enacted-date">Established: July 11, 2026<br>Last updated: December 4, 2026</p>
 """],
-    'contact.html': ['Contact', 'How to contact Game Learning Trainer (Blackjack Basic Strategy Trainer and Baccarat Trainer). Bug reports and feedback are welcome on GitHub Issues.', """
+    'contact.html': ['Contact', 'How to contact Game Learning Trainer. Bug reports and feedback are welcome on GitHub Issues.', """
 <p>
 For bug reports, feedback, or questions about the content, please use the contact options below. We will review your message and reply if needed.
 </p>
@@ -126,8 +122,8 @@ For bug reports, feedback, or questions about the content, please use the contac
 <div class="contact-box">
 <h2>GitHub Issues (bug reports and requests)</h2>
 <p>If you have a GitHub account, you can post on Issues. Each app has its own Issues page; please post on the one for the app concerned (for the site as a whole, either is fine).</p>
-<p><a href="https://github.com/happytaro0103/blackjack-trainer/issues" target="_blank" rel="noopener noreferrer">Open Issues for the Blackjack Basic Strategy Trainer</a></p>
-<p><a href="https://github.com/happytaro0103/baccarat-trainer/issues" target="_blank" rel="noopener noreferrer">Open Issues for the Baccarat Trainer</a></p>
+<p><a href="https://github.com/happytaro0103/blackjack-trainer/issues" target="_blank" rel="noopener noreferrer">Open Issues for Blackjack</a></p>
+<p><a href="https://github.com/happytaro0103/baccarat-trainer/issues" target="_blank" rel="noopener noreferrer">Open Issues for Baccarat</a></p>
 </div>
 
 <div class="contact-box">
@@ -143,8 +139,8 @@ For bug reports, feedback, or questions about the content, please use the contac
 """],
   },
   'es': {
-    'privacy-policy.html': ['Política de privacidad', 'Política de privacidad de Game Learning Trainer (Entrenador de estrategia básica de blackjack y Entrenador de baccarat): cookies, publicidad, analítica y descargo de responsabilidad.', """
-<p>Game Learning Trainer (los entrenadores y artículos publicados en este sitio, como el Entrenador de estrategia básica de blackjack y el Entrenador de baccarat; «este sitio») respeta tu privacidad y procura proteger adecuadamente la información personal y de uso.</p>
+    'privacy-policy.html': ['Política de privacidad', 'Política de privacidad de Game Learning Trainer: cookies, publicidad, analítica y datos de aprendizaje guardados.', """
+<p>Game Learning Trainer (los entrenadores y artículos publicados en este sitio; «este sitio») respeta tu privacidad y procura proteger adecuadamente la información personal y de uso.</p>
 
 <h2>1. Información recopilada</h2>
 <p>Cuando visitas este sitio, información como tu dirección IP, datos del navegador y cookies puede ser recopilada automáticamente por proveedores de publicidad y servicios similares.</p>
@@ -173,9 +169,7 @@ For bug reports, feedback, or questions about the content, please use the contac
 <p>Este sitio puede usar herramientas de analítica. Estas herramientas pueden usar cookies para recopilar datos de tráfico.</p>
 
 <h2>7. Descargo de responsabilidad</h2>
-<p>Procuramos que la información de este sitio sea correcta, pero no garantizamos su exactitud ni que esté completa.</p>
-<p>El responsable de este sitio no acepta ninguna responsabilidad por los daños derivados de su uso.</p>
-<p>Este sitio es un sitio de aprendizaje sobre las reglas y probabilidades de los juegos; no fomenta las apuestas. Las estrategias y probabilidades que se explican en este sitio no garantizan ganar ni obtener beneficios. El responsable de este sitio no se hace responsable de los resultados de apuestas u otras actividades basadas en la información de este sitio, incluidas las pérdidas económicas.</p>
+<p>Consulta el descargo de responsabilidad en los <a href="./terms.html" data-tab="0">Términos de uso</a>.</p>
 
 <h2>8. Enlaces externos</h2>
 <p>Este sitio puede contener enlaces a sitios externos. No somos responsables de la información ni de los servicios que ofrezcan.</p>
@@ -186,16 +180,16 @@ For bug reports, feedback, or questions about the content, please use the contac
 <h2>10. Contacto</h2>
 <p>Para preguntas sobre esta política, usa el medio de contacto (GitHub Issues) indicado en la <a href="./contact.html">página de contacto</a>. Las publicaciones en GitHub Issues son públicas y se gestionan según la política de privacidad de GitHub.</p>
 
-<p class="enacted-date">Establecida: 11 de julio de 2026<br>Última actualización: 3 de diciembre de 2026</p>
+<p class="enacted-date">Establecida: 11 de julio de 2026<br>Última actualización: 4 de diciembre de 2026</p>
 """],
-    'contact.html': ['Contacto', 'Cómo contactar con Game Learning Trainer (Entrenador de estrategia básica de blackjack y Entrenador de baccarat). Los informes de errores y comentarios son bienvenidos en GitHub Issues.', """
+    'contact.html': ['Contacto', 'Cómo contactar con Game Learning Trainer. Los informes de errores y comentarios son bienvenidos en GitHub Issues.', """
 <p>Para informar de errores, enviar comentarios o hacer preguntas sobre el contenido, usa las opciones de contacto de abajo. Revisaremos tu mensaje y responderemos si es necesario.</p>
 
 <div class="contact-box">
 <h2>GitHub Issues (errores y sugerencias)</h2>
 <p>Si tienes una cuenta de GitHub, puedes publicar en Issues. Cada aplicación tiene su propia página de Issues; publica en la de la aplicación correspondiente (para el sitio en general, cualquiera de las dos sirve).</p>
-<p><a href="https://github.com/happytaro0103/blackjack-trainer/issues" target="_blank" rel="noopener noreferrer">Abrir Issues del Entrenador de estrategia básica de blackjack</a></p>
-<p><a href="https://github.com/happytaro0103/baccarat-trainer/issues" target="_blank" rel="noopener noreferrer">Abrir Issues del Entrenador de baccarat</a></p>
+<p><a href="https://github.com/happytaro0103/blackjack-trainer/issues" target="_blank" rel="noopener noreferrer">Abrir Issues de Blackjack</a></p>
+<p><a href="https://github.com/happytaro0103/baccarat-trainer/issues" target="_blank" rel="noopener noreferrer">Abrir Issues de Baccarat</a></p>
 </div>
 
 <div class="contact-box">
@@ -209,8 +203,8 @@ For bug reports, feedback, or questions about the content, please use the contac
 """],
   },
   'zh-Hant': {
-    'privacy-policy.html': ['隱私權政策', 'Game Learning Trainer（21點基本策略訓練器、百家樂訓練器）的隱私權政策，說明Cookie、廣告、流量分析與免責事項。', """
-<p>Game Learning Trainer（本網站公開的21點基本策略訓練器、百家樂訓練器等訓練器與文章，以下稱「本網站」）尊重使用者的隱私，並致力於妥善保護個人資料與使用資訊。</p>
+    'privacy-policy.html': ['隱私權政策', 'Game Learning Trainer的隱私權政策，說明Cookie、廣告、流量分析與學習資料的儲存。', """
+<p>Game Learning Trainer（本網站公開的訓練器與文章，以下稱「本網站」）尊重使用者的隱私，並致力於妥善保護個人資料與使用資訊。</p>
 
 <h2>1. 取得的資訊</h2>
 <p>造訪本網站時，廣告服務商等可能會自動取得IP位址、瀏覽器資訊、Cookie等資訊。</p>
@@ -239,9 +233,7 @@ For bug reports, feedback, or questions about the content, please use the contac
 <p>本網站可能使用流量分析工具。這些工具可能會使用Cookie收集流量資料。</p>
 
 <h2>7. 免責事項</h2>
-<p>本網站盡力提供正確的資訊，但不保證其正確性與完整性。</p>
-<p>對於因使用本網站而產生的任何損害，本網站經營者概不負責。</p>
-<p>本網站是學習遊戲規則與機率的學習網站，並不鼓勵賭博。本網站介紹的策略與機率並不保證獲勝或獲利。對於依據本網站資訊進行賭博等行為的結果（包括金錢上的損失），本網站經營者概不負責。</p>
+<p>免責事項請參閱<a href="./terms.html" data-tab="0">使用條款</a>。</p>
 
 <h2>8. 外部連結</h2>
 <p>本網站可能包含外部網站的連結。對於連結網站提供的資訊與服務，本網站不負任何責任。</p>
@@ -252,16 +244,16 @@ For bug reports, feedback, or questions about the content, please use the contac
 <h2>10. 聯絡方式</h2>
 <p>關於本政策的問題，請透過<a href="./contact.html">聯絡我們</a>頁面中的聯絡方式（GitHub Issues）聯繫。發佈在GitHub Issues的內容會公開，並依GitHub的隱私權政策處理。</p>
 
-<p class="enacted-date">制定日：2026年7月11日<br>最後更新：2026年12月3日</p>
+<p class="enacted-date">制定日：2026年7月11日<br>最後更新：2026年12月4日</p>
 """],
-    'contact.html': ['聯絡我們', 'Game Learning Trainer（21點基本策略訓練器、百家樂訓練器）的聯絡方式。歡迎透過GitHub Issues回報問題或提供意見。', """
+    'contact.html': ['聯絡我們', 'Game Learning Trainer的聯絡方式。歡迎透過GitHub Issues回報問題或提供意見。', """
 <p>回報程式問題、提供意見或詢問內容相關問題，請使用下列聯絡方式。確認內容後，必要時會回覆。</p>
 
 <div class="contact-box">
 <h2>GitHub Issues（問題回報與建議）</h2>
 <p>擁有GitHub帳號的使用者可以在Issues發文。每個應用程式有各自的Issues頁面，請在相關應用程式的Issues發文（關於整個網站的問題，在任一個發文都可以）。</p>
-<p><a href="https://github.com/happytaro0103/blackjack-trainer/issues" target="_blank" rel="noopener noreferrer">開啟21點基本策略訓練器的Issues</a></p>
-<p><a href="https://github.com/happytaro0103/baccarat-trainer/issues" target="_blank" rel="noopener noreferrer">開啟百家樂訓練器的Issues</a></p>
+<p><a href="https://github.com/happytaro0103/blackjack-trainer/issues" target="_blank" rel="noopener noreferrer">開啟21點的Issues</a></p>
+<p><a href="https://github.com/happytaro0103/baccarat-trainer/issues" target="_blank" rel="noopener noreferrer">開啟百家樂的Issues</a></p>
 </div>
 
 <div class="contact-box">
@@ -275,8 +267,8 @@ For bug reports, feedback, or questions about the content, please use the contac
 """],
   },
   'ko': {
-    'privacy-policy.html': ['개인정보 처리방침', 'Game Learning Trainer(블랙잭 기본 전략 트레이너·바카라 트레이너)의 개인정보 처리방침입니다. 쿠키, 광고, 분석, 면책 사항에 대해 설명합니다.', """
-<p>Game Learning Trainer(블랙잭 기본 전략 트레이너, 바카라 트레이너 등 이 사이트에서 공개하는 트레이너와 글. 이하 「이 사이트」)는 이용자의 개인정보를 존중하며, 개인정보와 이용 정보를 적절히 보호하기 위해 노력합니다.</p>
+    'privacy-policy.html': ['개인정보 처리방침', 'Game Learning Trainer의 개인정보 처리방침입니다. 쿠키, 광고, 분석, 학습 데이터 저장에 대해 설명합니다.', """
+<p>Game Learning Trainer(이 사이트에서 공개하는 트레이너와 글. 이하 「이 사이트」)는 이용자의 개인정보를 존중하며, 개인정보와 이용 정보를 적절히 보호하기 위해 노력합니다.</p>
 
 <h2>1. 수집하는 정보</h2>
 <p>이 사이트에 접속하면 IP 주소, 브라우저 정보, 쿠키 등의 정보가 광고 사업자 등에 의해 자동으로 수집될 수 있습니다.</p>
@@ -305,9 +297,7 @@ For bug reports, feedback, or questions about the content, please use the contac
 <p>이 사이트는 분석 도구를 이용할 수 있습니다. 분석 도구는 트래픽 데이터를 수집하기 위해 쿠키를 사용할 수 있습니다.</p>
 
 <h2>7. 면책 사항</h2>
-<p>이 사이트의 정보는 가능한 한 정확하도록 노력하지만, 정확성이나 완전성을 보장하지는 않습니다.</p>
-<p>이 사이트의 운영자는 이 사이트의 이용으로 발생한 어떠한 손해에 대해서도 책임을 지지 않습니다.</p>
-<p>이 사이트는 게임의 규칙과 확률을 배우기 위한 학습 사이트이며, 도박을 권장하지 않습니다. 이 사이트에서 소개하는 전략과 확률은 승리나 이익을 보장하지 않습니다. 이 사이트의 정보를 바탕으로 한 도박 등의 결과(금전적 손실 포함)에 대해 이 사이트 운영자는 일절 책임지지 않습니다.</p>
+<p>면책 사항은 <a href="./terms.html" data-tab="0">이용약관</a>을 확인해 주세요.</p>
 
 <h2>8. 외부 링크</h2>
 <p>이 사이트에는 외부 사이트로 가는 링크가 포함될 수 있습니다. 링크된 사이트에서 제공하는 정보나 서비스에 대해서는 책임을 지지 않습니다.</p>
@@ -318,9 +308,9 @@ For bug reports, feedback, or questions about the content, please use the contac
 <h2>10. 문의</h2>
 <p>이 방침에 관한 문의는 <a href="./contact.html">문의 페이지</a>에 적힌 방법(GitHub Issues)으로 해 주세요. GitHub Issues에 올린 글은 공개되며, GitHub의 개인정보 처리방침에 따라 처리됩니다.</p>
 
-<p class="enacted-date">제정일: 2026년 7월 11일<br>최종 수정일: 2026년 12월 3일</p>
+<p class="enacted-date">제정일: 2026년 7월 11일<br>최종 수정일: 2026년 12월 4일</p>
 """],
-    'contact.html': ['문의', 'Game Learning Trainer(블랙잭 기본 전략 트레이너·바카라 트레이너) 문의 방법. 버그 신고와 의견은 GitHub Issues로 보내 주세요.', """
+    'contact.html': ['문의', 'Game Learning Trainer 문의 방법. 버그 신고와 의견은 GitHub Issues로 보내 주세요.', """
 <p>
 버그 신고, 의견, 내용에 관한 질문은 아래 방법으로 연락해 주세요. 내용을 확인한 뒤 필요한 경우 답변합니다.
 </p>
@@ -328,8 +318,8 @@ For bug reports, feedback, or questions about the content, please use the contac
 <div class="contact-box">
 <h2>GitHub Issues (버그 신고·요청)</h2>
 <p>GitHub 계정이 있으면 Issues에 글을 올릴 수 있습니다. 앱마다 Issues가 따로 있으니, 해당 앱의 Issues에 올려 주세요(사이트 전체에 관한 내용은 어느 쪽이든 괜찮습니다).</p>
-<p><a href="https://github.com/happytaro0103/blackjack-trainer/issues" target="_blank" rel="noopener noreferrer">블랙잭 기본 전략 트레이너의 Issues 열기</a></p>
-<p><a href="https://github.com/happytaro0103/baccarat-trainer/issues" target="_blank" rel="noopener noreferrer">바카라 트레이너의 Issues 열기</a></p>
+<p><a href="https://github.com/happytaro0103/blackjack-trainer/issues" target="_blank" rel="noopener noreferrer">블랙잭 Issues 열기</a></p>
+<p><a href="https://github.com/happytaro0103/baccarat-trainer/issues" target="_blank" rel="noopener noreferrer">바카라 Issues 열기</a></p>
 </div>
 
 <div class="contact-box">
@@ -374,4 +364,139 @@ HOME = {
     apps=[['블랙잭', '문제를 풀면서 히트·스탠드 등 올바른 판단을 익힙니다. 실전 연습·전략표·해설 포함'],
           ['바카라', '문제를 풀면서 점수 계산법과 세 번째 카드 규칙을 익힙니다. 실전 연습·해설 포함']],
     note='학습·오락 목적의 정보 사이트입니다. |도박을 권하지 않습니다.'),
+}
+
+
+# 利用規約（規約・プライバシーのページの1枚目）。tools/build_site.py が C[言語]["terms.html"] に入れる
+TERMS = {
+  'ja': ['利用規約', 'ゲーム学習トレーナーの利用規約です。学習・娯楽目的のサイトであること、情報の正確性、損害の責任などについて記載しています。', """
+<p>ゲーム学習トレーナー（このサイトで公開しているトレーナーと記事。以下「当サイト」）をご利用になる前に、次の内容をご確認ください。当サイトをご利用になった時点で、この規約に同意したものとみなします。</p>
+
+<h2>1. 学習・娯楽を目的としたサイトです</h2>
+<p>当サイトは、カードゲームのルールと確率を学ぶための、学習・娯楽を目的とした情報サイトです。ギャンブル（賭博）を勧めるものではありません。当サイトで実際のお金を賭けることはできません。</p>
+
+<h2>2. 勝利や利益を保証するものではありません</h2>
+<p>当サイトで紹介する戦略や確率は、ゲームの仕組みを理解するためのものです。どのように遊んでも、勝利や利益を保証するものではありません。基本戦略どおりに遊んでも、カジノ側が有利であることに変わりはありません。</p>
+
+<h2>3. 情報の正確性について</h2>
+<p>当サイトは、できる限り正確な情報を提供するよう努めていますが、その正確性・完全性・最新性を保証するものではありません。ルールや配当は、カジノや地域によって異なることがあります。</p>
+
+<h2>4. 損害について</h2>
+<p>当サイトの利用、または当サイトの情報をもとに行ったギャンブル等の結果（金銭的な損失を含む）について、当サイト運営者は一切の責任を負いません。</p>
+
+<h2>5. 法令の遵守について</h2>
+<p>賭博に関する法律は、国や地域によって異なります。お住まいの国や地域の法令に従ってください。日本国内では、法律で認められたものを除き、賭博は禁止されています。</p>
+
+<h2>6. のめり込みについて</h2>
+<p>ギャンブルにのめり込んでいると感じたら、ひとりで抱え込まず、家族や専門の相談窓口に相談してください。</p>
+
+<h2>7. 本規約の変更</h2>
+<p>本規約の内容は、必要に応じて予告なく変更することがあります。</p>
+
+<p class="enacted-date">制定日：2026年12月4日</p>
+"""],
+  'en': ['Terms of Use', 'Terms of use for Game Learning Trainer: a site for learning and entertainment, accuracy of information, responsibility for damages and more.', """
+<p>Please read the following before using Game Learning Trainer (the trainers and articles published on this site; "this site"). By using this site, you agree to these terms.</p>
+
+<h2>1. A site for learning and entertainment</h2>
+<p>This site is an information site for learning the rules and probabilities of card games, for learning and entertainment. It does not encourage gambling. You cannot bet real money on this site.</p>
+
+<h2>2. No guarantee of winning or profit</h2>
+<p>The strategies and probabilities on this site are meant to help you understand how the games work. No way of playing guarantees winning or profit. Even if you play by basic strategy, the casino still has the edge.</p>
+
+<h2>3. Accuracy of information</h2>
+<p>We try to provide accurate information, but we do not guarantee that it is accurate, complete or up to date. Rules and payouts may differ between casinos and regions.</p>
+
+<h2>4. Damages</h2>
+<p>The operator of this site accepts no responsibility for the use of this site or for the results of gambling or other activities based on its information (including financial losses).</p>
+
+<h2>5. Following the law</h2>
+<p>Gambling laws differ by country and region. Please follow the laws where you live. In Japan, gambling is prohibited except where permitted by law.</p>
+
+<h2>6. If gambling becomes a problem</h2>
+<p>If you feel that gambling is getting out of control, don't keep it to yourself. Talk to your family or a professional support service.</p>
+
+<h2>7. Changes to these terms</h2>
+<p>We may change these terms without notice when necessary.</p>
+
+<p class="enacted-date">Established: December 4, 2026</p>
+"""],
+  'es': ['Términos de uso', 'Términos de uso de Game Learning Trainer: un sitio para aprender y entretenerse, exactitud de la información, responsabilidad por daños y más.', """
+<p>Antes de usar Game Learning Trainer (los entrenadores y artículos publicados en este sitio; «este sitio»), lee lo siguiente. Al usar este sitio, aceptas estos términos.</p>
+
+<h2>1. Un sitio para aprender y entretenerse</h2>
+<p>Este sitio es un sitio informativo para aprender las reglas y probabilidades de los juegos de cartas, con fines de aprendizaje y entretenimiento. No fomenta los juegos de apuestas. En este sitio no se puede apostar dinero real.</p>
+
+<h2>2. No garantizamos ganancias</h2>
+<p>Las estrategias y probabilidades de este sitio sirven para entender cómo funcionan los juegos. Ninguna forma de jugar garantiza ganar ni obtener beneficios. Aunque juegues con la estrategia básica, la ventaja sigue siendo del casino.</p>
+
+<h2>3. Exactitud de la información</h2>
+<p>Procuramos ofrecer información correcta, pero no garantizamos que sea exacta, completa ni actual. Las reglas y los pagos pueden variar según el casino y la región.</p>
+
+<h2>4. Daños</h2>
+<p>El responsable de este sitio no acepta ninguna responsabilidad por el uso de este sitio ni por los resultados de apuestas u otras actividades basadas en su información (incluidas las pérdidas económicas).</p>
+
+<h2>5. Cumplimiento de la ley</h2>
+<p>Las leyes sobre los juegos de apuestas varían según el país y la región. Cumple las leyes del lugar donde vives. En Japón, los juegos de apuestas están prohibidos salvo en los casos permitidos por la ley.</p>
+
+<h2>6. Si el juego se convierte en un problema</h2>
+<p>Si sientes que el juego se te va de las manos, no lo guardes para ti: habla con tu familia o con un servicio de ayuda especializado.</p>
+
+<h2>7. Cambios en estos términos</h2>
+<p>Podemos cambiar estos términos sin previo aviso cuando sea necesario.</p>
+
+<p class="enacted-date">Establecidos: 4 de diciembre de 2026</p>
+"""],
+  'zh-Hant': ['使用條款', 'Game Learning Trainer的使用條款，說明本網站以學習與娛樂為目的、資訊的正確性與損害的責任等。', """
+<p>使用Game Learning Trainer（本網站公開的訓練器與文章，以下稱「本網站」）之前，請先確認以下內容。使用本網站即表示您同意本條款。</p>
+
+<h2>1. 本網站以學習與娛樂為目的</h2>
+<p>本網站是學習紙牌遊戲規則與機率、以學習與娛樂為目的的資訊網站，並不鼓勵賭博。本網站無法以真實金錢下注。</p>
+
+<h2>2. 不保證獲勝或獲利</h2>
+<p>本網站介紹的策略與機率，是為了理解遊戲的運作方式。無論怎麼玩，都不保證獲勝或獲利。即使依照基本策略遊玩，賭場仍然具有優勢。</p>
+
+<h2>3. 關於資訊的正確性</h2>
+<p>本網站盡力提供正確的資訊，但不保證其正確性、完整性與即時性。規則與賠率可能因賭場或地區而異。</p>
+
+<h2>4. 關於損害</h2>
+<p>對於使用本網站，或依據本網站資訊進行賭博等行為的結果（包括金錢上的損失），本網站經營者概不負責。</p>
+
+<h2>5. 關於遵守法令</h2>
+<p>有關賭博的法律因國家與地區而異。請遵守您所在國家或地區的法令。在日本，除法律允許者外，賭博是被禁止的。</p>
+
+<h2>6. 關於沉迷</h2>
+<p>如果您覺得自己沉迷於賭博，請不要獨自承受，向家人或專業的諮詢機構求助。</p>
+
+<h2>7. 本條款的變更</h2>
+<p>本條款的內容可能視需要變更，恕不另行通知。</p>
+
+<p class="enacted-date">制定日：2026年12月4日</p>
+"""],
+  'ko': ['이용약관', 'Game Learning Trainer의 이용약관입니다. 학습·오락 목적의 사이트라는 점, 정보의 정확성, 손해에 대한 책임 등에 대해 설명합니다.', """
+<p>Game Learning Trainer(이 사이트에서 공개하는 트레이너와 글. 이하 「이 사이트」)를 이용하기 전에 다음 내용을 확인해 주세요. 이 사이트를 이용하면 이 약관에 동의한 것으로 간주합니다.</p>
+
+<h2>1. 학습·오락을 위한 사이트입니다</h2>
+<p>이 사이트는 카드 게임의 규칙과 확률을 배우기 위한, 학습·오락 목적의 정보 사이트입니다. 도박을 권장하지 않습니다. 이 사이트에서는 실제 돈을 걸 수 없습니다.</p>
+
+<h2>2. 승리나 이익을 보장하지 않습니다</h2>
+<p>이 사이트에서 소개하는 전략과 확률은 게임의 구조를 이해하기 위한 것입니다. 어떻게 플레이하더라도 승리나 이익을 보장하지 않습니다. 기본 전략대로 플레이해도 카지노가 유리하다는 점은 변하지 않습니다.</p>
+
+<h2>3. 정보의 정확성</h2>
+<p>이 사이트는 가능한 한 정확한 정보를 제공하도록 노력하지만, 정확성·완전성·최신성을 보장하지는 않습니다. 규칙과 배당은 카지노나 지역에 따라 다를 수 있습니다.</p>
+
+<h2>4. 손해</h2>
+<p>이 사이트의 이용 또는 이 사이트의 정보를 바탕으로 한 도박 등의 결과(금전적 손실 포함)에 대해 이 사이트의 운영자는 일절 책임을 지지 않습니다.</p>
+
+<h2>5. 법령 준수</h2>
+<p>도박에 관한 법률은 나라와 지역에 따라 다릅니다. 거주하는 나라나 지역의 법령을 따라 주세요. 일본에서는 법률로 허용된 것을 제외하고 도박이 금지되어 있습니다.</p>
+
+<h2>6. 도박에 빠졌다고 느껴질 때</h2>
+<p>도박에 빠져 있다고 느껴지면 혼자 고민하지 말고 가족이나 전문 상담 기관에 상담해 주세요.</p>
+
+<h2>7. 약관의 변경</h2>
+<p>이 약관의 내용은 필요에 따라 예고 없이 변경될 수 있습니다.</p>
+
+<p class="enacted-date">제정일: 2026년 12월 4일</p>
+"""],
 }
