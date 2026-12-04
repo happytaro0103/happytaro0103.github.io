@@ -3,6 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="theme-color" content="#0a3d2e">
 <meta name="google-adsense-account" content="ca-pub-8958269603705149">
 <title>Política de privacidad | Game Learning Trainer</title>
 <meta name="description" content="Política de privacidad de Game Learning Trainer (Entrenador de estrategia básica de blackjack y Entrenador de baccarat): cookies, publicidad, analítica y descargo de responsabilidad.">
@@ -45,23 +46,33 @@
   select{ -webkit-tap-highlight-color:transparent; }
   select:focus{ outline:none; }
 
-  body{ line-height:1.8; padding-top:calc(env(safe-area-inset-top) + 24px); }
+  /* 画面の高さに固定し、ヘッダーとフッターは上下に残して本文だけをスクロールする（ブラックジャック版の記事ページと同じ作り）。
+     背景のグラデーションも画面の高さに合わせて塗られるので、各アプリのメニューと同じ色に見える */
+  html, body{ height:100%; overflow:hidden; }
+  body{ position:fixed; top:0; right:0; bottom:0; left:0; min-height:0; line-height:1.8; padding-top:calc(env(safe-area-inset-top) + 24px); }
   header, main{ width:100%; max-width:640px; padding:0 calc(env(safe-area-inset-right) + 16px) 0 calc(env(safe-area-inset-left) + 16px); }
-  main{ flex:1; }
+  header{ flex-shrink:0; }
+  /* 本文の欄: 上下の端では本文がだんだん消える（にじみ。記事ページと同じ 14px） */
+  .page-content{ flex:1; min-height:0; width:100%; overflow-y:auto; -webkit-overflow-scrolling:touch; overscroll-behavior:contain;
+                 display:flex; flex-direction:column; align-items:center; padding:10px 0 14px;
+                 -webkit-mask-image:linear-gradient(180deg,transparent 0,#000 14px,#000 calc(100% - 14px),transparent 100%);
+                 mask-image:linear-gradient(180deg,transparent 0,#000 14px,#000 calc(100% - 14px),transparent 100%); }
+  footer{ flex-shrink:0; }
   /* 一番上のサイト名: 各アプリと同じ「ゲーム学習トレーナー / ページ名」。親ページへのリンクは普通の太さの緑・下線なし */
-  header{ text-align:center; font-size:min(0.85rem, 3.9vw); letter-spacing:0.02em; margin-bottom:12px; text-wrap:balance; }
+  header{ text-align:center; font-size:min(0.85rem, 3.9vw); letter-spacing:0.02em; margin-bottom:2px; text-wrap:balance; }
   header .site-parent{ font-weight:400; text-decoration:none; }
   h1{ font-size:1.25rem; margin:0 0 16px; }
   h2{ font-size:1rem; margin:24px 0 8px; }
   p{ margin:0 0 12px; font-size:0.95rem; }
   .contact-box{ border-top:1px solid var(--border); padding-top:4px; margin-top:16px; }
   .note, .enacted-date{ color:var(--muted); font-size:0.85rem; }
-  footer{ margin-top:32px; }
+  footer{ margin-top:0; }
 </style>
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8958269603705149" crossorigin="anonymous"></script>
 </head>
 <body>
 <header><a class="site-parent" href="https://happytaro0103.github.io/es/">Game Learning Trainer</a> / Política de privacidad</header>
+<div class="page-content">
 <main>
 <article>
 <h1>Política de privacidad</h1>
@@ -110,6 +121,7 @@
 <p class="enacted-date">Establecida: 11 de julio de 2026<br>Última actualización: 3 de diciembre de 2026</p>
 </article>
 </main>
+</div>
 <footer>
   <p class="footer-links"><a href="./privacy-policy.html" aria-current="page">Política de privacidad</a><a href="./contact.html">Contacto</a></p>
   <label class="lang-picker" title="Language"><svg class="globe" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M2 12h20M12 2c2.8 2.9 4.2 6.2 4.2 10S14.8 19.1 12 22M12 2C9.2 4.9 7.8 8.2 7.8 12s1.4 7.1 4.2 10" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><select aria-label="Language / 言語" onchange="location.href=this.options[this.selectedIndex].dataset.href"><option value="ja" lang="ja" data-href="../privacy-policy.html">日本語</option><option value="en" lang="en" data-href="../en/privacy-policy.html">English</option><option value="zh-Hans" lang="zh-Hans" data-href="../zh-hans/privacy-policy.html">简体中文</option><option value="zh-Hant" lang="zh-Hant" data-href="../zh-hant/privacy-policy.html">繁體中文</option><option value="ko" lang="ko" data-href="../ko/privacy-policy.html">한국어</option><option value="es" lang="es" data-href="../es/privacy-policy.html" selected>Español</option></select></label>

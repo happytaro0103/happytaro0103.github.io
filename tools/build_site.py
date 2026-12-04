@@ -80,18 +80,27 @@ CSS_HOME = """
 
 # プライバシーポリシー・お問い合わせ
 CSS_LEGAL = """
-  body{ line-height:1.8; padding-top:calc(env(safe-area-inset-top) + 24px); }
+  /* 画面の高さに固定し、ヘッダーとフッターは上下に残して本文だけをスクロールする（ブラックジャック版の記事ページと同じ作り）。
+     背景のグラデーションも画面の高さに合わせて塗られるので、各アプリのメニューと同じ色に見える */
+  html, body{ height:100%; overflow:hidden; }
+  body{ position:fixed; top:0; right:0; bottom:0; left:0; min-height:0; line-height:1.8; padding-top:calc(env(safe-area-inset-top) + 24px); }
   header, main{ width:100%; max-width:640px; padding:0 calc(env(safe-area-inset-right) + 16px) 0 calc(env(safe-area-inset-left) + 16px); }
-  main{ flex:1; }
+  header{ flex-shrink:0; }
+  /* 本文の欄: 上下の端では本文がだんだん消える（にじみ。記事ページと同じ 14px） */
+  .page-content{ flex:1; min-height:0; width:100%; overflow-y:auto; -webkit-overflow-scrolling:touch; overscroll-behavior:contain;
+                 display:flex; flex-direction:column; align-items:center; padding:10px 0 14px;
+                 -webkit-mask-image:linear-gradient(180deg,transparent 0,#000 14px,#000 calc(100% - 14px),transparent 100%);
+                 mask-image:linear-gradient(180deg,transparent 0,#000 14px,#000 calc(100% - 14px),transparent 100%); }
+  footer{ flex-shrink:0; }
   /* 一番上のサイト名: 各アプリと同じ「ゲーム学習トレーナー / ページ名」。親ページへのリンクは普通の太さの緑・下線なし */
-  header{ text-align:center; font-size:min(0.85rem, 3.9vw); letter-spacing:0.02em; margin-bottom:12px; text-wrap:balance; }
+  header{ text-align:center; font-size:min(0.85rem, 3.9vw); letter-spacing:0.02em; margin-bottom:2px; text-wrap:balance; }
   header .site-parent{ font-weight:400; text-decoration:none; }
   h1{ font-size:1.25rem; margin:0 0 16px; }
   h2{ font-size:1rem; margin:24px 0 8px; }
   p{ margin:0 0 12px; font-size:0.95rem; }
   .contact-box{ border-top:1px solid var(--border); padding-top:4px; margin-top:16px; }
   .note, .enacted-date{ color:var(--muted); font-size:0.85rem; }
-  footer{ margin-top:32px; }
+  footer{ margin-top:0; }
 """
 
 
@@ -99,6 +108,7 @@ def head_common(lang, url, title, desc, alts):
     L = LANG[lang]
     return f'''<meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="theme-color" content="#0a3d2e">
 <meta name="google-adsense-account" content="ca-pub-8958269603705149">
 <title>{title}</title>
 <meta name="description" content="{html.escape(desc, quote=True)}">
@@ -200,12 +210,14 @@ def legal(lang, fn):
 </head>
 <body>
 <header><a class="site-parent" href="{BASE + L["dir"]}">{L["site"]}</a> / {title}</header>
+<div class="page-content">
 <main>
 <article>
 <h1>{title}</h1>
 {body.strip()}
 </article>
 </main>
+</div>
 {footer(lang, fn)}
 </body>
 </html>
