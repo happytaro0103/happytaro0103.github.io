@@ -4,7 +4,7 @@ happytaro0103 の GitHub Pages（ドメイン直下）です。
 
 ## 公開中のアプリ
 - [ブラックジャック基本戦略トレーナー](https://happytaro0103.github.io/blackjack/)（リポジトリ: [blackjack](https://github.com/happytaro0103/blackjack)）
-- [バカラ トレーナー](https://happytaro0103.github.io/baccarat-trainer/)（リポジトリ: [baccarat-trainer](https://github.com/happytaro0103/baccarat-trainer)）
+- [バカラ トレーナー](https://happytaro0103.github.io/baccarat/)（リポジトリ: [baccarat](https://github.com/happytaro0103/baccarat)）
 
 ## このリポジトリの役割
 - `ads.txt`、`robots.txt` … ドメイン直下に置く必要があるファイル

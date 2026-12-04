@@ -2,7 +2,7 @@
 // 使い方:  node tools/brand/make_brand.js 出力フォルダ ロゴの文字 [--logo=ロゴのファイル名] [--icon-prefix=アイコン名の頭]
 //   例) 親ページ   : node tools/brand/make_brand.js . Games --logo=site-logo.png --icon-prefix=site-
 //       BJ        : node tools/brand/make_brand.js ../blackjack Blackjack
-//       バカラ     : node tools/brand/make_brand.js ../baccarat-trainer Baccarat
+//       バカラ     : node tools/brand/make_brand.js ../baccarat Baccarat
 // 作るもの（アイコンはどのアプリも同じ絵。ロゴだけ下の文字が変わる）:
 //   {頭}icon-512.png・{頭}icon-192.png … ホーム画面に追加したとき（PWA）。緑の背景に記号（幅の84%）
 //   apple-touch-icon.png（180）        … iPhone のホーム画面

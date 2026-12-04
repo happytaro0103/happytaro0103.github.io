@@ -55,7 +55,7 @@ C = {
 <h2>GitHub Issues（不具合報告・ご要望）</h2>
 <p>GitHubアカウントをお持ちの方は、Issues から投稿していただけます。受付先はアプリごとに分かれています。該当するアプリの Issues からお寄せください（サイト全体についてはどちらからでも構いません）。</p>
 <p><a href="https://github.com/happytaro0103/blackjack/issues" target="_blank" rel="noopener noreferrer">ブラックジャックの Issues を開く</a></p>
-<p><a href="https://github.com/happytaro0103/baccarat-trainer/issues" target="_blank" rel="noopener noreferrer">バカラの Issues を開く</a></p>
+<p><a href="https://github.com/happytaro0103/baccarat/issues" target="_blank" rel="noopener noreferrer">バカラの Issues を開く</a></p>
 </div>
 
 <div class="contact-box">
@@ -123,7 +123,7 @@ For bug reports, feedback, or questions about the content, please use the contac
 <h2>GitHub Issues (bug reports and requests)</h2>
 <p>If you have a GitHub account, you can post on Issues. Each app has its own Issues page; please post on the one for the app concerned (for the site as a whole, either is fine).</p>
 <p><a href="https://github.com/happytaro0103/blackjack/issues" target="_blank" rel="noopener noreferrer">Open Issues for Blackjack</a></p>
-<p><a href="https://github.com/happytaro0103/baccarat-trainer/issues" target="_blank" rel="noopener noreferrer">Open Issues for Baccarat</a></p>
+<p><a href="https://github.com/happytaro0103/baccarat/issues" target="_blank" rel="noopener noreferrer">Open Issues for Baccarat</a></p>
 </div>
 
 <div class="contact-box">
@@ -189,7 +189,7 @@ For bug reports, feedback, or questions about the content, please use the contac
 <h2>GitHub Issues (errores y sugerencias)</h2>
 <p>Si tienes una cuenta de GitHub, puedes publicar en Issues. Cada aplicación tiene su propia página de Issues; publica en la de la aplicación correspondiente (para el sitio en general, cualquiera de las dos sirve).</p>
 <p><a href="https://github.com/happytaro0103/blackjack/issues" target="_blank" rel="noopener noreferrer">Abrir Issues de Blackjack</a></p>
-<p><a href="https://github.com/happytaro0103/baccarat-trainer/issues" target="_blank" rel="noopener noreferrer">Abrir Issues de Baccarat</a></p>
+<p><a href="https://github.com/happytaro0103/baccarat/issues" target="_blank" rel="noopener noreferrer">Abrir Issues de Baccarat</a></p>
 </div>
 
 <div class="contact-box">
@@ -253,7 +253,7 @@ For bug reports, feedback, or questions about the content, please use the contac
 <h2>GitHub Issues（問題回報與建議）</h2>
 <p>擁有GitHub帳號的使用者可以在Issues發文。每個應用程式有各自的Issues頁面，請在相關應用程式的Issues發文（關於整個網站的問題，在任一個發文都可以）。</p>
 <p><a href="https://github.com/happytaro0103/blackjack/issues" target="_blank" rel="noopener noreferrer">開啟21點的Issues</a></p>
-<p><a href="https://github.com/happytaro0103/baccarat-trainer/issues" target="_blank" rel="noopener noreferrer">開啟百家樂的Issues</a></p>
+<p><a href="https://github.com/happytaro0103/baccarat/issues" target="_blank" rel="noopener noreferrer">開啟百家樂的Issues</a></p>
 </div>
 
 <div class="contact-box">
@@ -319,7 +319,7 @@ For bug reports, feedback, or questions about the content, please use the contac
 <h2>GitHub Issues (버그 신고·요청)</h2>
 <p>GitHub 계정이 있으면 Issues에 글을 올릴 수 있습니다. 앱마다 Issues가 따로 있으니, 해당 앱의 Issues에 올려 주세요(사이트 전체에 관한 내용은 어느 쪽이든 괜찮습니다).</p>
 <p><a href="https://github.com/happytaro0103/blackjack/issues" target="_blank" rel="noopener noreferrer">블랙잭 Issues 열기</a></p>
-<p><a href="https://github.com/happytaro0103/baccarat-trainer/issues" target="_blank" rel="noopener noreferrer">바카라 Issues 열기</a></p>
+<p><a href="https://github.com/happytaro0103/baccarat/issues" target="_blank" rel="noopener noreferrer">바카라 Issues 열기</a></p>
 </div>
 
 <div class="contact-box">
