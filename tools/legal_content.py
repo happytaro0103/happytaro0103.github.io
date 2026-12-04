@@ -405,8 +405,11 @@ TERMS = {
 <h2>11. 本規約の変更</h2>
 <p>本規約の内容は、必要に応じて予告なく変更することがあります。変更後の規約は、このページに掲載した時点から効力を持ちます。変更したときは、このページの日付を更新します。</p>
 
-<h2>12. 準拠法</h2>
-<p>本規約は、日本の法律に従って解釈されます。</p>
+<h2>12. 準拠法・裁判管轄</h2>
+<p>本規約は、日本の法律に従って解釈されます。当サイトに関して争いが生じた場合は、東京地方裁判所を第一審の専属的合意管轄裁判所とします。ただし、お住まいの国や地域の法律で、これと異なる定め（消費者を守るための定めなど）が必ず適用される場合は、その定めに従います。</p>
+
+<h2>13. 規約の言語</h2>
+<p>本規約は日本語で作成しており、日本語の規約を正文とします。ほかの言語の規約は参考のための翻訳です。日本語の規約と翻訳の内容に違いがある場合は、日本語の規約が優先します。</p>
 
 <p class="enacted-date">制定日：2026年12月4日</p>
 """],
@@ -446,8 +449,11 @@ TERMS = {
 <h2>11. Changes to these terms</h2>
 <p>We may change these terms without notice when necessary. Changed terms take effect when they are posted on this page. When we change them, we update the date on this page.</p>
 
-<h2>12. Governing law</h2>
-<p>These terms are governed by the laws of Japan.</p>
+<h2>12. Governing law and jurisdiction</h2>
+<p>These terms are governed by the laws of Japan. Any dispute relating to this site shall be subject to the exclusive jurisdiction of the Tokyo District Court as the court of first instance. However, if the laws of your country or region require different rules to apply (such as rules that protect consumers), those rules apply.</p>
+
+<h2>13. Language of these terms</h2>
+<p>These terms are written in Japanese, and the Japanese version is the official text. Versions in other languages, including this one, are translations for reference only. If there is any difference between the Japanese version and a translation, the Japanese version prevails.</p>
 
 <p class="enacted-date">Established: December 4, 2026</p>
 """],
@@ -487,8 +493,11 @@ TERMS = {
 <h2>11. Cambios en estos términos</h2>
 <p>Podemos cambiar estos términos sin previo aviso cuando sea necesario. Los términos modificados entran en vigor cuando se publican en esta página. Cuando los cambiemos, actualizaremos la fecha de esta página.</p>
 
-<h2>12. Ley aplicable</h2>
-<p>Estos términos se rigen por las leyes de Japón.</p>
+<h2>12. Ley aplicable y jurisdicción</h2>
+<p>Estos términos se rigen por las leyes de Japón. Cualquier controversia relacionada con este sitio se someterá a la jurisdicción exclusiva del Tribunal de Distrito de Tokio como tribunal de primera instancia. No obstante, si las leyes de tu país o región exigen que se apliquen normas distintas (como las que protegen a los consumidores), se aplicarán esas normas.</p>
+
+<h2>13. Idioma de estos términos</h2>
+<p>Estos términos están redactados en japonés, y la versión en japonés es el texto oficial. Las versiones en otros idiomas, incluida esta, son traducciones solo de referencia. Si hay alguna diferencia entre la versión en japonés y una traducción, prevalece la versión en japonés.</p>
 
 <p class="enacted-date">Establecidos: 4 de diciembre de 2026</p>
 """],
@@ -528,8 +537,11 @@ TERMS = {
 <h2>11. 本條款的變更</h2>
 <p>本條款的內容可能視需要變更，恕不另行通知。變更後的條款自刊登於本頁面時起生效。變更時，會更新本頁面的日期。</p>
 
-<h2>12. 準據法</h2>
-<p>本條款依照日本法律解釋。</p>
+<h2>12. 準據法與管轄法院</h2>
+<p>本條款依照日本法律解釋。與本網站有關的爭議，以東京地方法院為第一審的專屬合意管轄法院。但若您所在國家或地區的法律規定必須適用不同的規定（例如保護消費者的規定），則依照該規定。</p>
+
+<h2>13. 條款的語言</h2>
+<p>本條款以日文撰寫，並以日文版為正式文本。其他語言的版本（包括本頁）僅為參考用的翻譯。日文版與翻譯的內容有差異時，以日文版為準。</p>
 
 <p class="enacted-date">制定日：2026年12月4日</p>
 """],
@@ -569,8 +581,11 @@ TERMS = {
 <h2>11. 약관의 변경</h2>
 <p>이 약관의 내용은 필요에 따라 예고 없이 변경될 수 있습니다. 변경된 약관은 이 페이지에 게시한 시점부터 효력을 가집니다. 변경할 때는 이 페이지의 날짜를 갱신합니다.</p>
 
-<h2>12. 준거법</h2>
-<p>이 약관은 일본 법률에 따라 해석됩니다.</p>
+<h2>12. 준거법·관할 법원</h2>
+<p>이 약관은 일본 법률에 따라 해석됩니다. 이 사이트와 관련하여 분쟁이 생긴 경우에는 도쿄 지방법원을 제1심의 전속적 합의 관할 법원으로 합니다. 다만, 거주하는 나라나 지역의 법률에 따라 이와 다른 규정(소비자를 보호하기 위한 규정 등)이 반드시 적용되는 경우에는 그 규정을 따릅니다.</p>
+
+<h2>13. 약관의 언어</h2>
+<p>이 약관은 일본어로 작성되었으며, 일본어 약관을 정본으로 합니다. 다른 언어의 약관(이 페이지 포함)은 참고용 번역입니다. 일본어 약관과 번역의 내용이 다른 경우에는 일본어 약관이 우선합니다.</p>
 
 <p class="enacted-date">제정일: 2026년 12월 4일</p>
 """],
