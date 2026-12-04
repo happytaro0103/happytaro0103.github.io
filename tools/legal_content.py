@@ -41,7 +41,10 @@ C = {
 <h2>9. プライバシーポリシーの変更</h2>
 <p>本ポリシーの内容は、法令の変更や運営上の必要に応じて、予告なく変更することがあります。</p>
 
-<h2>10. お問い合わせ</h2>
+<h2>10. プライバシーポリシーの言語</h2>
+<p>本ポリシーは日本語で作成しており、日本語のポリシーを正文とします。ほかの言語のポリシーは参考のための翻訳です。日本語のポリシーと翻訳の内容に違いがある場合は、日本語のポリシーが優先します。</p>
+
+<h2>11. お問い合わせ</h2>
 <p>本ポリシーに関するお問い合わせは、<a href="./contact.html">お問い合わせページ</a>で案内している連絡先（GitHub Issues）よりお願いいたします。なお、GitHub Issues に投稿された内容は公開され、GitHub社のプライバシーポリシーに従って取り扱われます。</p>
 
 <p class="enacted-date">制定日：2026年7月11日<br>改定日：2026年12月4日</p>
@@ -109,7 +112,10 @@ C = {
 <h2>9. Changes to this policy</h2>
 <p>This policy may be changed without notice due to changes in law or operational needs.</p>
 
-<h2>10. Contact</h2>
+<h2>10. Language of this policy</h2>
+<p>This policy is written in Japanese, and the Japanese version is the official text. Versions in other languages, including this one, are translations for reference only. If there is any difference between the Japanese version and a translation, the Japanese version prevails.</p>
+
+<h2>11. Contact</h2>
 <p>For questions about this policy, please use the contact method (GitHub Issues) listed on the <a href="./contact.html">contact page</a>. Posts on GitHub Issues are public and are handled under GitHub's privacy policy.</p>
 
 <p class="enacted-date">Established: July 11, 2026<br>Last updated: December 4, 2026</p>
@@ -177,7 +183,10 @@ For bug reports, feedback, or questions about the content, please use the contac
 <h2>9. Cambios en esta política</h2>
 <p>Esta política puede cambiar sin previo aviso por cambios en la ley o por necesidades de funcionamiento.</p>
 
-<h2>10. Contacto</h2>
+<h2>10. Idioma de esta política</h2>
+<p>Esta política está redactada en japonés, y la versión en japonés es el texto oficial. Las versiones en otros idiomas, incluida esta, son traducciones solo de referencia. Si hay alguna diferencia entre la versión en japonés y una traducción, prevalece la versión en japonés.</p>
+
+<h2>11. Contacto</h2>
 <p>Para preguntas sobre esta política, usa el medio de contacto (GitHub Issues) indicado en la <a href="./contact.html">página de contacto</a>. Las publicaciones en GitHub Issues son públicas y se gestionan según la política de privacidad de GitHub.</p>
 
 <p class="enacted-date">Establecida: 11 de julio de 2026<br>Última actualización: 4 de diciembre de 2026</p>
@@ -241,7 +250,10 @@ For bug reports, feedback, or questions about the content, please use the contac
 <h2>9. 隱私權政策的變更</h2>
 <p>本政策可能因法令變更或營運需要而變更，恕不另行通知。</p>
 
-<h2>10. 聯絡方式</h2>
+<h2>10. 隱私權政策的語言</h2>
+<p>本政策以日文撰寫，並以日文版為正式文本。其他語言的版本（包括本頁）僅為參考用的翻譯。日文版與翻譯的內容有差異時，以日文版為準。</p>
+
+<h2>11. 聯絡方式</h2>
 <p>關於本政策的問題，請透過<a href="./contact.html">聯絡我們</a>頁面中的聯絡方式（GitHub Issues）聯繫。發佈在GitHub Issues的內容會公開，並依GitHub的隱私權政策處理。</p>
 
 <p class="enacted-date">制定日：2026年7月11日<br>最後更新：2026年12月4日</p>
@@ -305,7 +317,10 @@ For bug reports, feedback, or questions about the content, please use the contac
 <h2>9. 방침의 변경</h2>
 <p>이 방침은 법령의 변경이나 운영상의 필요에 따라 예고 없이 변경될 수 있습니다.</p>
 
-<h2>10. 문의</h2>
+<h2>10. 방침의 언어</h2>
+<p>이 방침은 일본어로 작성되었으며, 일본어 방침을 정본으로 합니다. 다른 언어의 방침(이 페이지 포함)은 참고용 번역입니다. 일본어 방침과 번역의 내용이 다른 경우에는 일본어 방침이 우선합니다.</p>
+
+<h2>11. 문의</h2>
 <p>이 방침에 관한 문의는 <a href="./contact.html">문의 페이지</a>에 적힌 방법(GitHub Issues)으로 해 주세요. GitHub Issues에 올린 글은 공개되며, GitHub의 개인정보 처리방침에 따라 처리됩니다.</p>
 
 <p class="enacted-date">제정일: 2026년 7월 11일<br>최종 수정일: 2026년 12월 4일</p>
