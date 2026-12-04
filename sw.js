@@ -1,4 +1,4 @@
-// トレーナーは https://happytaro0103.github.io/blackjack-trainer/ に移転しました。
+// トレーナーは https://happytaro0103.github.io/blackjack/ に移転しました。
 // 以前ここで登録された Service Worker と保存データを削除し、自分自身の登録を解除します。
 self.addEventListener('install', () => self.skipWaiting());
 self.addEventListener('activate', (event) => {
