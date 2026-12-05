@@ -33,13 +33,13 @@
 <meta name="apple-mobile-web-app-title" content="Games">
 <link rel="manifest" href="/manifest.webmanifest">
 <style>
-  :root{ --bg:#0a3d2e; --bg2:#072b20; --link:#8fd6b4; --surface:rgba(255,255,255,0.06); --border:rgba(255,255,255,0.12); --muted:rgba(255,255,255,0.66); }
+  :root{ --bg:#0a3d2e; --bg2:#072b20; --text:#f4f1e8; --link:#8fd6b4; --surface:rgba(255,255,255,0.06); --border:rgba(255,255,255,0.12); --muted:rgba(244,241,232,0.66); }
   *{ box-sizing:border-box; }
   html{ -webkit-text-size-adjust:100%; text-size-adjust:100%; }
   /* 画面の作りは各アプリのトレーナーと同じ: body を画面の四辺に固定し、中の欄だけをスクロールする。
      html には高さ・スクロールの指定をしない（付けると Safari の下のバーの裏で背景のグラデーションが塗り直され、明るい緑の帯が出る） */
   html, body{ margin:0; overscroll-behavior:none; }
-  body{ position:fixed; top:0; right:0; bottom:0; left:0; overflow:hidden; color:#fff; display:flex; flex-direction:column; align-items:center;
+  body{ position:fixed; top:0; right:0; bottom:0; left:0; overflow:hidden; color:var(--text); display:flex; flex-direction:column; align-items:center;
         background:linear-gradient(180deg,var(--bg) 0%,var(--bg2) 100%) var(--bg); -webkit-font-smoothing:antialiased;
         font-family:-apple-system,BlinkMacSystemFont,"Hiragino Sans","Hiragino Kaku Gothic ProN","Noto Sans JP","Segoe UI","Yu Gothic UI",Meiryo,sans-serif;
         padding:calc(env(safe-area-inset-top) + 8px) 0 0; }
@@ -56,7 +56,7 @@
   footer .footer-links a{ color:var(--muted); text-decoration:none; white-space:nowrap; }
   footer .footer-links a:not(:first-child){ border-left:1px solid var(--border); padding-left:8px; margin-left:8px; }
   .lang-picker{ display:inline-flex; align-items:center; gap:5px; color:var(--muted); font-size:0.75rem; cursor:pointer; }
-  .lang-picker select{ background:var(--surface); color:#fff; border:1px solid var(--border); border-radius:8px; padding:3px 6px; font-size:0.75rem; font-family:inherit; }
+  .lang-picker select{ background:var(--surface); color:var(--text); border:1px solid var(--border); border-radius:8px; padding:3px 6px; font-size:0.75rem; font-family:inherit; }
   .lang-picker select option{ color:#000; }
   select{ -webkit-tap-highlight-color:transparent; }
   select:focus{ outline:none; }
@@ -73,7 +73,7 @@
   main{ width:100%; background:var(--surface); border:1px solid var(--border); border-radius:20px; padding:6px 18px; }
   ul.apps{ list-style:none; margin:0; padding:0; }
   ul.apps li + li{ border-top:1px solid var(--border); }
-  ul.apps a{ display:flex; align-items:center; gap:12px; padding:14px 2px; text-decoration:none; color:#fff; }
+  ul.apps a{ display:flex; align-items:center; gap:12px; padding:14px 2px; text-decoration:none; color:var(--text); }
   ul.apps a::after{ content:"›"; margin-left:auto; padding-left:8px; color:var(--link); font-size:1.4em; line-height:1; flex-shrink:0; }
   ul.apps .t{ display:block; color:var(--link); line-height:1.5; }
   ul.apps .d{ display:block; color:var(--muted); font-size:0.85rem; line-height:1.6; text-wrap:pretty; }
