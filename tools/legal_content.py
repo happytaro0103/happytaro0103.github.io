@@ -59,6 +59,7 @@ C = {
 <p>GitHubアカウントをお持ちの方は、Issues から投稿していただけます。受付先はアプリごとに分かれています。該当するアプリの Issues からお寄せください（サイト全体についてはどちらからでも構いません）。</p>
 <p><a href="https://github.com/happytaro0103/blackjack/issues" target="_blank" rel="noopener noreferrer">ブラックジャックの Issues を開く</a></p>
 <p><a href="https://github.com/happytaro0103/baccarat/issues" target="_blank" rel="noopener noreferrer">バカラの Issues を開く</a></p>
+<p><a href="https://github.com/happytaro0103/poker/issues" target="_blank" rel="noopener noreferrer">ポーカーの Issues を開く</a></p>
 </div>
 
 <div class="contact-box">
@@ -130,6 +131,7 @@ For bug reports, feedback, or questions about the content, please use the contac
 <p>If you have a GitHub account, you can post on Issues. Each app has its own Issues page; please post on the one for the app concerned (for the site as a whole, either is fine).</p>
 <p><a href="https://github.com/happytaro0103/blackjack/issues" target="_blank" rel="noopener noreferrer">Open Issues for Blackjack</a></p>
 <p><a href="https://github.com/happytaro0103/baccarat/issues" target="_blank" rel="noopener noreferrer">Open Issues for Baccarat</a></p>
+<p><a href="https://github.com/happytaro0103/poker/issues" target="_blank" rel="noopener noreferrer">Open Issues for Poker</a></p>
 </div>
 
 <div class="contact-box">
@@ -199,6 +201,7 @@ For bug reports, feedback, or questions about the content, please use the contac
 <p>Si tienes una cuenta de GitHub, puedes publicar en Issues. Cada aplicación tiene su propia página de Issues; publica en la de la aplicación correspondiente (para el sitio en general, cualquiera de las dos sirve).</p>
 <p><a href="https://github.com/happytaro0103/blackjack/issues" target="_blank" rel="noopener noreferrer">Abrir Issues de Blackjack</a></p>
 <p><a href="https://github.com/happytaro0103/baccarat/issues" target="_blank" rel="noopener noreferrer">Abrir Issues de Baccarat</a></p>
+<p><a href="https://github.com/happytaro0103/poker/issues" target="_blank" rel="noopener noreferrer">Abrir Issues de Póker</a></p>
 </div>
 
 <div class="contact-box">
@@ -266,6 +269,7 @@ For bug reports, feedback, or questions about the content, please use the contac
 <p>擁有GitHub帳號的使用者可以在Issues發文。每個應用程式有各自的Issues頁面，請在相關應用程式的Issues發文（關於整個網站的問題，在任一個發文都可以）。</p>
 <p><a href="https://github.com/happytaro0103/blackjack/issues" target="_blank" rel="noopener noreferrer">開啟21點的Issues</a></p>
 <p><a href="https://github.com/happytaro0103/baccarat/issues" target="_blank" rel="noopener noreferrer">開啟百家樂的Issues</a></p>
+<p><a href="https://github.com/happytaro0103/poker/issues" target="_blank" rel="noopener noreferrer">開啟撲克的Issues</a></p>
 </div>
 
 <div class="contact-box">
@@ -335,6 +339,7 @@ For bug reports, feedback, or questions about the content, please use the contac
 <p>GitHub 계정이 있으면 Issues에 글을 올릴 수 있습니다. 앱마다 Issues가 따로 있으니, 해당 앱의 Issues에 올려 주세요(사이트 전체에 관한 내용은 어느 쪽이든 괜찮습니다).</p>
 <p><a href="https://github.com/happytaro0103/blackjack/issues" target="_blank" rel="noopener noreferrer">블랙잭 Issues 열기</a></p>
 <p><a href="https://github.com/happytaro0103/baccarat/issues" target="_blank" rel="noopener noreferrer">바카라 Issues 열기</a></p>
+<p><a href="https://github.com/happytaro0103/poker/issues" target="_blank" rel="noopener noreferrer">포커 Issues 열기</a></p>
 </div>
 
 <div class="contact-box">
@@ -352,32 +357,37 @@ For bug reports, feedback, or questions about the content, please use the contac
 }
 
 # トップページ（親ページ）の文言（5言語。簡体字は繁体字から t2s.py で作る）
-# site: サイト名 / desc: 検索用の説明文 / apps: [アプリ名, 一覧の説明] をブラックジャック・バカラの順 / note: 注意書き（\n の位置で改行してよい）
+# site: サイト名 / desc: 検索用の説明文 / apps: [アプリ名, 一覧の説明] をブラックジャック・バカラ・ポーカーの順 / note: 注意書き（\n の位置で改行してよい）
 HOME = {
   'ja': dict(site='ゲーム学習トレーナー', logo='ゲーム学習トレーナーのロゴ',
-    desc='ゲームのルールと確率を、問題を解いて学べる無料のトレーナー集。ブラックジャック（基本戦略）とバカラ（点数の数え方と3枚目のルール）があり、どちらも6言語に対応しています。',
+    desc='ゲームのルールと確率を、問題を解いて学べる無料のトレーナー集。ブラックジャック（基本戦略）、バカラ（点数の数え方と3枚目のルール）、ポーカー（テキサスホールデムの判断）があり、どれも6言語に対応しています。',
     apps=[['ブラックジャック', 'ヒットやスタンドなど、|どの判断が正しいかを|問題を解いて覚える。|実戦練習・|戦略表・|解説つき'],
-          ['バカラ', '点数の数え方と|3枚目のルールを、|問題を解いて覚える。|実戦練習・|解説つき']],
+          ['バカラ', '点数の数え方と|3枚目のルールを、|問題を解いて覚える。|実戦練習・|解説つき'],
+          ['ポーカー', '参加するか降りるかなど、|どの判断がよいかを|問題を解いて覚える。|実戦練習・|ハンド表・|解説つき']],
     note='学習・娯楽目的の情報サイトです。|ギャンブルを勧めるものではありません。'),
   'en': dict(site='Game Learning Trainer', logo='Game Learning Trainer logo',
-    desc='Free trainers for learning game rules and odds by answering questions: Blackjack (basic strategy) and Baccarat (counting points and the third-card rules), both in six languages.',
+    desc="Free trainers for learning game rules and odds by answering questions: Blackjack (basic strategy), Baccarat (counting points and the third-card rules) and Poker (Texas Hold'em decisions), all in six languages.",
     apps=[['Blackjack', 'Learn the right play — hit, stand and more — by answering questions. With practice play, a strategy chart and guides'],
-          ['Baccarat', 'Learn how to count points and the third-card rules by answering questions. With practice play and guides']],
+          ['Baccarat', 'Learn how to count points and the third-card rules by answering questions. With practice play and guides'],
+          ['Poker', "Learn when to play or fold in Texas Hold'em by answering questions. With live play, a hand chart and guides"]],
     note='A site for learning and entertainment. |It does not encourage gambling.'),
   'es': dict(site='Game Learning Trainer', logo='Logotipo de Game Learning Trainer',
-    desc='Entrenadores gratuitos para aprender las reglas y probabilidades de los juegos respondiendo preguntas: Blackjack (estrategia básica) y Baccarat (puntos y reglas de la tercera carta), ambos en seis idiomas.',
+    desc="Entrenadores gratuitos para aprender las reglas y probabilidades de los juegos respondiendo preguntas: Blackjack (estrategia básica), Baccarat (puntos y reglas de la tercera carta) y Póker (decisiones de Texas Hold'em), todos en seis idiomas.",
     apps=[['Blackjack', 'Aprende la jugada correcta —pedir, plantarse y más— respondiendo preguntas. Con práctica de partida, tabla de estrategia y guías'],
-          ['Baccarat', 'Aprende a contar los puntos y las reglas de la tercera carta respondiendo preguntas. Con práctica en vivo y guías']],
+          ['Baccarat', 'Aprende a contar los puntos y las reglas de la tercera carta respondiendo preguntas. Con práctica en vivo y guías'],
+          ['Póker', "Aprende cuándo jugar o retirarte en Texas Hold'em respondiendo preguntas. Con práctica en vivo, tabla de manos y guías"]],
     note='Sitio de aprendizaje y entretenimiento. |No fomenta los juegos de azar.'),
   'zh-Hant': dict(site='Game Learning Trainer', logo='Game Learning Trainer 標誌',
-    desc='透過解題學習遊戲規則與機率的免費練習工具。提供21點（基本策略）與百家樂（點數算法與第三張牌規則），皆支援6種語言。',
+    desc='透過解題學習遊戲規則與機率的免費練習工具。提供21點（基本策略）、百家樂（點數算法與第三張牌規則）與撲克（德州撲克的判斷），皆支援6種語言。',
     apps=[['21點', '透過解題，|學會要牌、停牌等|正確的判斷。|附實戰練習、|策略表與解說'],
-          ['百家樂', '透過解題，|學會點數的算法與|第三張牌的規則。|附實戰練習與解說']],
+          ['百家樂', '透過解題，|學會點數的算法與|第三張牌的規則。|附實戰練習與解說'],
+          ['撲克', '透過解題，|學會德州撲克中|參與或棄牌等|判斷。|附實戰練習、|起手牌表與解說']],
     note='本站為學習與娛樂目的的資訊網站，|並非鼓勵賭博。'),
   'ko': dict(site='Game Learning Trainer', logo='Game Learning Trainer 로고',
-    desc='문제를 풀면서 게임의 규칙과 확률을 배우는 무료 트레이너 모음입니다. 블랙잭(기본 전략)과 바카라(점수 계산법과 세 번째 카드 규칙)가 있으며, 모두 6개 언어를 지원합니다.',
+    desc='문제를 풀면서 게임의 규칙과 확률을 배우는 무료 트레이너 모음입니다. 블랙잭(기본 전략), 바카라(점수 계산법과 세 번째 카드 규칙), 포커(텍사스 홀덤의 판단)가 있으며, 모두 6개 언어를 지원합니다.',
     apps=[['블랙잭', '문제를 풀면서 히트·스탠드 등 올바른 판단을 익힙니다. 실전 연습·전략표·해설 포함'],
-          ['바카라', '문제를 풀면서 점수 계산법과 세 번째 카드 규칙을 익힙니다. 실전 연습·해설 포함']],
+          ['바카라', '문제를 풀면서 점수 계산법과 세 번째 카드 규칙을 익힙니다. 실전 연습·해설 포함'],
+          ['포커', '문제를 풀면서 텍사스 홀덤에서 참여할지 폴드할지 등의 판단을 익힙니다. 실전 연습·핸드 표·해설 포함']],
     note='학습·오락 목적의 정보 사이트입니다. |도박을 권하지 않습니다.'),
 }
 
