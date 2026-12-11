@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+<meta name="theme-color" content="#0a3d2e">
+<meta name="google-adsense-account" content="ca-pub-8958269603705149">
+<title>关于本站 | Game Learning Trainer</title>
+<meta name="description" content="介绍Game Learning Trainer的目的、内容的确认方式、制作方式、对赌博的看法，以及营运者。">
+<link rel="canonical" href="https://happytaro0103.github.io/zh-hans/about.html">
+<link rel="alternate" hreflang="ja" href="https://happytaro0103.github.io/about.html">
+<link rel="alternate" hreflang="en" href="https://happytaro0103.github.io/en/about.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://happytaro0103.github.io/zh-hans/about.html">
+<link rel="alternate" hreflang="zh-Hant" href="https://happytaro0103.github.io/zh-hant/about.html">
+<link rel="alternate" hreflang="ko" href="https://happytaro0103.github.io/ko/about.html">
+<link rel="alternate" hreflang="es" href="https://happytaro0103.github.io/es/about.html">
+<link rel="alternate" hreflang="x-default" href="https://happytaro0103.github.io/about.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Game Learning Trainer">
+<meta property="og:title" content="关于本站 | Game Learning Trainer">
+<meta property="og:description" content="介绍Game Learning Trainer的目的、内容的确认方式、制作方式、对赌博的看法，以及营运者。">
+<meta property="og:url" content="https://happytaro0103.github.io/zh-hans/about.html">
+<meta property="og:image" content="https://happytaro0103.github.io/site-icon-512.png?v=6">
+<!-- 検索結果のアイコン（Google）は、このアドレスから取られる。Google は「アドレスを変えないこと」としているので、版の番号（?v=）を付けず、今後も変えない -->
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" href="/site-icon-192.png" sizes="192x192">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=6">
+<style>
+  :root{ --bg:#0a3d2e; --bg2:#072b20; --text:#f4f1e8; --link:#8fd6b4; --surface:rgba(255,255,255,0.06); --border:rgba(255,255,255,0.12); --muted:rgba(244,241,232,0.66); }
+  *{ box-sizing:border-box; }
+  html{ -webkit-text-size-adjust:100%; text-size-adjust:100%; }
+  /* 画面の作りは各アプリのトレーナーと同じ: body を画面の四辺に固定し、中の欄だけをスクロールする。
+     html には高さ・スクロールの指定をしない（付けると Safari の下のバーの裏で背景のグラデーションが塗り直され、明るい緑の帯が出る） */
+  html, body{ margin:0; overscroll-behavior:none; }
+  body{ position:fixed; top:0; right:0; bottom:0; left:0; overflow:hidden; color:var(--text); display:flex; flex-direction:column; align-items:center;
+        background:linear-gradient(180deg,var(--bg) 0%,var(--bg2) 100%) var(--bg); -webkit-font-smoothing:antialiased;
+        font-family:-apple-system,BlinkMacSystemFont,"Hiragino Sans","Hiragino Kaku Gothic ProN","Noto Sans JP","Segoe UI","Yu Gothic UI",Meiryo,sans-serif;
+        padding:calc(env(safe-area-inset-top) + 8px) 0 0; }
+  a{ color:var(--link); }
+  html, body, *{ touch-action:manipulation; }   /* ダブルタップでの拡大をしない（ピンチは PINCH_JS で止める。各アプリと同じ） */
+  /* フッター: プライバシーポリシー・お問い合わせと言語の選択（各アプリの記事ページと同じ） */
+  /* 横幅・間隔もトレーナーと同じ: 画面の左右に 10px の余白（上の線が端まで届かない）、項目の間は 10px・区切り線の左右は 8px
+     （幅375px でも1行に収まるように詰めた値） */
+  footer{ flex-shrink:0; align-self:stretch; margin:16px calc(env(safe-area-inset-right) + 10px) 0 calc(env(safe-area-inset-left) + 10px);
+          border-top:1px solid var(--border); text-align:center; line-height:normal;
+          padding:8px 12px max(16px, env(safe-area-inset-bottom));
+          display:flex; flex-wrap:wrap; justify-content:center; align-items:center; column-gap:10px; row-gap:4px; }
+  footer .footer-links{ display:flex; justify-content:center; align-items:center; flex-wrap:wrap; row-gap:4px; margin:0; font-size:0.75rem; }
+  footer .footer-links a{ color:var(--muted); text-decoration:none; white-space:nowrap; }
+  footer .footer-links a:not(:first-child){ border-left:1px solid var(--border); padding-left:8px; margin-left:8px; }
+  .lang-picker{ display:inline-flex; align-items:center; gap:5px; color:var(--muted); font-size:0.75rem; cursor:pointer; }
+  .lang-picker select{ background:var(--surface); color:var(--text); border:1px solid var(--border); border-radius:8px; padding:3px 6px; font-size:0.75rem; font-family:inherit; }
+  .lang-picker select option{ color:#000; }
+  select{ -webkit-tap-highlight-color:transparent; }
+  select:focus{ outline:none; }
+
+  /* ブラックジャック版の記事ページ（guide.css）と同じ大きさ・余白・にじみにそろえる（値は記事ページと同じ）。
+     ヘッダーとフッターは上下に残して、本文の欄だけをスクロールする */
+  body{ line-height:1.85;
+        padding:calc(env(safe-area-inset-top) + 8px) calc(env(safe-area-inset-right) + 10px) 0 calc(env(safe-area-inset-left) + 10px); }
+  /* 一番上のサイト名: 各アプリと同じ「ゲーム学習トレーナー / ページ名」。親ページへのリンクは普通の太さの緑・下線なし */
+  /* 左ぞろえで1行。狭いときは「ゲーム学習トレーナー」を「…」で省く（各アプリの上段と同じ） */
+  header{ flex-shrink:0; width:100%; max-width:720px; margin:0 auto 6px; display:flex; white-space:nowrap; min-width:0; text-align:left;
+          font-size:clamp(0.85rem,2.2vw,1.15rem); line-height:normal; letter-spacing:0.02em; opacity:0.92; }
+  header > *{ flex-shrink:0; }
+  header > .site-parent{ flex-shrink:1; min-width:3em; overflow:hidden; text-overflow:ellipsis; font-weight:400; text-decoration:none; }
+  header .sep{ white-space:pre; }
+  /* 本文の欄: 上下の端では本文がだんだん消える（にじみ。記事ページと同じ 14px） */
+  .page-content{ flex:1; min-height:0; width:100%; overflow-y:auto; -webkit-overflow-scrolling:touch; overscroll-behavior:contain;
+                 padding:14px 6px;
+                 -webkit-mask-image:linear-gradient(180deg,transparent 0,#000 14px,#000 calc(100% - 14px),transparent 100%);
+                 mask-image:linear-gradient(180deg,transparent 0,#000 14px,#000 calc(100% - 14px),transparent 100%); }
+  /* 本文の枠: 記事ページと同じ薄い枠・角の丸み・内側の余白 */
+  main{ max-width:760px; margin:0 auto; background:var(--surface); border:1px solid var(--border); border-radius:20px;
+        padding:clamp(18px,5vw,36px); overflow-wrap:anywhere; }
+  h1{ font-size:clamp(1.2rem,4vw,1.6rem); line-height:1.4; margin:0 0 6px; }
+  h2{ font-size:clamp(1rem,3vw,1.2rem); margin:30px 0 10px; padding-bottom:4px; border-bottom:1px solid var(--border); }
+  p{ font-size:0.95rem; }
+  main a{ text-underline-offset:2px; }
+  .contact-box{ border-top:1px solid var(--border); padding-top:4px; margin-top:16px; }
+  .note, .enacted-date{ color:var(--muted); font-size:0.85rem; }
+  main ul{ padding-left:1.2em; }
+  main li{ font-size:0.95rem; margin:0 0 8px; }
+  footer{ flex-shrink:0; margin:6px 0 0; }
+</style>
+</head>
+<body>
+<header><a class="site-parent" href="https://happytaro0103.github.io/zh-hans/">Game Learning Trainer</a><span class="sep"> / </span><span>关于本站</span></header>
+<div class="page-content">
+<main>
+<article>
+<h1>关于本站</h1>
+<h2>这是什么网站</h2>
+<p>Game Learning Trainer是透过解题，记住桌台游戏的规则与判断的免费练习网站。答错的题目可以在复习中反复练习。不需下注金钱，也不需注册。每个应用程序都支持6种语言。</p>
+
+<h2>内容的确认方式</h2>
+<ul>
+<li><strong>21点</strong>：训练器的答案（基本策略）以测试逐格比对广泛公开的基本策略表来确认。庄家优势等数字是以电脑模拟数千万局求得。</li>
+<li><strong>百家乐</strong>：点数的算法与第三张牌的规则，依据实际牌桌使用的规则。</li>
+<li><strong>扑克</strong>：各座位参与的起手牌表，依据一般常用的思路制作。</li>
+<li><strong>规则与礼仪的文章</strong>：参考多个来源确认后撰写。规则因国家与场所而异，文章中写的是一般的例子。</li>
+</ul>
+
+<h2>制作方式</h2>
+<p>本站的应用程序与文章，由营运者藉助AI（Claude）制作。内容经营运者确认后才公开。若发现错误，欢迎透过<a href="./contact.html">联络我们</a>告知。</p>
+
+<h2>关于赌博</h2>
+<p>本站是用来学习游戏机制的网站。不教授获胜的方法，也不鼓励以金钱下注游玩。这些游戏无论怎么玩，玩得越久，平均而言输得越多。有关赌博的规定因国家与地区而异，请遵守您所在地区的法令。</p>
+
+<h2>营运者</h2>
+<p>营运者：happytaro0103<br>
+<a href="https://github.com/happytaro0103" target="_blank" rel="noopener noreferrer">GitHub个人页面</a></p>
+<p>意见与问题回报，请透过<a href="./contact.html">联络我们</a>页面提出。</p>
+</article>
+</main>
+</div>
+<footer>
+  <p class="footer-links"><a href="./about.html" aria-current="page">关于本站</a><a href="./terms.html">条款与隐私</a><a href="./contact.html">联络我们</a></p>
+  <label class="lang-picker" title="Language"><svg class="globe" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M2 12h20M12 2c2.8 2.9 4.2 6.2 4.2 10S14.8 19.1 12 22M12 2C9.2 4.9 7.8 8.2 7.8 12s1.4 7.1 4.2 10" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><select aria-label="Language / 言語" onchange="location.href=this.options[this.selectedIndex].dataset.href"><option value="ja" lang="ja" data-href="../about.html">日本語</option><option value="en" lang="en" data-href="../en/about.html">English</option><option value="zh-Hans" lang="zh-Hans" data-href="../zh-hans/about.html" selected>简体中文</option><option value="zh-Hant" lang="zh-Hant" data-href="../zh-hant/about.html">繁體中文</option><option value="ko" lang="ko" data-href="../ko/about.html">한국어</option><option value="es" lang="es" data-href="../es/about.html">Español</option></select></label>
+</footer>
+<script>
+/* 2本指・ダブルタップでの拡大の無効化（各アプリと同じ） */
+(function(){
+['gesturestart','gesturechange','gestureend'].forEach(function(t){document.addEventListener(t,function(e){e.preventDefault();},{passive:false});});
+document.addEventListener('touchmove',function(e){if(e.touches.length>1)e.preventDefault();},{passive:false});
+/* ダブルタップでの拡大の念のための対策: 素早い2回目のタップは普通のタップとして扱う */
+var lt=0,st=null;document.addEventListener('touchstart',function(e){st=e.touches.length===1?{x:e.touches[0].clientX,y:e.touches[0].clientY}:null;},{passive:true});
+document.addEventListener('touchend',function(e){var c=e.changedTouches[0];if(!st||!c||Math.abs(c.clientX-st.x)>=10||Math.abs(c.clientY-st.y)>=10)return;var n=Date.now();if(n-lt<350&&!e.target.closest('select,input,textarea')){e.preventDefault();var t=e.target.closest('button,a,summary,label');if(t)t.click();}lt=n;},{passive:false});})();
+</script>
+</body>
+</html>
