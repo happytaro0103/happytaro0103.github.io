@@ -207,7 +207,7 @@ def home(lang):
     title = "ゲーム学習トレーナー | Game Learning Trainer" if lang == "ja" else H["site"]
     q = "" if lang == "ja" else "?lang=" + lang   # アプリはこの言語で開く
     items = "\n".join(
-        f'      <li><a{" id=\"openBJ\"" if i == 0 else ""} href="{APPS[i] + q}"><span><span class="t">{html.escape(name)}</span><span class="d">{wbr(d)}</span></span></a></li>'
+        f'      <li><a href="{APPS[i] + q}"><span><span class="t">{html.escape(name)}</span><span class="d">{wbr(d)}</span></span></a></li>'
         for i, (name, d) in enumerate(H["apps"]))
     # 日本語（ドメインの一番上）だけに置くもの: 所有者確認のタグ、検索結果のサイト名
     top = ''
@@ -216,13 +216,6 @@ def home(lang):
 <meta name="google-site-verification" content="qkZHKfx9IrwYdXMTGgzPEJfvsBAdCzm8cgZHOSYMVjU" />
 <!-- 検索結果に出るサイト名（Google はサイトの一番上のページのこの情報を使う） -->
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "ゲーム学習トレーナー", "alternateName": ["Game Learning Trainer"], "url": "https://happytaro0103.github.io/"}</script>
-'''
-    script = ''
-    if lang == "ja":
-        script = '''<script>
-// 以前のアドレスに付いていた ?lang=… などは、ブラックジャック版へのリンクに引き継ぐ（自動では移動しない）
-(function(){ if(location.search){ var a=document.getElementById('openBJ'); a.href = a.href + location.search; } })();
-</script>
 '''
     return f'''<!DOCTYPE html>
 <html lang="{lang}">
@@ -247,7 +240,7 @@ def home(lang):
   <p class="disclaimer">{wbr(H["note"])}</p>
 </div>
 {footer(lang, "")}
-{script}{PINCH_JS}</body>
+{PINCH_JS}</body>
 </html>
 '''
 

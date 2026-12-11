@@ -16,4 +16,3 @@ happytaro0103 の GitHub Pages（ドメイン直下）です。
 - `favicon.ico`（16・32・48px）・`site-icon-192.png`・`site-icon-512.png`・`apple-touch-icon.png` … 検索結果・ホーム画面・共有用のアイコン（背景 #0a3d2e。iPhone は透明な部分を黒で塗るため透明にしない）。透明な512pxのロゴ1枚から、#0a3d2e の背景に重ねて作る。差し替えたら、読み込むアドレスの `?v=` の番号（manifest.webmanifest と tools/build_site.py の `ICON_V`）を上げる（同じ名前の画像を Safari が覚えたまま使うため）
 - `site-logo.png` … トップページの上に出す背景が透明な GAMES ロゴ（透明な512pxのロゴを360pxに縮めたもの。ロゴを差し替えたら作り直し、tools/build_site.py の `ICON_V` も上げる）
 - そのほかの各 `.html`（`en/` の記事も）… 以前トレーナーを置いていたアドレスから、新しいアドレスへ移動するための転送ページ
-- `sw.js` … 以前登録された Service Worker を解除するためのファイル
