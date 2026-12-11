@@ -253,7 +253,7 @@ def home(lang):
 
 
 def policies(lang, fn):
-    """規約・プライバシーのページ。fn（terms.html / privacy-policy.html）の面を開いた状態で表示する。
+    """規約・プライバシーのページ（広告は置かない。中身の少ないページに広告があると審査で不利になりやすいため）。fn（terms.html / privacy-policy.html）の面を開いた状態で表示する。
     めくると、アドレス・タブの名前・言語の選択の行き先も、その面のものに書きかえる"""
     L = LANG[lang]
     idx = POLICY.index(fn)
@@ -266,7 +266,6 @@ def policies(lang, fn):
 <head>
 {head_common(lang, url, f"{title} | {L['site']}", desc, alternates(fn))}
 <style>{CSS_COMMON}{CSS_LEGAL}{CSS_TABS}</style>
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8958269603705149" crossorigin="anonymous"></script>
 </head>
 <body>
 <header><a class="site-parent" href="{BASE + L["dir"]}">{L["site"]}</a><span class="sep"> / </span><span>{L["foot"][0]}</span></header>
@@ -306,7 +305,6 @@ def legal(lang, fn):
 <head>
 {head_common(lang, url, f"{title} | {L['site']}", desc, alternates(fn))}
 <style>{CSS_COMMON}{CSS_LEGAL}</style>
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8958269603705149" crossorigin="anonymous"></script>
 </head>
 <body>
 <header><a class="site-parent" href="{BASE + L["dir"]}">{L["site"]}</a><span class="sep"> / </span><span>{title}</span></header>
