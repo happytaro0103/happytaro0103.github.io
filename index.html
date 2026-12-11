@@ -78,7 +78,9 @@
   ul.apps .t{ display:block; color:var(--link); line-height:1.5; }
   ul.apps .d{ display:block; color:var(--muted); font-size:0.85rem; line-height:1.6; text-wrap:pretty; }
   /* 日本語・中国語は言葉の切れ目（<wbr>）でだけ改行する */
-  :lang(ja) ul.apps .d, :lang(zh) ul.apps .d, :lang(ja) .disclaimer, :lang(zh) .disclaimer{ word-break:keep-all; overflow-wrap:anywhere; }
+  :lang(ja) ul.apps .d, :lang(zh) ul.apps .d, :lang(ja) .disclaimer, :lang(zh) .disclaimer, :lang(ja) .about, :lang(zh) .about{ word-break:keep-all; overflow-wrap:anywhere; }
+  /* サイトの紹介文（アプリの一覧の下）。一覧の説明と同じ灰色・大きさ */
+  .about{ width:100%; font-size:0.85rem; color:var(--muted); line-height:1.7; margin:14px 0 0; padding:0 4px; text-wrap:pretty; }
   .disclaimer{ font-size:0.75rem; text-align:center; opacity:0.5; margin:14px 0 0; text-wrap:balance; }
   /* 高さの低い画面ではロゴを小さくして、1画面に収める（アプリのメニューと同じ） */
   @media (max-height:700px){ .site-logo{ width:auto; height:40px; margin:4px 0 12px; } }
@@ -97,6 +99,7 @@
       <li><a href="https://happytaro0103.github.io/poker/"><span><span class="t">ポーカー</span><span class="d">参加するか降りるかなど、<wbr>どの判断がよいかを<wbr>問題を解いて覚える。<wbr>実戦練習・<wbr>ハンド表・<wbr>解説つき</span></span></a></li>
     </ul>
   </main>
+  <p class="about">ブラックジャック・バカラ・ポーカーの判断を、<wbr>問題を解きながら覚える<wbr>無料の練習サイトです。<wbr>間違えた問題は<wbr>復習で何度でも<wbr>練習できます。<wbr>お金は賭けず、<wbr>登録もいりません。</p>
   <p class="disclaimer">学習・娯楽目的の情報サイトです。<wbr>ギャンブルを勧めるものではありません。</p>
 </div>
 <footer>
