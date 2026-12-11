@@ -403,7 +403,7 @@ TERMS = {
 <p>ゲーム学習トレーナー（このサイトで公開しているトレーナーと記事。以下「当サイト」）をご利用になる前に、次の内容をご確認ください。当サイトをご利用になった時点で、この規約に同意したものとみなします。</p>
 
 <h2>1. 学習・娯楽を目的としたサイトです</h2>
-<p>当サイトは、カードゲームのルールと確率を学ぶための、学習・娯楽を目的とした情報サイトです。ギャンブル（賭博）を勧めるものではありません。当サイトで実際のお金を賭けることはできません。</p>
+<p>当サイトは、テーブルゲームのルールと確率を学ぶための、学習・娯楽を目的とした情報サイトです。ギャンブル（賭博）を勧めるものではありません。当サイトで実際のお金を賭けることはできません。</p>
 
 <h2>2. 勝利や利益を保証するものではありません</h2>
 <p>当サイトで紹介する戦略や確率は、ゲームの仕組みを理解するためのものです。どのように遊んでも、勝利や利益を保証するものではありません。当サイトの戦略どおりに遊んでも、カジノ側が有利であることに変わりはありません。</p>
@@ -441,13 +441,13 @@ TERMS = {
 <h2>13. 規約の言語</h2>
 <p>本規約は日本語で作成しており、日本語の規約を正文とします。ほかの言語の規約は参考のための翻訳です。日本語の規約と翻訳の内容に違いがある場合は、日本語の規約が優先します。</p>
 
-<p class="enacted-date">制定日：2026年12月4日</p>
+<p class="enacted-date">制定日：2026年12月4日<br>改定日：2026年12月11日</p>
 """],
   'en': ['Terms of Use', 'Terms of use for Game Learning Trainer: a site for learning and entertainment, accuracy of information, saving learning records, copyright, responsibility for damages and more.', """
 <p>Please read the following before using Game Learning Trainer (the trainers and articles published on this site; "this site"). By using this site, you agree to these terms.</p>
 
 <h2>1. A site for learning and entertainment</h2>
-<p>This site is an information site for learning the rules and probabilities of card games, for learning and entertainment. It does not encourage gambling. You cannot bet real money on this site.</p>
+<p>This site is an information site for learning the rules and probabilities of table games, for learning and entertainment. It does not encourage gambling. You cannot bet real money on this site.</p>
 
 <h2>2. No guarantee of winning or profit</h2>
 <p>The strategies and probabilities on this site are meant to help you understand how the games work. No way of playing guarantees winning or profit. Even if you play by the strategies on this site, the casino still has the edge.</p>
@@ -485,13 +485,13 @@ TERMS = {
 <h2>13. Language of these terms</h2>
 <p>These terms are written in Japanese, and the Japanese version is the official text. Versions in other languages, including this one, are translations for reference only. If there is any difference between the Japanese version and a translation, the Japanese version prevails.</p>
 
-<p class="enacted-date">Established: December 4, 2026</p>
+<p class="enacted-date">Established: December 4, 2026<br>Last updated: December 11, 2026</p>
 """],
   'es': ['Términos de uso', 'Términos de uso de Game Learning Trainer: un sitio para aprender y entretenerse, exactitud de la información, cómo se guarda el registro de aprendizaje, derechos de autor, responsabilidad por daños y más.', """
 <p>Antes de usar Game Learning Trainer (los entrenadores y artículos publicados en este sitio; «este sitio»), lee lo siguiente. Al usar este sitio, aceptas estos términos.</p>
 
 <h2>1. Un sitio para aprender y entretenerse</h2>
-<p>Este sitio es un sitio informativo para aprender las reglas y probabilidades de los juegos de cartas, con fines de aprendizaje y entretenimiento. No fomenta los juegos de apuestas. En este sitio no se puede apostar dinero real.</p>
+<p>Este sitio es un sitio informativo para aprender las reglas y probabilidades de los juegos de mesa, con fines de aprendizaje y entretenimiento. No fomenta los juegos de apuestas. En este sitio no se puede apostar dinero real.</p>
 
 <h2>2. No garantizamos ganancias</h2>
 <p>Las estrategias y probabilidades de este sitio sirven para entender cómo funcionan los juegos. Ninguna forma de jugar garantiza ganar ni obtener beneficios. Aunque juegues con las estrategias de este sitio, la ventaja sigue siendo del casino.</p>
@@ -529,13 +529,13 @@ TERMS = {
 <h2>13. Idioma de estos términos</h2>
 <p>Estos términos están redactados en japonés, y la versión en japonés es el texto oficial. Las versiones en otros idiomas, incluida esta, son traducciones solo de referencia. Si hay alguna diferencia entre la versión en japonés y una traducción, prevalece la versión en japonés.</p>
 
-<p class="enacted-date">Establecidos: 4 de diciembre de 2026</p>
+<p class="enacted-date">Establecidos: 4 de diciembre de 2026<br>Última actualización: 11 de diciembre de 2026</p>
 """],
   'zh-Hant': ['使用條款', 'Game Learning Trainer的使用條款，說明本網站以學習與娛樂為目的、資訊的正確性、學習紀錄的儲存、著作權與損害的責任等。', """
 <p>使用Game Learning Trainer（本網站公開的訓練器與文章，以下稱「本網站」）之前，請先確認以下內容。使用本網站即表示您同意本條款。</p>
 
 <h2>1. 本網站以學習與娛樂為目的</h2>
-<p>本網站是學習紙牌遊戲規則與機率、以學習與娛樂為目的的資訊網站，並不鼓勵賭博。本網站無法以真實金錢下注。</p>
+<p>本網站是學習桌台遊戲規則與機率、以學習與娛樂為目的的資訊網站，並不鼓勵賭博。本網站無法以真實金錢下注。</p>
 
 <h2>2. 不保證獲勝或獲利</h2>
 <p>本網站介紹的策略與機率，是為了理解遊戲的運作方式。無論怎麼玩，都不保證獲勝或獲利。即使依照本網站的策略遊玩，賭場仍然具有優勢。</p>
@@ -573,13 +573,13 @@ TERMS = {
 <h2>13. 條款的語言</h2>
 <p>本條款以日文撰寫，並以日文版為正式文本。其他語言的版本（包括本頁）僅為參考用的翻譯。日文版與翻譯的內容有差異時，以日文版為準。</p>
 
-<p class="enacted-date">制定日：2026年12月4日</p>
+<p class="enacted-date">制定日：2026年12月4日<br>最後更新：2026年12月11日</p>
 """],
   'ko': ['이용약관', 'Game Learning Trainer의 이용약관입니다. 학습·오락 목적의 사이트라는 점, 정보의 정확성, 학습 기록의 저장, 저작권, 손해에 대한 책임 등에 대해 설명합니다.', """
 <p>Game Learning Trainer(이 사이트에서 공개하는 트레이너와 글. 이하 「이 사이트」)를 이용하기 전에 다음 내용을 확인해 주세요. 이 사이트를 이용하면 이 약관에 동의한 것으로 간주합니다.</p>
 
 <h2>1. 학습·오락을 위한 사이트입니다</h2>
-<p>이 사이트는 카드 게임의 규칙과 확률을 배우기 위한, 학습·오락 목적의 정보 사이트입니다. 도박을 권장하지 않습니다. 이 사이트에서는 실제 돈을 걸 수 없습니다.</p>
+<p>이 사이트는 테이블 게임의 규칙과 확률을 배우기 위한, 학습·오락 목적의 정보 사이트입니다. 도박을 권장하지 않습니다. 이 사이트에서는 실제 돈을 걸 수 없습니다.</p>
 
 <h2>2. 승리나 이익을 보장하지 않습니다</h2>
 <p>이 사이트에서 소개하는 전략과 확률은 게임의 구조를 이해하기 위한 것입니다. 어떻게 플레이하더라도 승리나 이익을 보장하지 않습니다. 이 사이트의 전략대로 플레이하더라도 카지노가 유리하다는 점은 변하지 않습니다.</p>
@@ -617,7 +617,7 @@ TERMS = {
 <h2>13. 약관의 언어</h2>
 <p>이 약관은 일본어로 작성되었으며, 일본어 약관을 정본으로 합니다. 다른 언어의 약관(이 페이지 포함)은 참고용 번역입니다. 일본어 약관과 번역의 내용이 다른 경우에는 일본어 약관이 우선합니다.</p>
 
-<p class="enacted-date">제정일: 2026년 12월 4일</p>
+<p class="enacted-date">제정일: 2026년 12월 4일<br>최종 수정일: 2026년 12월 11일</p>
 """],
 }
 
