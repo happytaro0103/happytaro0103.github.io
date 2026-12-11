@@ -78,8 +78,8 @@
   /* サイトの紹介文（アプリの一覧の下）。一覧の説明と同じ灰色・大きさ */
   .about{ width:100%; font-size:0.85rem; color:var(--muted); line-height:1.7; margin:14px 0 0; padding:0 4px; text-wrap:pretty; }
   .disclaimer{ font-size:0.75rem; text-align:center; opacity:0.5; margin:14px 0 0; text-wrap:balance; }
-  /* 高さの低い画面ではロゴを小さくして、1画面に収める（アプリのメニューと同じ） */
-  @media (max-height:700px){ .site-logo{ width:auto; height:40px; margin:4px 0 12px; } }
+  /* 高さの低い画面ではロゴを小さくし、余白を詰めて、1画面に収める（フッターが2行になる日本語・スペイン語も 375×667 に収まる値） */
+  @media (max-height:700px){ .site-logo{ width:auto; height:40px; margin:2px 0 8px; } .about, .disclaimer{ margin-top:10px; } }
   @media (max-height:450px){ .site-logo{ width:auto; height:28px; margin:0 0 8px; } }
 </style>
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8958269603705149" crossorigin="anonymous"></script>
@@ -99,7 +99,7 @@
   <p class="disclaimer">本站为学习与娱乐目的的信息网站，<wbr>并非鼓励赌博。</p>
 </div>
 <footer>
-  <p class="footer-links"><a href="./terms.html">条款与隐私</a><a href="./contact.html">联络我们</a></p>
+  <p class="footer-links"><a href="./about.html">关于本站</a><a href="./terms.html">条款与隐私</a><a href="./contact.html">联络我们</a></p>
   <label class="lang-picker" title="Language"><svg class="globe" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M2 12h20M12 2c2.8 2.9 4.2 6.2 4.2 10S14.8 19.1 12 22M12 2C9.2 4.9 7.8 8.2 7.8 12s1.4 7.1 4.2 10" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><select aria-label="Language / 言語" onchange="location.href=this.options[this.selectedIndex].dataset.href"><option value="ja" lang="ja" data-href="../">日本語</option><option value="en" lang="en" data-href="../en/">English</option><option value="zh-Hans" lang="zh-Hans" data-href="../zh-hans/" selected>简体中文</option><option value="zh-Hant" lang="zh-Hant" data-href="../zh-hant/">繁體中文</option><option value="ko" lang="ko" data-href="../ko/">한국어</option><option value="es" lang="es" data-href="../es/">Español</option></select></label>
 </footer>
 <script>

@@ -10,23 +10,25 @@ sys.dont_write_bytecode = True
 NS = os.path.dirname(os.path.abspath(__file__))
 REPO = os.path.dirname(NS)
 sys.path.insert(0, NS)
-from legal_content import C, HOME, TERMS
+from legal_content import C, HOME, TERMS, ABOUT
 from t2s import to_hans
 
 BASE = "https://happytaro0103.github.io/"
-PAGES = ["terms.html", "contact.html"]            # フッターのリンク先
+PAGES = ["about.html", "terms.html", "contact.html"]            # フッターのリンク先
 POLICY = ["terms.html", "privacy-policy.html"]     # 規約・プライバシーのページの面の並び（上の切りかえの順）
 ICON_V = "6"   # ロゴ・アイコンの画像を差し替えたら上げる（同じ名前の画像を Safari が覚えたまま使うため）。検索用の favicon.ico・site-icon-192.png には付けない（Google のためアドレスを固定）
 ORDER = ["ja", "en", "zh-Hans", "zh-Hant", "ko", "es"]   # 言語の並び（ブラックジャック版・バカラ版と同じ）
 LANG = {
-    "ja": dict(dir="", name="日本語", site="ゲーム学習トレーナー", foot=("規約・プライバシー", "お問い合わせ")),
-    "en": dict(dir="en/", name="English", site="Game Learning Trainer", foot=("Terms & Privacy", "Contact")),
-    "es": dict(dir="es/", name="Español", site="Game Learning Trainer", foot=("Términos y privacidad", "Contacto")),
-    "zh-Hant": dict(dir="zh-hant/", name="繁體中文", site="Game Learning Trainer", foot=("條款與隱私", "聯絡我們")),
-    "ko": dict(dir="ko/", name="한국어", site="Game Learning Trainer", foot=("약관·개인정보", "문의")),
+    "ja": dict(dir="", name="日本語", site="ゲーム学習トレーナー", foot=("このサイトについて", "規約・プライバシー", "お問い合わせ")),
+    "en": dict(dir="en/", name="English", site="Game Learning Trainer", foot=("About", "Terms & Privacy", "Contact")),
+    "es": dict(dir="es/", name="Español", site="Game Learning Trainer", foot=("Acerca de", "Términos y privacidad", "Contacto")),
+    "zh-Hant": dict(dir="zh-hant/", name="繁體中文", site="Game Learning Trainer", foot=("關於本站", "條款與隱私", "聯絡我們")),
+    "ko": dict(dir="ko/", name="한국어", site="Game Learning Trainer", foot=("사이트 소개", "약관·개인정보", "문의")),
 }
 for _l in TERMS:
     C[_l]["terms.html"] = TERMS[_l]
+for _l in C:
+    C[_l]["about.html"] = ABOUT[_l]
 LANG["zh-Hans"] = dict(LANG["zh-Hant"], dir="zh-hans/", name="简体中文", foot=tuple(to_hans(x) for x in LANG["zh-Hant"]["foot"]))
 C["zh-Hans"] = {fn: [to_hans(x) for x in v] for fn, v in C["zh-Hant"].items()}
 HOME["zh-Hans"] = {k: (to_hans(v) if isinstance(v, str) else [[to_hans(a), to_hans(b)] for a, b in v]) for k, v in HOME["zh-Hant"].items()}
@@ -89,8 +91,8 @@ CSS_HOME = """
   /* サイトの紹介文（アプリの一覧の下）。一覧の説明と同じ灰色・大きさ */
   .about{ width:100%; font-size:0.85rem; color:var(--muted); line-height:1.7; margin:14px 0 0; padding:0 4px; text-wrap:pretty; }
   .disclaimer{ font-size:0.75rem; text-align:center; opacity:0.5; margin:14px 0 0; text-wrap:balance; }
-  /* 高さの低い画面ではロゴを小さくして、1画面に収める（アプリのメニューと同じ） */
-  @media (max-height:700px){ .site-logo{ width:auto; height:40px; margin:4px 0 12px; } }
+  /* 高さの低い画面ではロゴを小さくし、余白を詰めて、1画面に収める（フッターが2行になる日本語・スペイン語も 375×667 に収まる値） */
+  @media (max-height:700px){ .site-logo{ width:auto; height:40px; margin:2px 0 8px; } .about, .disclaimer{ margin-top:10px; } }
   @media (max-height:450px){ .site-logo{ width:auto; height:28px; margin:0 0 8px; } }
 """
 
@@ -121,6 +123,8 @@ CSS_LEGAL = """
   main a{ text-underline-offset:2px; }
   .contact-box{ border-top:1px solid var(--border); padding-top:4px; margin-top:16px; }
   .note, .enacted-date{ color:var(--muted); font-size:0.85rem; }
+  main ul{ padding-left:1.2em; }
+  main li{ font-size:0.95rem; margin:0 0 8px; }
   footer{ flex-shrink:0; margin:6px 0 0; }
 """
 
@@ -184,7 +188,7 @@ def alternates(fn):
 
 
 def footer(lang, fn):
-    """フッター: 規約・プライバシー｜お問い合わせ と 言語の選択。fn は今のページ（トップページは ""）"""
+    """フッター: このサイトについて｜規約・プライバシー｜お問い合わせ と 言語の選択。fn は今のページ（トップページは ""）"""
     L = LANG[lang]
     up = "./" if L["dir"] == "" else "../"
     cur = "terms.html" if fn in POLICY else fn
@@ -261,7 +265,7 @@ def policies(lang, fn):
 <style>{CSS_COMMON}{CSS_LEGAL}{CSS_TABS}</style>
 </head>
 <body>
-<header><a class="site-parent" href="{BASE + L["dir"]}">{L["site"]}</a><span class="sep"> / </span><span>{L["foot"][0]}</span></header>
+<header><a class="site-parent" href="{BASE + L["dir"]}">{L["site"]}</a><span class="sep"> / </span><span>{L["foot"][1]}</span></header>
 <div class="tabs" role="tablist">{tabs}</div>
 <div class="page-content pager">
 {secs}</div>
@@ -321,10 +325,11 @@ for lang in ORDER:
     open(os.path.join(d, "index.html"), "w", encoding="utf-8").write(home(lang))
     for fn in POLICY:
         open(os.path.join(d, fn), "w", encoding="utf-8").write(policies(lang, fn))
-    open(os.path.join(d, "contact.html"), "w", encoding="utf-8").write(legal(lang, "contact.html"))
+    for fn in ("about.html", "contact.html"):
+        open(os.path.join(d, fn), "w", encoding="utf-8").write(legal(lang, fn))
 
 # 親ページのサイトマップ（トップページと共通のページ）。sitemap.xml（目次）から読まれる
-SITEMAP = ["", "terms.html", "privacy-policy.html", "contact.html"]
+SITEMAP = ["", "about.html", "terms.html", "privacy-policy.html", "contact.html"]
 urls = [BASE + LANG[l]["dir"] + fn for fn in SITEMAP for l in ORDER]
 with open(os.path.join(REPO, "sitemap-site.xml"), "w", encoding="utf-8") as f:
     f.write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n')

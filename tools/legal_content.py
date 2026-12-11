@@ -620,3 +620,125 @@ TERMS = {
 <p class="enacted-date">제정일: 2026년 12월 4일</p>
 """],
 }
+
+
+# 「このサイトについて」のページ（about.html）: [題名, 検索用の説明文, 本文]。
+# 1 はゲーム名を出さない言い方。2 はゲームごとに確かめ方が違うのでゲーム名を書く（ゲームが増えたら1行足す）。
+# 広告の審査で目に付きやすいので「カジノ」の言葉は使わない
+ABOUT = {
+  'ja': ['このサイトについて', 'ゲーム学習トレーナーの目的、内容の確かめ方、作り方、ギャンブルについての考え方、運営者をまとめています。', """
+<h2>どんなサイトか</h2>
+<p>ゲーム学習トレーナーは、テーブルゲームのルールと判断を、問題を解きながら覚える無料の練習サイトです。間違えた問題は、復習で何度でも練習できます。お金は賭けず、登録もいりません。どのアプリも6つの言語で使えます。</p>
+
+<h2>内容の確かめ方</h2>
+<ul>
+<li><strong>ブラックジャック</strong>：トレーナーの答え（基本戦略）は、広く公表されている基本戦略の表と、すべてのマスを1つずつ照らし合わせる試験で確かめています。ハウスエッジなどの数字は、数千万回の勝負を計算機で試して求めています。</li>
+<li><strong>バカラ</strong>：点数の数え方と3枚目のルールは、実際の台で使われている決まりをもとにしています。</li>
+<li><strong>ポーカー</strong>：席ごとの参加する手の表は、一般に使われている考え方をもとに作っています。</li>
+<li><strong>ルールやマナーの記事</strong>：複数の資料で確かめてから書いています。決まりは国や店によって違うので、記事に書いたのは一般的な例です。</li>
+</ul>
+
+<h2>作り方</h2>
+<p>このサイトのアプリと記事は、運営者が AI（Claude）の手を借りて作っています。内容は運営者が確かめてから公開しています。誤りを見つけたときは、<a href="./contact.html">お問い合わせ</a>から知らせていただけるとありがたいです。</p>
+
+<h2>ギャンブルについて</h2>
+<p>このサイトは、ゲームのしくみを学ぶためのものです。勝つ方法を教えるものではなく、お金を賭けて遊ぶことを勧めるものでもありません。これらのゲームは、どう遊んでも、長く続けるほど平均して負けるしくみです。賭け事についての決まりは国や地域によって違うので、お住まいの地域の法令に従ってください。</p>
+
+<h2>運営者</h2>
+<p>運営者：happytaro0103<br>
+<a href="https://github.com/happytaro0103" target="_blank" rel="noopener noreferrer">GitHub プロフィール</a></p>
+<p>ご意見や不具合の報告は、<a href="./contact.html">お問い合わせ</a>のページからお寄せください。</p>
+"""],
+  'en': ['About this site', 'About Game Learning Trainer: its purpose, how we check the content, how it is made, our view on gambling, and who runs it.', """
+<h2>What this site is</h2>
+<p>Game Learning Trainer is a free practice site for learning the rules and decisions of table games by answering questions. You can practice the questions you missed as many times as you like. No money is involved and no sign-up is needed. Every app is available in six languages.</p>
+
+<h2>How we check the content</h2>
+<ul>
+<li><strong>Blackjack</strong>: The trainer's answers (basic strategy) are checked by a test that compares every cell with widely published basic strategy charts. Figures such as the house edge come from computer simulations of tens of millions of hands.</li>
+<li><strong>Baccarat</strong>: The point counting and third-card rules follow the rules used at real tables.</li>
+<li><strong>Poker</strong>: The charts of hands to play from each seat are based on commonly used approaches.</li>
+<li><strong>Articles on rules and etiquette</strong>: We check several sources before writing. Rules differ by country and venue, so the articles describe common examples.</li>
+</ul>
+
+<h2>How it is made</h2>
+<p>The apps and articles on this site are made by the operator with the help of AI (Claude). The operator checks the content before publishing. If you find a mistake, please let us know through the <a href="./contact.html">contact page</a>.</p>
+
+<h2>About gambling</h2>
+<p>This site is for learning how the games work. It does not teach ways to win, and it does not encourage playing for money. However you play these games, the longer you play, the more you lose on average. Gambling laws differ by country and region, so please follow the laws where you live.</p>
+
+<h2>Operator</h2>
+<p>Operator: happytaro0103<br>
+<a href="https://github.com/happytaro0103" target="_blank" rel="noopener noreferrer">GitHub profile</a></p>
+<p>Please send feedback and bug reports through the <a href="./contact.html">contact page</a>.</p>
+"""],
+  'es': ['Acerca de este sitio', 'Acerca de Game Learning Trainer: su propósito, cómo comprobamos el contenido, cómo se hace, nuestra postura sobre el juego y quién lo gestiona.', """
+<h2>Qué es este sitio</h2>
+<p>Game Learning Trainer es un sitio gratuito para aprender las reglas y las decisiones de los juegos de mesa respondiendo preguntas. Puedes practicar las preguntas que fallaste tantas veces como quieras. No se usa dinero y no hace falta registrarse. Todas las aplicaciones están disponibles en seis idiomas.</p>
+
+<h2>Cómo comprobamos el contenido</h2>
+<ul>
+<li><strong>Blackjack</strong>: Las respuestas del entrenador (estrategia básica) se comprueban con una prueba que compara cada casilla con las tablas de estrategia básica publicadas. Cifras como la ventaja de la casa se obtienen simulando decenas de millones de manos por ordenador.</li>
+<li><strong>Baccarat</strong>: El conteo de puntos y las reglas de la tercera carta siguen las reglas que se usan en las mesas reales.</li>
+<li><strong>Póker</strong>: Las tablas de manos para jugar desde cada posición se basan en enfoques de uso común.</li>
+<li><strong>Artículos sobre reglas y etiqueta</strong>: Consultamos varias fuentes antes de escribirlos. Las normas varían según el país y el local, por lo que los artículos describen ejemplos habituales.</li>
+</ul>
+
+<h2>Cómo se hace</h2>
+<p>Las aplicaciones y los artículos de este sitio los hace el responsable con la ayuda de IA (Claude). El responsable revisa el contenido antes de publicarlo. Si encuentras un error, avísanos desde la <a href="./contact.html">página de contacto</a>.</p>
+
+<h2>Sobre el juego con dinero</h2>
+<p>Este sitio sirve para aprender cómo funcionan los juegos. No enseña a ganar ni anima a jugar con dinero. Juegues como juegues, cuanto más tiempo juegues, más pierdes de media. Las leyes sobre el juego varían según el país y la región; respeta las leyes del lugar donde vives.</p>
+
+<h2>Responsable</h2>
+<p>Responsable: happytaro0103<br>
+<a href="https://github.com/happytaro0103" target="_blank" rel="noopener noreferrer">Perfil de GitHub</a></p>
+<p>Envía tus comentarios e informes de errores desde la <a href="./contact.html">página de contacto</a>.</p>
+"""],
+  'zh-Hant': ['關於本站', '介紹Game Learning Trainer的目的、內容的確認方式、製作方式、對賭博的看法，以及營運者。', """
+<h2>這是什麼網站</h2>
+<p>Game Learning Trainer是透過解題，記住桌台遊戲的規則與判斷的免費練習網站。答錯的題目可以在複習中反覆練習。不需下注金錢，也不需註冊。每個應用程式都支援6種語言。</p>
+
+<h2>內容的確認方式</h2>
+<ul>
+<li><strong>21點</strong>：訓練器的答案（基本策略）以測試逐格比對廣泛公開的基本策略表來確認。莊家優勢等數字是以電腦模擬數千萬局求得。</li>
+<li><strong>百家樂</strong>：點數的算法與第三張牌的規則，依據實際牌桌使用的規則。</li>
+<li><strong>撲克</strong>：各座位參與的起手牌表，依據一般常用的思路製作。</li>
+<li><strong>規則與禮儀的文章</strong>：參考多個來源確認後撰寫。規則因國家與場所而異，文章中寫的是一般的例子。</li>
+</ul>
+
+<h2>製作方式</h2>
+<p>本站的應用程式與文章，由營運者藉助AI（Claude）製作。內容經營運者確認後才公開。若發現錯誤，歡迎透過<a href="./contact.html">聯絡我們</a>告知。</p>
+
+<h2>關於賭博</h2>
+<p>本站是用來學習遊戲機制的網站。不教授獲勝的方法，也不鼓勵以金錢下注遊玩。這些遊戲無論怎麼玩，玩得越久，平均而言輸得越多。有關賭博的規定因國家與地區而異，請遵守您所在地區的法令。</p>
+
+<h2>營運者</h2>
+<p>營運者：happytaro0103<br>
+<a href="https://github.com/happytaro0103" target="_blank" rel="noopener noreferrer">GitHub個人頁面</a></p>
+<p>意見與問題回報，請透過<a href="./contact.html">聯絡我們</a>頁面提出。</p>
+"""],
+  'ko': ['사이트 소개', 'Game Learning Trainer의 목적, 내용 확인 방법, 만드는 방법, 도박에 대한 생각, 운영자를 소개합니다.', """
+<h2>어떤 사이트인가요</h2>
+<p>Game Learning Trainer는 문제를 풀면서 테이블 게임의 규칙과 판단을 익히는 무료 연습 사이트입니다. 틀린 문제는 복습에서 몇 번이든 연습할 수 있습니다. 돈을 걸지 않으며 회원 가입도 필요 없습니다. 모든 앱은 6개 언어로 이용할 수 있습니다.</p>
+
+<h2>내용 확인 방법</h2>
+<ul>
+<li><strong>블랙잭</strong>: 트레이너의 답(기본 전략)은 널리 공개된 기본 전략 표와 모든 칸을 하나씩 대조하는 시험으로 확인합니다. 하우스 엣지 등의 수치는 컴퓨터로 수천만 판을 시뮬레이션해서 구합니다.</li>
+<li><strong>바카라</strong>: 점수 계산법과 세 번째 카드 규칙은 실제 테이블에서 쓰는 규칙을 바탕으로 합니다.</li>
+<li><strong>포커</strong>: 자리별로 참여할 핸드 표는 일반적으로 쓰이는 방식을 바탕으로 만듭니다.</li>
+<li><strong>규칙과 매너에 관한 글</strong>: 여러 자료로 확인한 뒤 씁니다. 규칙은 나라와 장소에 따라 다르므로, 글에 적은 것은 일반적인 예입니다.</li>
+</ul>
+
+<h2>만드는 방법</h2>
+<p>이 사이트의 앱과 글은 운영자가 AI(Claude)의 도움을 받아 만듭니다. 내용은 운영자가 확인한 뒤 공개합니다. 잘못된 점을 발견하시면 <a href="./contact.html">문의</a>로 알려 주시면 감사하겠습니다.</p>
+
+<h2>도박에 대해</h2>
+<p>이 사이트는 게임의 구조를 배우기 위한 곳입니다. 이기는 방법을 알려 주거나 돈을 걸고 하는 것을 권하지 않습니다. 이 게임들은 어떻게 하든 오래 할수록 평균적으로 지게 되어 있습니다. 도박에 관한 규정은 나라와 지역마다 다르므로, 거주하시는 지역의 법령을 따라 주세요.</p>
+
+<h2>운영자</h2>
+<p>운영자: happytaro0103<br>
+<a href="https://github.com/happytaro0103" target="_blank" rel="noopener noreferrer">GitHub 프로필</a></p>
+<p>의견이나 오류 신고는 <a href="./contact.html">문의</a> 페이지로 보내 주세요.</p>
+"""],
+}
