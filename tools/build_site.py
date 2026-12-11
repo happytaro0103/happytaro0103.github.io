@@ -85,7 +85,9 @@ CSS_HOME = """
   ul.apps .t{ display:block; color:var(--link); line-height:1.5; }
   ul.apps .d{ display:block; color:var(--muted); font-size:0.85rem; line-height:1.6; text-wrap:pretty; }
   /* 日本語・中国語は言葉の切れ目（<wbr>）でだけ改行する */
-  :lang(ja) ul.apps .d, :lang(zh) ul.apps .d, :lang(ja) .disclaimer, :lang(zh) .disclaimer{ word-break:keep-all; overflow-wrap:anywhere; }
+  :lang(ja) ul.apps .d, :lang(zh) ul.apps .d, :lang(ja) .disclaimer, :lang(zh) .disclaimer, :lang(ja) .about, :lang(zh) .about{ word-break:keep-all; overflow-wrap:anywhere; }
+  /* サイトの紹介文（アプリの一覧の下）。一覧の説明と同じ灰色・大きさ */
+  .about{ width:100%; font-size:0.85rem; color:var(--muted); line-height:1.7; margin:14px 0 0; padding:0 4px; text-wrap:pretty; }
   .disclaimer{ font-size:0.75rem; text-align:center; opacity:0.5; margin:14px 0 0; text-wrap:balance; }
   /* 高さの低い画面ではロゴを小さくして、1画面に収める（アプリのメニューと同じ） */
   @media (max-height:700px){ .site-logo{ width:auto; height:40px; margin:4px 0 12px; } }
@@ -241,6 +243,7 @@ def home(lang):
 {items}
     </ul>
   </main>
+  <p class="about">{wbr(H.get("about", ""))}</p>
   <p class="disclaimer">{wbr(H["note"])}</p>
 </div>
 {footer(lang, "")}
