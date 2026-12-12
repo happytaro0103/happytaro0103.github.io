@@ -3,8 +3,8 @@
 """
 C = {
   'ja': {
-    'privacy-policy.html': ['プライバシーポリシー', 'ゲーム学習トレーナーのプライバシーポリシーです。Cookie、広告配信、アクセス解析、学習データの保存について記載しています。', """
-<p>ゲーム学習トレーナー（このサイトで公開しているトレーナーと記事。以下「当サイト」）では、利用者のプライバシーを尊重し、個人情報および利用情報の適切な保護に努めます。</p>
+    'privacy-policy.html': ['プライバシーポリシー', '本サイト「Games」のプライバシーポリシーです。Cookie、広告配信、アクセス解析、学習データの保存について記載しています。', """
+<p>Games（このサイトで公開しているトレーナーと記事。以下「当サイト」）では、利用者のプライバシーを尊重し、個人情報および利用情報の適切な保護に努めます。</p>
 
 <h2>1. 取得する情報について</h2>
 <p>当サイトでは、アクセス時にIPアドレス、ブラウザ情報、Cookie等の情報が、広告配信事業者などによって自動的に取得される場合があります。</p>
@@ -47,9 +47,9 @@ C = {
 <h2>11. お問い合わせ</h2>
 <p>本ポリシーに関するお問い合わせは、<a href="./contact.html">お問い合わせページ</a>で案内している連絡先（GitHub Issues）よりお願いいたします。なお、GitHub Issues に投稿された内容は公開され、GitHub社のプライバシーポリシーに従って取り扱われます。</p>
 
-<p class="enacted-date">制定日：2026年7月11日<br>改定日：2026年12月4日</p>
+<p class="enacted-date">制定日：2026年7月11日<br>改定日：2026年12月12日</p>
 """],
-    'contact.html': ['お問い合わせ', 'ゲーム学習トレーナーへのお問い合わせ方法のご案内です。不具合報告やご意見はGitHub Issuesで受け付けています。', """
+    'contact.html': ['お問い合わせ', '本サイト「Games」へのお問い合わせ方法のご案内です。不具合報告やご意見はGitHub Issuesで受け付けています。', """
 <p>
 アプリの不具合報告、ご意見・ご感想、掲載内容に関するお問い合わせなどは、下記の連絡先までお寄せください。内容を確認の上、必要に応じてご返信いたします。
 </p>
@@ -75,8 +75,8 @@ C = {
 """],
   },
   'en': {
-    'privacy-policy.html': ['Privacy Policy', 'Privacy policy for Game Learning Trainer, covering cookies, advertising, analytics and saved learning data.', """
-<p>Game Learning Trainer (the trainers and articles published on this site; "this site") respects your privacy and works to protect personal and usage information appropriately.</p>
+    'privacy-policy.html': ['Privacy Policy', 'Privacy policy for the Games site, covering cookies, advertising, analytics and saved learning data.', """
+<p>Games (the trainers and articles published on this site; "this site") respects your privacy and works to protect personal and usage information appropriately.</p>
 
 <h2>1. Information collected</h2>
 <p>When you visit this site, information such as your IP address, browser information and cookies may be collected automatically by advertising providers and similar services.</p>
@@ -119,9 +119,9 @@ C = {
 <h2>11. Contact</h2>
 <p>For questions about this policy, please use the contact method (GitHub Issues) listed on the <a href="./contact.html">contact page</a>. Posts on GitHub Issues are public and are handled under GitHub's privacy policy.</p>
 
-<p class="enacted-date">Established: July 11, 2026<br>Last updated: December 4, 2026</p>
+<p class="enacted-date">Established: July 11, 2026<br>Last updated: December 12, 2026</p>
 """],
-    'contact.html': ['Contact', 'How to contact Game Learning Trainer. Bug reports and feedback are welcome on GitHub Issues.', """
+    'contact.html': ['Contact', 'How to contact the Games site. Bug reports and feedback are welcome on GitHub Issues.', """
 <p>
 For bug reports, feedback, or questions about the content, please use the contact options below. We will review your message and reply if needed.
 </p>
@@ -147,8 +147,8 @@ For bug reports, feedback, or questions about the content, please use the contac
 """],
   },
   'es': {
-    'privacy-policy.html': ['Política de privacidad', 'Política de privacidad de Game Learning Trainer: cookies, publicidad, analítica y datos de aprendizaje guardados.', """
-<p>Game Learning Trainer (los entrenadores y artículos publicados en este sitio; «este sitio») respeta tu privacidad y procura proteger adecuadamente la información personal y de uso.</p>
+    'privacy-policy.html': ['Política de privacidad', 'Política de privacidad del sitio Games: cookies, publicidad, analítica y datos de aprendizaje guardados.', """
+<p>Games (los entrenadores y artículos publicados en este sitio; «este sitio») respeta tu privacidad y procura proteger adecuadamente la información personal y de uso.</p>
 
 <h2>1. Información recopilada</h2>
 <p>Cuando visitas este sitio, información como tu dirección IP, datos del navegador y cookies puede ser recopilada automáticamente por proveedores de publicidad y servicios similares.</p>
@@ -191,9 +191,9 @@ For bug reports, feedback, or questions about the content, please use the contac
 <h2>11. Contacto</h2>
 <p>Para preguntas sobre esta política, usa el medio de contacto (GitHub Issues) indicado en la <a href="./contact.html">página de contacto</a>. Las publicaciones en GitHub Issues son públicas y se gestionan según la política de privacidad de GitHub.</p>
 
-<p class="enacted-date">Establecida: 11 de julio de 2026<br>Última actualización: 4 de diciembre de 2026</p>
+<p class="enacted-date">Establecida: 11 de julio de 2026<br>Última actualización: 12 de diciembre de 2026</p>
 """],
-    'contact.html': ['Contacto', 'Cómo contactar con Game Learning Trainer. Los informes de errores y comentarios son bienvenidos en GitHub Issues.', """
+    'contact.html': ['Contacto', 'Cómo contactar con el sitio Games. Los informes de errores y comentarios son bienvenidos en GitHub Issues.', """
 <p>Para informar de errores, enviar comentarios o hacer preguntas sobre el contenido, usa las opciones de contacto de abajo. Revisaremos tu mensaje y responderemos si es necesario.</p>
 
 <div class="contact-box">
@@ -215,8 +215,8 @@ For bug reports, feedback, or questions about the content, please use the contac
 """],
   },
   'zh-Hant': {
-    'privacy-policy.html': ['隱私權政策', 'Game Learning Trainer的隱私權政策，說明Cookie、廣告、流量分析與學習資料的儲存。', """
-<p>Game Learning Trainer（本網站公開的訓練器與文章，以下稱「本網站」）尊重使用者的隱私，並致力於妥善保護個人資料與使用資訊。</p>
+    'privacy-policy.html': ['隱私權政策', '本網站「Games」的隱私權政策，說明Cookie、廣告、流量分析與學習資料的儲存。', """
+<p>Games（本網站公開的訓練器與文章，以下稱「本網站」）尊重使用者的隱私，並致力於妥善保護個人資料與使用資訊。</p>
 
 <h2>1. 取得的資訊</h2>
 <p>造訪本網站時，廣告服務商等可能會自動取得IP位址、瀏覽器資訊、Cookie等資訊。</p>
@@ -259,9 +259,9 @@ For bug reports, feedback, or questions about the content, please use the contac
 <h2>11. 聯絡方式</h2>
 <p>關於本政策的問題，請透過<a href="./contact.html">聯絡我們</a>頁面中的聯絡方式（GitHub Issues）聯繫。發佈在GitHub Issues的內容會公開，並依GitHub的隱私權政策處理。</p>
 
-<p class="enacted-date">制定日：2026年7月11日<br>最後更新：2026年12月4日</p>
+<p class="enacted-date">制定日：2026年7月11日<br>最後更新：2026年12月12日</p>
 """],
-    'contact.html': ['聯絡我們', 'Game Learning Trainer的聯絡方式。歡迎透過GitHub Issues回報問題或提供意見。', """
+    'contact.html': ['聯絡我們', '本網站「Games」的聯絡方式。歡迎透過GitHub Issues回報問題或提供意見。', """
 <p>回報程式問題、提供意見或詢問內容相關問題，請使用下列聯絡方式。確認內容後，必要時會回覆。</p>
 
 <div class="contact-box">
@@ -283,8 +283,8 @@ For bug reports, feedback, or questions about the content, please use the contac
 """],
   },
   'ko': {
-    'privacy-policy.html': ['개인정보 처리방침', 'Game Learning Trainer의 개인정보 처리방침입니다. 쿠키, 광고, 분석, 학습 데이터 저장에 대해 설명합니다.', """
-<p>Game Learning Trainer(이 사이트에서 공개하는 트레이너와 글. 이하 「이 사이트」)는 이용자의 개인정보를 존중하며, 개인정보와 이용 정보를 적절히 보호하기 위해 노력합니다.</p>
+    'privacy-policy.html': ['개인정보 처리방침', '이 사이트 ‘Games’의 개인정보 처리방침입니다. 쿠키, 광고, 분석, 학습 데이터 저장에 대해 설명합니다.', """
+<p>Games(이 사이트에서 공개하는 트레이너와 글. 이하 「이 사이트」)는 이용자의 개인정보를 존중하며, 개인정보와 이용 정보를 적절히 보호하기 위해 노력합니다.</p>
 
 <h2>1. 수집하는 정보</h2>
 <p>이 사이트에 접속하면 IP 주소, 브라우저 정보, 쿠키 등의 정보가 광고 사업자 등에 의해 자동으로 수집될 수 있습니다.</p>
@@ -327,9 +327,9 @@ For bug reports, feedback, or questions about the content, please use the contac
 <h2>11. 문의</h2>
 <p>이 방침에 관한 문의는 <a href="./contact.html">문의 페이지</a>에 적힌 방법(GitHub Issues)으로 해 주세요. GitHub Issues에 올린 글은 공개되며, GitHub의 개인정보 처리방침에 따라 처리됩니다.</p>
 
-<p class="enacted-date">제정일: 2026년 7월 11일<br>최종 수정일: 2026년 12월 4일</p>
+<p class="enacted-date">제정일: 2026년 7월 11일<br>최종 수정일: 2026년 12월 12일</p>
 """],
-    'contact.html': ['문의', 'Game Learning Trainer 문의 방법. 버그 신고와 의견은 GitHub Issues로 보내 주세요.', """
+    'contact.html': ['문의', '이 사이트 ‘Games’ 문의 방법. 버그 신고와 의견은 GitHub Issues로 보내 주세요.', """
 <p>
 버그 신고, 의견, 내용에 관한 질문은 아래 방법으로 연락해 주세요. 내용을 확인한 뒤 필요한 경우 답변합니다.
 </p>
@@ -357,37 +357,37 @@ For bug reports, feedback, or questions about the content, please use the contac
 }
 
 # トップページ（親ページ）の文言（5言語。簡体字は繁体字から t2s.py で作る）
-# site: サイト名 / desc: 検索用の説明文 / apps: [アプリ名, 一覧の説明] をブラックジャック・バカラ・ポーカーの順 / note: 注意書き（\n の位置で改行してよい）
+# site: サイト名（全言語で Games） / tag: タイトルで名前の後ろに付ける説明（検索結果・タブ用） / desc: 検索用の説明文 / apps: [アプリ名, 一覧の説明] をブラックジャック・バカラ・ポーカーの順 / note: 注意書き（\n の位置で改行してよい）
 HOME = {
-  'ja': dict(site='ゲーム学習トレーナー', logo='ゲーム学習トレーナーのロゴ',
+  'ja': dict(site='Games', tag='テーブルゲームのルールと確率の練習', logo='Games のロゴ',
     desc='ゲームのルールと確率を、問題を解いて学べる無料のトレーナー集。ブラックジャック（基本戦略）、バカラ（点数の数え方と3枚目のルール）、ポーカー（テキサスホールデムの判断）があり、どれも6言語に対応しています。',
     apps=[['ブラックジャック', 'ヒットやスタンドなど、|どの判断が正しいかを|問題を解いて覚える。|実戦練習・|戦略表・|解説つき'],
           ['バカラ', '点数の数え方と|3枚目のルールを、|問題を解いて覚える。|実戦練習・|解説つき'],
           ['ポーカー', '参加するか降りるかなど、|どの判断がよいかを|問題を解いて覚える。|実戦練習・|ハンド表・|解説つき']],
     about='テーブルゲームのルールと判断を、|問題を解きながら覚える|無料の練習サイトです。|間違えた問題は|復習で何度でも|練習できます。|お金は賭けず、|登録もいりません。',
     note='学習・娯楽目的の情報サイトです。|ギャンブルを勧めるものではありません。'),
-  'en': dict(site='Game Learning Trainer', logo='Game Learning Trainer logo',
+  'en': dict(site='Games', tag='Practice Table Game Rules and Odds', logo='Games logo',
     desc="Free trainers for learning game rules and odds by answering questions: Blackjack (basic strategy), Baccarat (counting points and the third-card rules) and Poker (Texas Hold'em decisions), all in six languages.",
     apps=[['Blackjack', 'Learn the right play — hit, stand and more — by answering questions. With practice play, a strategy chart and guides'],
           ['Baccarat', 'Learn how to count points and the third-card rules by answering questions. With practice play and guides'],
           ['Poker', "Learn when to play or fold in Texas Hold'em by answering questions. With live play, a hand chart and guides"]],
     about='Free practice for table games. Answer questions to learn the right decisions and review your mistakes. No money, no sign-up.',
     note='A site for learning and entertainment. |It does not encourage gambling.'),
-  'es': dict(site='Game Learning Trainer', logo='Logotipo de Game Learning Trainer',
+  'es': dict(site='Games', tag='Practica las reglas y probabilidades del blackjack, el baccarat y el póquer', logo='Logotipo de Games',
     desc="Entrenadores gratuitos para aprender las reglas y probabilidades de los juegos respondiendo preguntas: Blackjack (estrategia básica), Baccarat (puntos y reglas de la tercera carta) y Póker (decisiones de Texas Hold'em), todos en seis idiomas.",
     apps=[['Blackjack', 'Aprende la jugada correcta —pedir, plantarse y más— respondiendo preguntas. Con práctica de partida, tabla de estrategia y guías'],
           ['Baccarat', 'Aprende a contar los puntos y las reglas de la tercera carta respondiendo preguntas. Con práctica en vivo y guías'],
           ['Póker', "Aprende cuándo jugar o retirarte en Texas Hold'em respondiendo preguntas. Con práctica en vivo, tabla de manos y guías"]],
     about='Práctica gratuita: responde preguntas y repasa tus errores. Sin dinero ni registro.',
     note='Sitio de aprendizaje y entretenimiento. |No fomenta los juegos de azar.'),
-  'zh-Hant': dict(site='Game Learning Trainer', logo='Game Learning Trainer 標誌',
+  'zh-Hant': dict(site='Games', tag='桌台遊戲規則與機率練習', logo='Games 標誌',
     desc='透過解題學習遊戲規則與機率的免費練習工具。提供21點（基本策略）、百家樂（點數算法與第三張牌規則）與撲克（德州撲克的判斷），皆支援6種語言。',
     apps=[['21點', '透過解題，|學會要牌、停牌等|正確的判斷。|附實戰練習、|策略表與解說'],
           ['百家樂', '透過解題，|學會點數的算法與|第三張牌的規則。|附實戰練習與解說'],
           ['撲克', '透過解題，|學會德州撲克中|參與或棄牌等|判斷。|附實戰練習、|起手牌表與解說']],
     about='透過解題，|記住桌台遊戲的|規則與判斷的|免費練習網站。|答錯的題目|可以在複習中|反覆練習。|不需下注金錢，|也不需註冊。',
     note='本站為學習與娛樂目的的資訊網站，|並非鼓勵賭博。'),
-  'ko': dict(site='Game Learning Trainer', logo='Game Learning Trainer 로고',
+  'ko': dict(site='Games', tag='테이블 게임 규칙과 확률 연습', logo='Games 로고',
     desc='문제를 풀면서 게임의 규칙과 확률을 배우는 무료 트레이너 모음입니다. 블랙잭(기본 전략), 바카라(점수 계산법과 세 번째 카드 규칙), 포커(텍사스 홀덤의 판단)가 있으며, 모두 6개 언어를 지원합니다.',
     apps=[['블랙잭', '문제를 풀면서 히트·스탠드 등 올바른 판단을 익힙니다. 실전 연습·전략표·해설 포함'],
           ['바카라', '문제를 풀면서 점수 계산법과 세 번째 카드 규칙을 익힙니다. 실전 연습·해설 포함'],
@@ -399,8 +399,8 @@ HOME = {
 
 # 利用規約（規約・プライバシーのページの1枚目）。tools/build_site.py が C[言語]["terms.html"] に入れる
 TERMS = {
-  'ja': ['利用規約', 'ゲーム学習トレーナーの利用規約です。学習・娯楽目的のサイトであること、情報の正確性、学習記録の保存、著作権、損害の責任などについて記載しています。', """
-<p>ゲーム学習トレーナー（このサイトで公開しているトレーナーと記事。以下「当サイト」）をご利用になる前に、次の内容をご確認ください。当サイトをご利用になった時点で、この規約に同意したものとみなします。</p>
+  'ja': ['利用規約', '本サイト「Games」の利用規約です。学習・娯楽目的のサイトであること、情報の正確性、学習記録の保存、著作権、損害の責任などについて記載しています。', """
+<p>Games（このサイトで公開しているトレーナーと記事。以下「当サイト」）をご利用になる前に、次の内容をご確認ください。当サイトをご利用になった時点で、この規約に同意したものとみなします。</p>
 
 <h2>1. 学習・娯楽を目的としたサイトです</h2>
 <p>当サイトは、テーブルゲームのルールと確率を学ぶための、学習・娯楽を目的とした情報サイトです。ギャンブル（賭博）を勧めるものではありません。当サイトで実際のお金を賭けることはできません。</p>
@@ -441,10 +441,10 @@ TERMS = {
 <h2>13. 規約の言語</h2>
 <p>本規約は日本語で作成しており、日本語の規約を正文とします。ほかの言語の規約は参考のための翻訳です。日本語の規約と翻訳の内容に違いがある場合は、日本語の規約が優先します。</p>
 
-<p class="enacted-date">制定日：2026年12月4日<br>改定日：2026年12月11日</p>
+<p class="enacted-date">制定日：2026年12月4日<br>改定日：2026年12月12日</p>
 """],
-  'en': ['Terms of Use', 'Terms of use for Game Learning Trainer: a site for learning and entertainment, accuracy of information, saving learning records, copyright, responsibility for damages and more.', """
-<p>Please read the following before using Game Learning Trainer (the trainers and articles published on this site; "this site"). By using this site, you agree to these terms.</p>
+  'en': ['Terms of Use', 'Terms of use for the Games site: a site for learning and entertainment, accuracy of information, saving learning records, copyright, responsibility for damages and more.', """
+<p>Please read the following before using Games (the trainers and articles published on this site; "this site"). By using this site, you agree to these terms.</p>
 
 <h2>1. A site for learning and entertainment</h2>
 <p>This site is an information site for learning the rules and probabilities of table games, for learning and entertainment. It does not encourage gambling. You cannot bet real money on this site.</p>
@@ -485,10 +485,10 @@ TERMS = {
 <h2>13. Language of these terms</h2>
 <p>These terms are written in Japanese, and the Japanese version is the official text. Versions in other languages, including this one, are translations for reference only. If there is any difference between the Japanese version and a translation, the Japanese version prevails.</p>
 
-<p class="enacted-date">Established: December 4, 2026<br>Last updated: December 11, 2026</p>
+<p class="enacted-date">Established: December 4, 2026<br>Last updated: December 12, 2026</p>
 """],
-  'es': ['Términos de uso', 'Términos de uso de Game Learning Trainer: un sitio para aprender y entretenerse, exactitud de la información, cómo se guarda el registro de aprendizaje, derechos de autor, responsabilidad por daños y más.', """
-<p>Antes de usar Game Learning Trainer (los entrenadores y artículos publicados en este sitio; «este sitio»), lee lo siguiente. Al usar este sitio, aceptas estos términos.</p>
+  'es': ['Términos de uso', 'Términos de uso del sitio Games: un sitio para aprender y entretenerse, exactitud de la información, cómo se guarda el registro de aprendizaje, derechos de autor, responsabilidad por daños y más.', """
+<p>Antes de usar Games (los entrenadores y artículos publicados en este sitio; «este sitio»), lee lo siguiente. Al usar este sitio, aceptas estos términos.</p>
 
 <h2>1. Un sitio para aprender y entretenerse</h2>
 <p>Este sitio es un sitio informativo para aprender las reglas y probabilidades de los juegos de mesa, con fines de aprendizaje y entretenimiento. No fomenta los juegos de apuestas. En este sitio no se puede apostar dinero real.</p>
@@ -529,10 +529,10 @@ TERMS = {
 <h2>13. Idioma de estos términos</h2>
 <p>Estos términos están redactados en japonés, y la versión en japonés es el texto oficial. Las versiones en otros idiomas, incluida esta, son traducciones solo de referencia. Si hay alguna diferencia entre la versión en japonés y una traducción, prevalece la versión en japonés.</p>
 
-<p class="enacted-date">Establecidos: 4 de diciembre de 2026<br>Última actualización: 11 de diciembre de 2026</p>
+<p class="enacted-date">Establecidos: 4 de diciembre de 2026<br>Última actualización: 12 de diciembre de 2026</p>
 """],
-  'zh-Hant': ['使用條款', 'Game Learning Trainer的使用條款，說明本網站以學習與娛樂為目的、資訊的正確性、學習紀錄的儲存、著作權與損害的責任等。', """
-<p>使用Game Learning Trainer（本網站公開的訓練器與文章，以下稱「本網站」）之前，請先確認以下內容。使用本網站即表示您同意本條款。</p>
+  'zh-Hant': ['使用條款', '本網站「Games」的使用條款，說明本網站以學習與娛樂為目的、資訊的正確性、學習紀錄的儲存、著作權與損害的責任等。', """
+<p>使用Games（本網站公開的訓練器與文章，以下稱「本網站」）之前，請先確認以下內容。使用本網站即表示您同意本條款。</p>
 
 <h2>1. 本網站以學習與娛樂為目的</h2>
 <p>本網站是學習桌台遊戲規則與機率、以學習與娛樂為目的的資訊網站，並不鼓勵賭博。本網站無法以真實金錢下注。</p>
@@ -573,10 +573,10 @@ TERMS = {
 <h2>13. 條款的語言</h2>
 <p>本條款以日文撰寫，並以日文版為正式文本。其他語言的版本（包括本頁）僅為參考用的翻譯。日文版與翻譯的內容有差異時，以日文版為準。</p>
 
-<p class="enacted-date">制定日：2026年12月4日<br>最後更新：2026年12月11日</p>
+<p class="enacted-date">制定日：2026年12月4日<br>最後更新：2026年12月12日</p>
 """],
-  'ko': ['이용약관', 'Game Learning Trainer의 이용약관입니다. 학습·오락 목적의 사이트라는 점, 정보의 정확성, 학습 기록의 저장, 저작권, 손해에 대한 책임 등에 대해 설명합니다.', """
-<p>Game Learning Trainer(이 사이트에서 공개하는 트레이너와 글. 이하 「이 사이트」)를 이용하기 전에 다음 내용을 확인해 주세요. 이 사이트를 이용하면 이 약관에 동의한 것으로 간주합니다.</p>
+  'ko': ['이용약관', '이 사이트 ‘Games’의 이용약관입니다. 학습·오락 목적의 사이트라는 점, 정보의 정확성, 학습 기록의 저장, 저작권, 손해에 대한 책임 등에 대해 설명합니다.', """
+<p>Games(이 사이트에서 공개하는 트레이너와 글. 이하 「이 사이트」)를 이용하기 전에 다음 내용을 확인해 주세요. 이 사이트를 이용하면 이 약관에 동의한 것으로 간주합니다.</p>
 
 <h2>1. 학습·오락을 위한 사이트입니다</h2>
 <p>이 사이트는 테이블 게임의 규칙과 확률을 배우기 위한, 학습·오락 목적의 정보 사이트입니다. 도박을 권장하지 않습니다. 이 사이트에서는 실제 돈을 걸 수 없습니다.</p>
@@ -617,7 +617,7 @@ TERMS = {
 <h2>13. 약관의 언어</h2>
 <p>이 약관은 일본어로 작성되었으며, 일본어 약관을 정본으로 합니다. 다른 언어의 약관(이 페이지 포함)은 참고용 번역입니다. 일본어 약관과 번역의 내용이 다른 경우에는 일본어 약관이 우선합니다.</p>
 
-<p class="enacted-date">제정일: 2026년 12월 4일<br>최종 수정일: 2026년 12월 11일</p>
+<p class="enacted-date">제정일: 2026년 12월 4일<br>최종 수정일: 2026년 12월 12일</p>
 """],
 }
 
@@ -626,9 +626,9 @@ TERMS = {
 # 1 はゲーム名を出さない言い方。2 はゲームごとに確かめ方が違うのでゲーム名を書く（ゲームが増えたら1行足す）。
 # 広告の審査で目に付きやすいので「カジノ」の言葉は使わない
 ABOUT = {
-  'ja': ['このサイトについて', 'ゲーム学習トレーナーの目的、内容の確かめ方、作り方、ギャンブルについての考え方、運営者をまとめています。', """
+  'ja': ['このサイトについて', '本サイト「Games」の目的、内容の確かめ方、作り方、ギャンブルについての考え方、運営者をまとめています。', """
 <h2>どんなサイトか</h2>
-<p>ゲーム学習トレーナーは、テーブルゲームのルールと判断を、問題を解きながら覚える無料の練習サイトです。間違えた問題は、復習で何度でも練習できます。お金は賭けず、登録もいりません。どのアプリも6つの言語で使えます。</p>
+<p>Games（ゲームズ）は、テーブルゲームのルールと判断を、問題を解きながら覚える無料の練習サイトです。間違えた問題は、復習で何度でも練習できます。お金は賭けず、登録もいりません。どのアプリも6つの言語で使えます。</p>
 
 <h2>内容の確かめ方</h2>
 <ul>
@@ -649,9 +649,9 @@ ABOUT = {
 <a href="https://github.com/happytaro0103" target="_blank" rel="noopener noreferrer">GitHub プロフィール</a></p>
 <p>ご意見や不具合の報告は、<a href="./contact.html">お問い合わせ</a>のページからお寄せください。</p>
 """],
-  'en': ['About this site', 'About Game Learning Trainer: its purpose, how we check the content, how it is made, our view on gambling, and who runs it.', """
+  'en': ['About this site', 'About the Games site: its purpose, how we check the content, how it is made, our view on gambling, and who runs it.', """
 <h2>What this site is</h2>
-<p>Game Learning Trainer is a free practice site for learning the rules and decisions of table games by answering questions. You can practice the questions you missed as many times as you like. No money is involved and no sign-up is needed. Every app is available in six languages.</p>
+<p>Games is a free practice site for learning the rules and decisions of table games by answering questions. You can practice the questions you missed as many times as you like. No money is involved and no sign-up is needed. Every app is available in six languages.</p>
 
 <h2>How we check the content</h2>
 <ul>
@@ -672,9 +672,9 @@ ABOUT = {
 <a href="https://github.com/happytaro0103" target="_blank" rel="noopener noreferrer">GitHub profile</a></p>
 <p>Please send feedback and bug reports through the <a href="./contact.html">contact page</a>.</p>
 """],
-  'es': ['Acerca de este sitio', 'Acerca de Game Learning Trainer: su propósito, cómo comprobamos el contenido, cómo se hace, nuestra postura sobre el juego y quién lo gestiona.', """
+  'es': ['Acerca de este sitio', 'Acerca del sitio Games: su propósito, cómo comprobamos el contenido, cómo se hace, nuestra postura sobre el juego y quién lo gestiona.', """
 <h2>Qué es este sitio</h2>
-<p>Game Learning Trainer es un sitio gratuito para aprender las reglas y las decisiones de los juegos de mesa respondiendo preguntas. Puedes practicar las preguntas que fallaste tantas veces como quieras. No se usa dinero y no hace falta registrarse. Todas las aplicaciones están disponibles en seis idiomas.</p>
+<p>Games es un sitio gratuito para aprender las reglas y las decisiones de los juegos de mesa respondiendo preguntas. Puedes practicar las preguntas que fallaste tantas veces como quieras. No se usa dinero y no hace falta registrarse. Todas las aplicaciones están disponibles en seis idiomas.</p>
 
 <h2>Cómo comprobamos el contenido</h2>
 <ul>
@@ -695,9 +695,9 @@ ABOUT = {
 <a href="https://github.com/happytaro0103" target="_blank" rel="noopener noreferrer">Perfil de GitHub</a></p>
 <p>Envía tus comentarios e informes de errores desde la <a href="./contact.html">página de contacto</a>.</p>
 """],
-  'zh-Hant': ['關於本站', '介紹Game Learning Trainer的目的、內容的確認方式、製作方式、對賭博的看法，以及營運者。', """
+  'zh-Hant': ['關於本站', '介紹本網站「Games」的目的、內容的確認方式、製作方式、對賭博的看法，以及營運者。', """
 <h2>這是什麼網站</h2>
-<p>Game Learning Trainer是透過解題，記住桌台遊戲的規則與判斷的免費練習網站。答錯的題目可以在複習中反覆練習。不需下注金錢，也不需註冊。每個應用程式都支援6種語言。</p>
+<p>Games是透過解題，記住桌台遊戲的規則與判斷的免費練習網站。答錯的題目可以在複習中反覆練習。不需下注金錢，也不需註冊。每個應用程式都支援6種語言。</p>
 
 <h2>內容的確認方式</h2>
 <ul>
@@ -718,9 +718,9 @@ ABOUT = {
 <a href="https://github.com/happytaro0103" target="_blank" rel="noopener noreferrer">GitHub個人頁面</a></p>
 <p>意見與問題回報，請透過<a href="./contact.html">聯絡我們</a>頁面提出。</p>
 """],
-  'ko': ['사이트 소개', 'Game Learning Trainer의 목적, 내용 확인 방법, 만드는 방법, 도박에 대한 생각, 운영자를 소개합니다.', """
+  'ko': ['사이트 소개', '이 사이트 ‘Games’의 목적, 내용 확인 방법, 만드는 방법, 도박에 대한 생각, 운영자를 소개합니다.', """
 <h2>어떤 사이트인가요</h2>
-<p>Game Learning Trainer는 문제를 풀면서 테이블 게임의 규칙과 판단을 익히는 무료 연습 사이트입니다. 틀린 문제는 복습에서 몇 번이든 연습할 수 있습니다. 돈을 걸지 않으며 회원 가입도 필요 없습니다. 모든 앱은 6개 언어로 이용할 수 있습니다.</p>
+<p>Games(게임즈)는 문제를 풀면서 테이블 게임의 규칙과 판단을 익히는 무료 연습 사이트입니다. 틀린 문제는 복습에서 몇 번이든 연습할 수 있습니다. 돈을 걸지 않으며 회원 가입도 필요 없습니다. 모든 앱은 6개 언어로 이용할 수 있습니다.</p>
 
 <h2>내용 확인 방법</h2>
 <ul>
