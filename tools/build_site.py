@@ -74,7 +74,7 @@ CSS_HOME = """
   /* ページの見出し（h1）は GAMES のロゴの画像（画像の説明文「Games」が見出しの文字になる）。左上に文字のサイト名は出さない（すぐ下のロゴと同じ言葉が並ぶため） */
   h1.logo{ margin:0; line-height:0; font-size:1rem; }
   /* 前に左上のサイト名があったぶんの空き。ロゴと一覧の位置を、ほかのページの上段の高さとそろえたまま変えない（文字の大きさ・行の高さは前のサイト名と同じ） */
-  body::before{ content:"\00a0"; flex-shrink:0; font-size:clamp(0.85rem,2.2vw,1.15rem); line-height:normal; margin:0 0 6px; }
+  body::before{ content:"\\00a0"; flex-shrink:0; font-size:clamp(0.85rem,2.2vw,1.15rem); line-height:normal; margin:0 0 6px; }
   /* ロゴ・アプリの一覧・注意書きの欄。画面に収まらないときは、この欄だけがスクロールする */
   .wrap{ width:100%; max-width:560px; flex:1; min-height:0; overflow-y:auto; -webkit-overflow-scrolling:touch; overscroll-behavior:contain; display:flex; flex-direction:column; align-items:center;
          padding:0 calc(env(safe-area-inset-right) + 10px) 0 calc(env(safe-area-inset-left) + 10px); }
