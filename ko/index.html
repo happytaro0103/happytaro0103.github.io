@@ -58,8 +58,8 @@
   select:focus{ outline:none; }
 
   body{ line-height:1.6; }
-  h1{ font-size:clamp(0.85rem,2.2vw,1.15rem); font-weight:400; line-height:normal; letter-spacing:0.02em; opacity:0.92; margin:0 0 6px; text-align:left; }
-  h1{ flex-shrink:0; align-self:stretch; padding:0 calc(env(safe-area-inset-right) + 10px) 0 calc(env(safe-area-inset-left) + 10px); }
+  /* ページの見出し（h1）は GAMES のロゴの画像（画像の説明文「Games」が見出しの文字になる）。左上に文字のサイト名は出さない（すぐ下のロゴと同じ言葉が並ぶため） */
+  h1.logo{ margin:0; line-height:0; font-size:1rem; }
   /* ロゴ・アプリの一覧・注意書きの欄。画面に収まらないときは、この欄だけがスクロールする */
   .wrap{ width:100%; max-width:560px; flex:1; min-height:0; overflow-y:auto; -webkit-overflow-scrolling:touch; overscroll-behavior:contain; display:flex; flex-direction:column; align-items:center;
          padding:0 calc(env(safe-area-inset-right) + 10px) 0 calc(env(safe-area-inset-left) + 10px); }
@@ -85,9 +85,8 @@
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8958269603705149" crossorigin="anonymous"></script>
 </head>
 <body>
-<h1>Games</h1>
 <div class="wrap">
-  <img class="site-logo" src="/site-logo.png?v=6" alt="Games 로고">
+  <h1 class="logo"><img class="site-logo" src="/site-logo.png?v=6" alt="Games"></h1>
   <main>
     <ul class="apps">
       <li><a href="https://happytaro0103.github.io/blackjack/?lang=ko"><span><span class="t">블랙잭</span><span class="d">문제를 풀면서 히트·스탠드 등 올바른 판단을 익힙니다. 실전 연습·전략표·해설 포함</span></span></a></li>
