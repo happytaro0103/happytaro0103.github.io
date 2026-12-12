@@ -68,11 +68,13 @@ CSS_COMMON = """
   select:focus{ outline:none; }
 """
 
-# トップページ: 上から サイト名・GAMES ロゴ・アプリの一覧・注意書き・フッター（各アプリのメニューと解説ガイドの目次にそろえる）
+# トップページ: 上から GAMES ロゴ（見出し）・アプリの一覧・注意書き・フッター（各アプリのメニューと解説ガイドの目次にそろえる）
 CSS_HOME = """
   body{ line-height:1.6; }
-  h1{ font-size:clamp(0.85rem,2.2vw,1.15rem); font-weight:400; line-height:normal; letter-spacing:0.02em; opacity:0.92; margin:0 0 6px; text-align:left; }
-  h1{ flex-shrink:0; align-self:stretch; padding:0 calc(env(safe-area-inset-right) + 10px) 0 calc(env(safe-area-inset-left) + 10px); }
+  /* ページの見出し（h1）は GAMES のロゴの画像（画像の説明文「Games」が見出しの文字になる）。左上に文字のサイト名は出さない（すぐ下のロゴと同じ言葉が並ぶため） */
+  h1.logo{ margin:0; line-height:0; font-size:1rem; }
+  /* 前に左上のサイト名があったぶんの空き。ロゴと一覧の位置を、ほかのページの上段の高さとそろえたまま変えない（文字の大きさ・行の高さは前のサイト名と同じ） */
+  body::before{ content:"\00a0"; flex-shrink:0; font-size:clamp(0.85rem,2.2vw,1.15rem); line-height:normal; margin:0 0 6px; }
   /* ロゴ・アプリの一覧・注意書きの欄。画面に収まらないときは、この欄だけがスクロールする */
   .wrap{ width:100%; max-width:560px; flex:1; min-height:0; overflow-y:auto; -webkit-overflow-scrolling:touch; overscroll-behavior:contain; display:flex; flex-direction:column; align-items:center;
          padding:0 calc(env(safe-area-inset-right) + 10px) 0 calc(env(safe-area-inset-left) + 10px); }
@@ -232,9 +234,8 @@ def home(lang):
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8958269603705149" crossorigin="anonymous"></script>
 </head>
 <body>
-<h1>{H["site"]}</h1>
 <div class="wrap">
-  <img class="site-logo" src="/site-logo.png?v={ICON_V}" alt="{html.escape(H["logo"], quote=True)}">
+  <h1 class="logo"><img class="site-logo" src="/site-logo.png?v={ICON_V}" alt="{html.escape(H["site"], quote=True)}"></h1>
   <main>
     <ul class="apps">
 {items}
