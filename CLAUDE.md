@@ -11,10 +11,10 @@ GitHub Pages では公開しません（`_config.yml` の `exclude` で外して
 |---|---|---|
 | 親ページ | happytaro0103/happytaro0103.github.io | / |
 | ブラックジャック | happytaro0103/blackjack-src（作業用・非公開）→ happytaro0103/blackjack（公開用） | /blackjack/ |
-| バカラ | happytaro0103/baccarat | /baccarat/ |
+| バカラ | happytaro0103/baccarat-src（作業用・非公開）→ happytaro0103/baccarat（公開用） | /baccarat/ |
 | ポーカー | happytaro0103/poker-src（作業用・非公開）→ happytaro0103/poker（公開用） | /poker/ |
 
-- ブラックジャックとポーカーは、作業用（非公開、名前の後ろに -src）で作業し、main にマージすると、サイトのファイルだけが公開用へ自動で写る（作業メモ・仕様書・道具は写さない）。公開用へ直接送らない。くわしくは作業用のリポジトリの `CLAUDE.md`。
+- 親ページ以外の3つのアプリは、作業用（非公開、名前の後ろに -src）で作業し、main にマージすると、サイトのファイルだけが公開用へ自動で写る（作業メモ・仕様書・道具は写さない）。公開用へ直接送らない。くわしくは作業用のリポジトリの `CLAUDE.md`。
 - 言語（localStorage `bjLang`）と文字の大きさ（`bjTextScale`）の設定は、同じドメインの全アプリで共通。
 - 言語は6つ：日本語・英語・スペイン語・中国語（繁体字・簡体字）・韓国語。簡体字は繁体字から変換して作る。
 
