@@ -196,7 +196,7 @@ def footer(lang, fn):
     opts = "".join(f'<option value="{l}" lang="{l}" data-href="{up + LANG[l]["dir"] + fn}"{" selected" if l == lang else ""}>{LANG[l]["name"]}</option>' for l in ORDER)
     return f'''<footer>
   <p class="footer-links">{links}</p>
-  <label class="lang-picker" title="Language">{GLOBE}<select aria-label="Language / 言語" onchange="location.href=this.options[this.selectedIndex].dataset.href">{opts}</select></label>
+  <label class="lang-picker" title="Language">{GLOBE}<select aria-label="Language / 言語" onchange="try{{localStorage.setItem('bjLang',this.value)}}catch(e){{}}location.href=this.options[this.selectedIndex].dataset.href">{opts}</select></label>
 </footer>'''
 
 
@@ -209,7 +209,7 @@ def home(lang):
     L, H = LANG[lang], HOME[lang]
     url = BASE + L["dir"]
     title = "ゲーム学習トレーナー | Game Learning Trainer" if lang == "ja" else H["site"]
-    q = "" if lang == "ja" else "?lang=" + lang   # アプリはこの言語で開く
+    q = "?lang=" + lang   # アプリはこの言語で開く（日本語も付ける。付けないと、前にアプリで選んだ言語のまま開くため）
     items = "\n".join(
         f'      <li><a href="{APPS[i] + q}"><span><span class="t">{html.escape(name)}</span><span class="d">{wbr(d)}</span></span></a></li>'
         for i, (name, d) in enumerate(H["apps"]))
