@@ -19,11 +19,11 @@ POLICY = ["terms.html", "privacy-policy.html"]     # 規約・プライバシー
 ICON_V = "6"   # ロゴ・アイコンの画像を差し替えたら上げる（同じ名前の画像を Safari が覚えたまま使うため）。検索用の favicon.ico・site-icon-192.png には付けない（Google のためアドレスを固定）
 ORDER = ["ja", "en", "zh-Hans", "zh-Hant", "ko", "es"]   # 言語の並び（ブラックジャック版・バカラ版と同じ）
 LANG = {
-    "ja": dict(dir="", name="日本語", site="ゲーム学習トレーナー", foot=("このサイトについて", "規約・プライバシー", "お問い合わせ")),
-    "en": dict(dir="en/", name="English", site="Game Learning Trainer", foot=("About", "Terms & Privacy", "Contact")),
-    "es": dict(dir="es/", name="Español", site="Game Learning Trainer", foot=("Acerca de", "Términos y privacidad", "Contacto")),
-    "zh-Hant": dict(dir="zh-hant/", name="繁體中文", site="Game Learning Trainer", foot=("關於本站", "條款與隱私", "聯絡我們")),
-    "ko": dict(dir="ko/", name="한국어", site="Game Learning Trainer", foot=("사이트 소개", "약관·개인정보", "문의")),
+    "ja": dict(dir="", name="日本語", site="Games", foot=("このサイトについて", "規約・プライバシー", "お問い合わせ")),
+    "en": dict(dir="en/", name="English", site="Games", foot=("About", "Terms & Privacy", "Contact")),
+    "es": dict(dir="es/", name="Español", site="Games", foot=("Acerca de", "Términos y privacidad", "Contacto")),
+    "zh-Hant": dict(dir="zh-hant/", name="繁體中文", site="Games", foot=("關於本站", "條款與隱私", "聯絡我們")),
+    "ko": dict(dir="ko/", name="한국어", site="Games", foot=("사이트 소개", "약관·개인정보", "문의")),
 }
 for _l in TERMS:
     C[_l]["terms.html"] = TERMS[_l]
@@ -102,8 +102,8 @@ CSS_LEGAL = """
      ヘッダーとフッターは上下に残して、本文の欄だけをスクロールする */
   body{ line-height:1.85;
         padding:calc(env(safe-area-inset-top) + 8px) calc(env(safe-area-inset-right) + 10px) 0 calc(env(safe-area-inset-left) + 10px); }
-  /* 一番上のサイト名: 各アプリと同じ「ゲーム学習トレーナー / ページ名」。親ページへのリンクは普通の太さの緑・下線なし */
-  /* 左ぞろえで1行。狭いときは「ゲーム学習トレーナー」を「…」で省く（各アプリの上段と同じ） */
+  /* 一番上のサイト名: 各アプリと同じ「Games / ページ名」。親ページへのリンクは普通の太さの緑・下線なし */
+  /* 左ぞろえで1行。狭いときは「Games」を「…」で省く（各アプリの上段と同じ） */
   header{ flex-shrink:0; width:100%; max-width:720px; margin:0 auto 6px; display:flex; white-space:nowrap; min-width:0; text-align:left;
           font-size:clamp(0.85rem,2.2vw,1.15rem); line-height:normal; letter-spacing:0.02em; opacity:0.92; }
   header > *{ flex-shrink:0; }
@@ -208,7 +208,7 @@ def wbr(s):
 def home(lang):
     L, H = LANG[lang], HOME[lang]
     url = BASE + L["dir"]
-    title = "ゲーム学習トレーナー | Game Learning Trainer" if lang == "ja" else H["site"]
+    title = H["site"] + " | " + H["tag"]   # 名前（Games）だけでは何のサイトか分からないので、説明を付ける
     q = "?lang=" + lang   # アプリはこの言語で開く（日本語も付ける。付けないと、前にアプリで選んだ言語のまま開くため）
     items = "\n".join(
         f'      <li><a href="{APPS[i] + q}"><span><span class="t">{html.escape(name)}</span><span class="d">{wbr(d)}</span></span></a></li>'
@@ -219,7 +219,7 @@ def home(lang):
         top = '''<!-- サイトの所有者確認用（Search Console・AdSense）。AdSense はドメインのトップページで確認するため、ここに置く -->
 <meta name="google-site-verification" content="qkZHKfx9IrwYdXMTGgzPEJfvsBAdCzm8cgZHOSYMVjU" />
 <!-- 検索結果に出るサイト名（Google はサイトの一番上のページのこの情報を使う） -->
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "ゲーム学習トレーナー", "alternateName": ["Game Learning Trainer"], "url": "https://happytaro0103.github.io/"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "Games", "alternateName": ["Games | テーブルゲームのルールと確率の練習", "ゲームズ"], "url": "https://happytaro0103.github.io/"}</script>
 '''
     return f'''<!DOCTYPE html>
 <html lang="{lang}">
