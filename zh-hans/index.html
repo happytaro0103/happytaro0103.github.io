@@ -84,15 +84,15 @@
   .guides h2{ font-size:1rem; font-weight:600; margin:0 0 4px; padding:0 4px; }
   .guides .lead{ font-size:0.85rem; color:var(--muted); line-height:1.7; margin:0 0 10px; padding:0 4px; text-wrap:pretty; }
   :lang(ja) .guides .lead, :lang(zh) .guides .lead{ word-break:keep-all; overflow-wrap:anywhere; }
-  .guides section{ background:var(--surface); border:1px solid var(--border); border-radius:20px; padding:6px 18px; margin:0 0 10px; }
-  .guides h3{ font-size:0.95rem; font-weight:600; margin:8px 2px 2px; }
-  .guides ol, .guides ul{ list-style:none; margin:0; padding:0; }
-  .guides ol{ counter-reset:g; }
-  .guides li{ border-top:1px solid var(--border); }
-  .guides li a{ display:flex; align-items:center; gap:10px; padding:10px 2px; text-decoration:none; color:var(--link); font-size:0.9rem; line-height:1.5; }
-  .guides ol li a::before{ counter-increment:g; content:counter(g); flex-shrink:0; width:1.2em; text-align:center; color:var(--muted); font-size:0.8rem; }
+  /* 3つのアプリを1つの枠にまとめ、アプリの間だけ区切り線。記事の行は区切り線なし・詰めた間隔（すっきり見せるため） */
+  .guides section{ background:var(--surface); border:1px solid var(--border); border-radius:20px; padding:4px 18px; }
+  .guides .grp + .grp{ border-top:1px solid var(--border); }
+  .guides .gh{ display:flex; align-items:baseline; gap:8px; margin:12px 2px 4px; }
+  .guides h3{ font-size:0.95rem; font-weight:600; margin:0; }
+  .guides .gh a{ margin-left:auto; color:var(--muted); font-size:0.8rem; text-decoration:none; white-space:nowrap; }
+  .guides ol{ list-style:none; margin:0 0 8px; padding:0; }
+  .guides li a{ display:flex; align-items:center; padding:5px 2px; text-decoration:none; color:var(--link); font-size:0.9rem; line-height:1.5; }
   .guides li a::after{ content:"›"; margin-left:auto; padding-left:8px; font-size:1.3em; line-height:1; flex-shrink:0; }
-  .guides .all a{ color:var(--muted); font-size:0.85rem; }
   .disclaimer{ font-size:0.75rem; text-align:center; opacity:0.5; margin:14px 0 0; text-wrap:balance; }
   /* 高さの低い画面ではロゴを小さくし、余白を詰めて、1画面に収める（フッターが2行になる日本語・スペイン語も 375×667 に収まる値） */
   @media (max-height:700px){ .site-logo{ width:auto; height:40px; margin:2px 0 8px; } .disclaimer{ margin-top:10px; } .about{ margin-bottom:10px; } }
@@ -114,9 +114,11 @@
   <div class="guides">
     <h2>解说文章</h2>
     <p class="lead">以文章详细解说<wbr>各游戏的规则与<wbr>判断的想法。</p>
-    <section><h3>21点</h3><ol><li><a href="https://happytaro0103.github.io/blackjack/zh-hans/blackjack-rules.html">21点基本规则（新手入门）</a></li><li><a href="https://happytaro0103.github.io/blackjack/zh-hans/guide.html">什么是21点基本策略？</a></li><li><a href="https://happytaro0103.github.io/blackjack/zh-hans/hard-hands.html">硬牌的基本策略</a></li><li><a href="https://happytaro0103.github.io/blackjack/zh-hans/soft-hands.html">软牌的基本策略</a></li><li><a href="https://happytaro0103.github.io/blackjack/zh-hans/pairs.html">对子的基本策略（何时分牌）</a></li></ol><ul><li class="all"><a href="https://happytaro0103.github.io/blackjack/zh-hans/strategy-guide.html">查看全部文章</a></li></ul></section>
-    <section><h3>百家乐</h3><ol><li><a href="https://happytaro0103.github.io/baccarat/zh-hans/rules.html">百家乐规则</a></li><li><a href="https://happytaro0103.github.io/baccarat/zh-hans/points.html">点数的算法</a></li><li><a href="https://happytaro0103.github.io/baccarat/zh-hans/third-card.html">第三张牌规则</a></li><li><a href="https://happytaro0103.github.io/baccarat/zh-hans/house-edge.html">庄家优势与概率</a></li><li><a href="https://happytaro0103.github.io/baccarat/zh-hans/variants.html">免佣变种与边注</a></li></ol><ul><li class="all"><a href="https://happytaro0103.github.io/baccarat/zh-hans/guide.html">查看全部文章</a></li></ul></section>
-    <section><h3>扑克</h3><ol><li><a href="https://happytaro0103.github.io/poker/zh-hans/poker-rules.html">德州扑克的基本规则</a></li><li><a href="https://happytaro0103.github.io/poker/zh-hans/hand-rankings.html">牌型大小</a></li><li><a href="https://happytaro0103.github.io/poker/zh-hans/positions.html">为什么位置很重要</a></li><li><a href="https://happytaro0103.github.io/poker/zh-hans/starting-hands.html">如何选择参与的手牌（起手牌表的看法）</a></li><li><a href="https://happytaro0103.github.io/poker/zh-hans/postflop.html">翻牌以后的想法</a></li></ol><ul><li class="all"><a href="https://happytaro0103.github.io/poker/zh-hans/strategy-guide.html">查看全部文章</a></li></ul></section>
+    <section>
+      <div class="grp"><div class="gh"><h3>21点</h3><a href="https://happytaro0103.github.io/blackjack/zh-hans/strategy-guide.html">查看全部文章 ›</a></div><ol><li><a href="https://happytaro0103.github.io/blackjack/zh-hans/blackjack-rules.html">21点基本规则（新手入门）</a></li><li><a href="https://happytaro0103.github.io/blackjack/zh-hans/guide.html">什么是21点基本策略？</a></li><li><a href="https://happytaro0103.github.io/blackjack/zh-hans/hard-hands.html">硬牌的基本策略</a></li><li><a href="https://happytaro0103.github.io/blackjack/zh-hans/soft-hands.html">软牌的基本策略</a></li><li><a href="https://happytaro0103.github.io/blackjack/zh-hans/pairs.html">对子的基本策略（何时分牌）</a></li></ol></div>
+      <div class="grp"><div class="gh"><h3>百家乐</h3><a href="https://happytaro0103.github.io/baccarat/zh-hans/guide.html">查看全部文章 ›</a></div><ol><li><a href="https://happytaro0103.github.io/baccarat/zh-hans/rules.html">百家乐规则</a></li><li><a href="https://happytaro0103.github.io/baccarat/zh-hans/points.html">点数的算法</a></li><li><a href="https://happytaro0103.github.io/baccarat/zh-hans/third-card.html">第三张牌规则</a></li><li><a href="https://happytaro0103.github.io/baccarat/zh-hans/house-edge.html">庄家优势与概率</a></li><li><a href="https://happytaro0103.github.io/baccarat/zh-hans/variants.html">免佣变种与边注</a></li></ol></div>
+      <div class="grp"><div class="gh"><h3>扑克</h3><a href="https://happytaro0103.github.io/poker/zh-hans/strategy-guide.html">查看全部文章 ›</a></div><ol><li><a href="https://happytaro0103.github.io/poker/zh-hans/poker-rules.html">德州扑克的基本规则</a></li><li><a href="https://happytaro0103.github.io/poker/zh-hans/hand-rankings.html">牌型大小</a></li><li><a href="https://happytaro0103.github.io/poker/zh-hans/positions.html">为什么位置很重要</a></li><li><a href="https://happytaro0103.github.io/poker/zh-hans/starting-hands.html">如何选择参与的手牌（起手牌表的看法）</a></li><li><a href="https://happytaro0103.github.io/poker/zh-hans/postflop.html">翻牌以后的想法</a></li></ol></div>
+    </section>
   </div>
   <p class="disclaimer">本站为学习与娱乐目的的信息网站，<wbr>并非鼓励赌博。</p>
 </div>
