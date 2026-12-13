@@ -79,6 +79,20 @@
   :lang(ja) ul.apps .d, :lang(zh) ul.apps .d, :lang(ja) .disclaimer, :lang(zh) .disclaimer, :lang(ja) .about, :lang(zh) .about{ word-break:keep-all; overflow-wrap:anywhere; }
   /* サイトの紹介文（アプリの一覧の下）。一覧の説明と同じ灰色・大きさ */
   .about{ width:100%; font-size:0.85rem; color:var(--muted); line-height:1.7; margin:14px 0 0; padding:0 4px; text-wrap:pretty; }
+  /* 解説記事の欄（紹介文の下）: アプリごとに、記事の目次の 1〜5 番の記事へのリンク。見た目はアプリの一覧と同じ枠・区切り線・›（文字は少し小さく） */
+  .guides{ width:100%; margin:22px 0 0; }
+  .guides h2{ font-size:1rem; font-weight:600; margin:0 0 4px; padding:0 4px; }
+  .guides .lead{ font-size:0.85rem; color:var(--muted); line-height:1.7; margin:0 0 10px; padding:0 4px; text-wrap:pretty; }
+  :lang(ja) .guides .lead, :lang(zh) .guides .lead{ word-break:keep-all; overflow-wrap:anywhere; }
+  .guides section{ background:var(--surface); border:1px solid var(--border); border-radius:20px; padding:6px 18px; margin:0 0 10px; }
+  .guides h3{ font-size:0.95rem; font-weight:600; margin:8px 2px 2px; }
+  .guides ol, .guides ul{ list-style:none; margin:0; padding:0; }
+  .guides ol{ counter-reset:g; }
+  .guides li{ border-top:1px solid var(--border); }
+  .guides li a{ display:flex; align-items:center; gap:10px; padding:10px 2px; text-decoration:none; color:var(--link); font-size:0.9rem; line-height:1.5; }
+  .guides ol li a::before{ counter-increment:g; content:counter(g); flex-shrink:0; width:1.2em; text-align:center; color:var(--muted); font-size:0.8rem; }
+  .guides li a::after{ content:"›"; margin-left:auto; padding-left:8px; font-size:1.3em; line-height:1; flex-shrink:0; }
+  .guides .all a{ color:var(--muted); font-size:0.85rem; }
   .disclaimer{ font-size:0.75rem; text-align:center; opacity:0.5; margin:14px 0 0; text-wrap:balance; }
   /* 高さの低い画面ではロゴを小さくし、余白を詰めて、1画面に収める（フッターが2行になる日本語・スペイン語も 375×667 に収まる値） */
   @media (max-height:700px){ .site-logo{ width:auto; height:40px; margin:2px 0 8px; } .about, .disclaimer{ margin-top:10px; } }
@@ -97,6 +111,13 @@
     </ul>
   </main>
   <p class="about">Práctica gratuita: responde preguntas y repasa tus errores. Sin dinero ni registro.</p>
+  <div class="guides">
+    <h2>Guías</h2>
+    <p class="lead">Lee en detalle las reglas de cada juego y el razonamiento de cada decisión.</p>
+    <section><h3>Blackjack</h3><ol><li><a href="https://happytaro0103.github.io/blackjack/es/blackjack-rules.html">Reglas del blackjack para principiantes</a></li><li><a href="https://happytaro0103.github.io/blackjack/es/guide.html">¿Qué es la estrategia básica del blackjack?</a></li><li><a href="https://happytaro0103.github.io/blackjack/es/hard-hands.html">Estrategia básica para manos duras</a></li><li><a href="https://happytaro0103.github.io/blackjack/es/soft-hands.html">Estrategia básica para manos blandas</a></li><li><a href="https://happytaro0103.github.io/blackjack/es/pairs.html">Estrategia básica para parejas (cuándo separar)</a></li></ol><ul><li class="all"><a href="https://happytaro0103.github.io/blackjack/es/strategy-guide.html">Ver todos los artículos</a></li></ul></section>
+    <section><h3>Baccarat</h3><ol><li><a href="https://happytaro0103.github.io/baccarat/es/rules.html">Reglas del baccarat</a></li><li><a href="https://happytaro0103.github.io/baccarat/es/points.html">Cómo contar los puntos</a></li><li><a href="https://happytaro0103.github.io/baccarat/es/third-card.html">La regla de la tercera carta</a></li><li><a href="https://happytaro0103.github.io/baccarat/es/house-edge.html">Ventaja de la casa y probabilidades</a></li><li><a href="https://happytaro0103.github.io/baccarat/es/variants.html">Variantes sin comisión y apuestas laterales</a></li></ol><ul><li class="all"><a href="https://happytaro0103.github.io/baccarat/es/guide.html">Ver todos los artículos</a></li></ul></section>
+    <section><h3>Póker</h3><ol><li><a href="https://happytaro0103.github.io/poker/es/poker-rules.html">Reglas básicas del Texas Hold'em</a></li><li><a href="https://happytaro0103.github.io/poker/es/hand-rankings.html">Ranking de jugadas</a></li><li><a href="https://happytaro0103.github.io/poker/es/positions.html">Por qué importa la posición</a></li><li><a href="https://happytaro0103.github.io/poker/es/starting-hands.html">Cómo elegir las manos que juegas (leer la tabla de manos)</a></li><li><a href="https://happytaro0103.github.io/poker/es/postflop.html">Cómo jugar después del flop</a></li></ol><ul><li class="all"><a href="https://happytaro0103.github.io/poker/es/strategy-guide.html">Ver todos los artículos</a></li></ul></section>
+  </div>
   <p class="disclaimer">Sitio de aprendizaje y entretenimiento. <wbr>No fomenta los juegos de azar.</p>
 </div>
 <footer>
