@@ -263,12 +263,12 @@ def home(lang):
 {items}
     </ul>
   </main>
-  <p class="about">{wbr(H.get("about", ""))}</p>
   <div class="guides">
     <h2>{html.escape(G["head"])}</h2>
     <p class="lead">{wbr(G["lead"])}</p>
 {secs}
   </div>
+  <p class="about">{wbr(H.get("about", ""))}</p>
   <p class="disclaimer">{wbr(H["note"])}</p>
 </div>
 {footer(lang, "")}
