@@ -92,8 +92,8 @@ CSS_HOME = """
   ul.apps .d{ display:block; color:var(--muted); font-size:0.85rem; line-height:1.6; text-wrap:pretty; }
   /* 日本語・中国語は言葉の切れ目（<wbr>）でだけ改行する */
   :lang(ja) ul.apps .d, :lang(zh) ul.apps .d, :lang(ja) .disclaimer, :lang(zh) .disclaimer, :lang(ja) .about, :lang(zh) .about{ word-break:keep-all; overflow-wrap:anywhere; }
-  /* サイトの紹介文（アプリの一覧の下）。一覧の説明と同じ灰色・大きさ */
-  .about{ width:100%; font-size:0.85rem; color:var(--muted); line-height:1.7; margin:14px 0 0; padding:0 4px; text-wrap:pretty; }
+  /* サイトの紹介文（ロゴの下・アプリの一覧の上）。一覧の説明と同じ灰色・大きさ */
+  .about{ width:100%; font-size:0.85rem; color:var(--muted); line-height:1.7; margin:0 0 14px; padding:0 4px; text-wrap:pretty; }
   /* 解説記事の欄（紹介文の下）: アプリごとに、記事の目次の 1〜5 番の記事へのリンク。見た目はアプリの一覧と同じ枠・区切り線・›（文字は少し小さく） */
   .guides{ width:100%; margin:22px 0 0; }
   .guides h2{ font-size:1rem; font-weight:600; margin:0 0 4px; padding:0 4px; }
@@ -110,7 +110,7 @@ CSS_HOME = """
   .guides .all a{ color:var(--muted); font-size:0.85rem; }
   .disclaimer{ font-size:0.75rem; text-align:center; opacity:0.5; margin:14px 0 0; text-wrap:balance; }
   /* 高さの低い画面ではロゴを小さくし、余白を詰めて、1画面に収める（フッターが2行になる日本語・スペイン語も 375×667 に収まる値） */
-  @media (max-height:700px){ .site-logo{ width:auto; height:40px; margin:2px 0 8px; } .about, .disclaimer{ margin-top:10px; } }
+  @media (max-height:700px){ .site-logo{ width:auto; height:40px; margin:2px 0 8px; } .disclaimer{ margin-top:10px; } .about{ margin-bottom:10px; } }
   @media (max-height:450px){ .site-logo{ width:auto; height:28px; margin:0 0 8px; } }
 """
 
@@ -258,6 +258,7 @@ def home(lang):
 <body>
 <div class="wrap">
   <h1 class="logo"><img class="site-logo" src="/site-logo.png?v={ICON_V}" alt="{html.escape(H["site"], quote=True)}"></h1>
+  <p class="about">{wbr(H.get("about", ""))}</p>
   <main>
     <ul class="apps">
 {items}
@@ -268,7 +269,6 @@ def home(lang):
     <p class="lead">{wbr(G["lead"])}</p>
 {secs}
   </div>
-  <p class="about">{wbr(H.get("about", ""))}</p>
   <p class="disclaimer">{wbr(H["note"])}</p>
 </div>
 {footer(lang, "")}

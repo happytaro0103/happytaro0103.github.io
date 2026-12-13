@@ -77,8 +77,8 @@
   ul.apps .d{ display:block; color:var(--muted); font-size:0.85rem; line-height:1.6; text-wrap:pretty; }
   /* 日本語・中国語は言葉の切れ目（<wbr>）でだけ改行する */
   :lang(ja) ul.apps .d, :lang(zh) ul.apps .d, :lang(ja) .disclaimer, :lang(zh) .disclaimer, :lang(ja) .about, :lang(zh) .about{ word-break:keep-all; overflow-wrap:anywhere; }
-  /* サイトの紹介文（アプリの一覧の下）。一覧の説明と同じ灰色・大きさ */
-  .about{ width:100%; font-size:0.85rem; color:var(--muted); line-height:1.7; margin:14px 0 0; padding:0 4px; text-wrap:pretty; }
+  /* サイトの紹介文（ロゴの下・アプリの一覧の上）。一覧の説明と同じ灰色・大きさ */
+  .about{ width:100%; font-size:0.85rem; color:var(--muted); line-height:1.7; margin:0 0 14px; padding:0 4px; text-wrap:pretty; }
   /* 解説記事の欄（紹介文の下）: アプリごとに、記事の目次の 1〜5 番の記事へのリンク。見た目はアプリの一覧と同じ枠・区切り線・›（文字は少し小さく） */
   .guides{ width:100%; margin:22px 0 0; }
   .guides h2{ font-size:1rem; font-weight:600; margin:0 0 4px; padding:0 4px; }
@@ -95,7 +95,7 @@
   .guides .all a{ color:var(--muted); font-size:0.85rem; }
   .disclaimer{ font-size:0.75rem; text-align:center; opacity:0.5; margin:14px 0 0; text-wrap:balance; }
   /* 高さの低い画面ではロゴを小さくし、余白を詰めて、1画面に収める（フッターが2行になる日本語・スペイン語も 375×667 に収まる値） */
-  @media (max-height:700px){ .site-logo{ width:auto; height:40px; margin:2px 0 8px; } .about, .disclaimer{ margin-top:10px; } }
+  @media (max-height:700px){ .site-logo{ width:auto; height:40px; margin:2px 0 8px; } .disclaimer{ margin-top:10px; } .about{ margin-bottom:10px; } }
   @media (max-height:450px){ .site-logo{ width:auto; height:28px; margin:0 0 8px; } }
 </style>
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8958269603705149" crossorigin="anonymous"></script>
@@ -103,6 +103,7 @@
 <body>
 <div class="wrap">
   <h1 class="logo"><img class="site-logo" src="/site-logo.png?v=6" alt="Games"></h1>
+  <p class="about">문제를 풀면서 테이블 게임의 규칙과 판단을 익히는 무료 연습 사이트입니다. 틀린 문제는 복습에서 몇 번이든 연습할 수 있습니다. 돈을 걸지 않으며 회원 가입도 필요 없습니다.</p>
   <main>
     <ul class="apps">
       <li><a href="https://happytaro0103.github.io/blackjack/?lang=ko"><span><span class="t">블랙잭</span><span class="d">문제를 풀면서 히트·스탠드 등 올바른 판단을 익힙니다. 실전 연습·전략표·해설 포함</span></span></a></li>
@@ -117,7 +118,6 @@
     <section><h3>바카라</h3><ol><li><a href="https://happytaro0103.github.io/baccarat/ko/rules.html">바카라 규칙</a></li><li><a href="https://happytaro0103.github.io/baccarat/ko/points.html">점수 세는 법</a></li><li><a href="https://happytaro0103.github.io/baccarat/ko/third-card.html">세 번째 카드 규칙</a></li><li><a href="https://happytaro0103.github.io/baccarat/ko/house-edge.html">하우스 엣지와 확률</a></li><li><a href="https://happytaro0103.github.io/baccarat/ko/variants.html">노 커미션 변형과 사이드 베팅</a></li></ol><ul><li class="all"><a href="https://happytaro0103.github.io/baccarat/ko/guide.html">모든 글 보기</a></li></ul></section>
     <section><h3>포커</h3><ol><li><a href="https://happytaro0103.github.io/poker/ko/poker-rules.html">텍사스 홀덤의 기본 규칙</a></li><li><a href="https://happytaro0103.github.io/poker/ko/hand-rankings.html">족보의 강함(핸드 랭킹)</a></li><li><a href="https://happytaro0103.github.io/poker/ko/positions.html">포지션(자리)이 중요한 이유</a></li><li><a href="https://happytaro0103.github.io/poker/ko/starting-hands.html">참여할 패 고르는 법(핸드 표 읽는 법)</a></li><li><a href="https://happytaro0103.github.io/poker/ko/postflop.html">플롭 이후의 생각</a></li></ol><ul><li class="all"><a href="https://happytaro0103.github.io/poker/ko/strategy-guide.html">모든 글 보기</a></li></ul></section>
   </div>
-  <p class="about">문제를 풀면서 테이블 게임의 규칙과 판단을 익히는 무료 연습 사이트입니다. 틀린 문제는 복습에서 몇 번이든 연습할 수 있습니다. 돈을 걸지 않으며 회원 가입도 필요 없습니다.</p>
   <p class="disclaimer">학습·오락 목적의 정보 사이트입니다. <wbr>도박을 권하지 않습니다.</p>
 </div>
 <footer>
