@@ -79,6 +79,20 @@
   :lang(ja) ul.apps .d, :lang(zh) ul.apps .d, :lang(ja) .disclaimer, :lang(zh) .disclaimer, :lang(ja) .about, :lang(zh) .about{ word-break:keep-all; overflow-wrap:anywhere; }
   /* サイトの紹介文（アプリの一覧の下）。一覧の説明と同じ灰色・大きさ */
   .about{ width:100%; font-size:0.85rem; color:var(--muted); line-height:1.7; margin:14px 0 0; padding:0 4px; text-wrap:pretty; }
+  /* 解説記事の欄（紹介文の下）: アプリごとに、記事の目次の 1〜5 番の記事へのリンク。見た目はアプリの一覧と同じ枠・区切り線・›（文字は少し小さく） */
+  .guides{ width:100%; margin:22px 0 0; }
+  .guides h2{ font-size:1rem; font-weight:600; margin:0 0 4px; padding:0 4px; }
+  .guides .lead{ font-size:0.85rem; color:var(--muted); line-height:1.7; margin:0 0 10px; padding:0 4px; text-wrap:pretty; }
+  :lang(ja) .guides .lead, :lang(zh) .guides .lead{ word-break:keep-all; overflow-wrap:anywhere; }
+  .guides section{ background:var(--surface); border:1px solid var(--border); border-radius:20px; padding:6px 18px; margin:0 0 10px; }
+  .guides h3{ font-size:0.95rem; font-weight:600; margin:8px 2px 2px; }
+  .guides ol, .guides ul{ list-style:none; margin:0; padding:0; }
+  .guides ol{ counter-reset:g; }
+  .guides li{ border-top:1px solid var(--border); }
+  .guides li a{ display:flex; align-items:center; gap:10px; padding:10px 2px; text-decoration:none; color:var(--link); font-size:0.9rem; line-height:1.5; }
+  .guides ol li a::before{ counter-increment:g; content:counter(g); flex-shrink:0; width:1.2em; text-align:center; color:var(--muted); font-size:0.8rem; }
+  .guides li a::after{ content:"›"; margin-left:auto; padding-left:8px; font-size:1.3em; line-height:1; flex-shrink:0; }
+  .guides .all a{ color:var(--muted); font-size:0.85rem; }
   .disclaimer{ font-size:0.75rem; text-align:center; opacity:0.5; margin:14px 0 0; text-wrap:balance; }
   /* 高さの低い画面ではロゴを小さくし、余白を詰めて、1画面に収める（フッターが2行になる日本語・スペイン語も 375×667 に収まる値） */
   @media (max-height:700px){ .site-logo{ width:auto; height:40px; margin:2px 0 8px; } .about, .disclaimer{ margin-top:10px; } }
@@ -97,6 +111,13 @@
     </ul>
   </main>
   <p class="about">透過解題，<wbr>記住桌台遊戲的<wbr>規則與判斷的<wbr>免費練習網站。<wbr>答錯的題目<wbr>可以在複習中<wbr>反覆練習。<wbr>不需下注金錢，<wbr>也不需註冊。</p>
+  <div class="guides">
+    <h2>解說文章</h2>
+    <p class="lead">以文章詳細解說<wbr>各遊戲的規則與<wbr>判斷的想法。</p>
+    <section><h3>21點</h3><ol><li><a href="https://happytaro0103.github.io/blackjack/zh-hant/blackjack-rules.html">21點基本規則（新手入門）</a></li><li><a href="https://happytaro0103.github.io/blackjack/zh-hant/guide.html">什麼是21點基本策略？</a></li><li><a href="https://happytaro0103.github.io/blackjack/zh-hant/hard-hands.html">硬牌的基本策略</a></li><li><a href="https://happytaro0103.github.io/blackjack/zh-hant/soft-hands.html">軟牌的基本策略</a></li><li><a href="https://happytaro0103.github.io/blackjack/zh-hant/pairs.html">對子的基本策略（何時分牌）</a></li></ol><ul><li class="all"><a href="https://happytaro0103.github.io/blackjack/zh-hant/strategy-guide.html">查看全部文章</a></li></ul></section>
+    <section><h3>百家樂</h3><ol><li><a href="https://happytaro0103.github.io/baccarat/zh-hant/rules.html">百家樂規則</a></li><li><a href="https://happytaro0103.github.io/baccarat/zh-hant/points.html">點數的算法</a></li><li><a href="https://happytaro0103.github.io/baccarat/zh-hant/third-card.html">第三張牌規則</a></li><li><a href="https://happytaro0103.github.io/baccarat/zh-hant/house-edge.html">莊家優勢與機率</a></li><li><a href="https://happytaro0103.github.io/baccarat/zh-hant/variants.html">免佣變種與邊注</a></li></ol><ul><li class="all"><a href="https://happytaro0103.github.io/baccarat/zh-hant/guide.html">查看全部文章</a></li></ul></section>
+    <section><h3>撲克</h3><ol><li><a href="https://happytaro0103.github.io/poker/zh-hant/poker-rules.html">德州撲克的基本規則</a></li><li><a href="https://happytaro0103.github.io/poker/zh-hant/hand-rankings.html">牌型大小</a></li><li><a href="https://happytaro0103.github.io/poker/zh-hant/positions.html">為什麼位置很重要</a></li><li><a href="https://happytaro0103.github.io/poker/zh-hant/starting-hands.html">如何選擇參與的手牌（起手牌表的看法）</a></li><li><a href="https://happytaro0103.github.io/poker/zh-hant/postflop.html">翻牌以後的想法</a></li></ol><ul><li class="all"><a href="https://happytaro0103.github.io/poker/zh-hant/strategy-guide.html">查看全部文章</a></li></ul></section>
+  </div>
   <p class="disclaimer">本站為學習與娛樂目的的資訊網站，<wbr>並非鼓勵賭博。</p>
 </div>
 <footer>
