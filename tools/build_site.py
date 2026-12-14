@@ -76,16 +76,22 @@ CSS_HOME = """
   /* ページの見出し（h1）は GAMES のロゴの画像（画像の説明文「Games」が見出しの文字になる）。左上に文字のサイト名は出さない（すぐ下のロゴと同じ言葉が並ぶため） */
   h1.logo{ margin:0; line-height:0; font-size:1rem; }
   /* 前に左上のサイト名があったぶんの空き。ロゴと一覧の位置を、ほかのページの上段の高さとそろえたまま変えない（文字の大きさ・行の高さは前のサイト名と同じ） */
-  body::before{ content:"\\00a0"; flex-shrink:0; font-size:clamp(0.85rem,2.2vw,1.15rem); line-height:normal; margin:0 0 6px; }
+  /* 左上のサイト名「Games」（ほかのページの上段と同じ位置・大きさ）。ふだんは見えず、ロゴがスクロールで隠れたときだけ出す（HEAD_JS）。
+     場所はいつも取っておくので、出しても消してもロゴと一覧の位置は変わらない。今いるページなのでリンクにせず、本文の色 */
+  header.home-head{ flex-shrink:0; width:100%; max-width:560px; margin:0 0 6px; padding:0 calc(env(safe-area-inset-right) + 10px) 0 calc(env(safe-area-inset-left) + 10px);
+                    font-size:clamp(0.85rem,2.2vw,1.15rem); line-height:normal; letter-spacing:0.02em; text-align:left; white-space:nowrap;
+                    opacity:0; visibility:hidden; transition:opacity .2s, visibility .2s; }
+  header.home-head.show{ opacity:0.92; visibility:visible; }
   /* ロゴ・アプリの一覧・注意書きの欄。画面に収まらないときは、この欄だけがスクロールする */
   /* 上下の端では中身がだんだん消える（にじみ。規約・プライバシーなどの本文の欄・各アプリと同じ 14px）。
-     にじみのぶん上下に 14px の余白を足し、同じだけ外へずらして、ロゴとフッターの位置は変えない */
+     にじみのぶん上下に 14px の余白を足す。下は同じだけ外へずらしてフッターの位置を変えない。上は左上の「Games」と重ならないように外へはずらさず、
+     ロゴの上の余白を 14px 減らして（負の値）ロゴの位置を変えない */
   .wrap{ width:100%; max-width:560px; flex:1; min-height:0; overflow-y:auto; -webkit-overflow-scrolling:touch; overscroll-behavior:contain; display:flex; flex-direction:column; align-items:center;
-         margin:-14px 0; padding:14px calc(env(safe-area-inset-right) + 10px) 14px calc(env(safe-area-inset-left) + 10px);
+         margin:0 0 -14px; padding:14px calc(env(safe-area-inset-right) + 10px) 14px calc(env(safe-area-inset-left) + 10px);
          -webkit-mask-image:linear-gradient(180deg,transparent 0,#000 14px,#000 calc(100% - 14px),transparent 100%);
          mask-image:linear-gradient(180deg,transparent 0,#000 14px,#000 calc(100% - 14px),transparent 100%); }
   /* ロゴは文字だけの横長の画像。高さで大きさを決め、横幅は画像に合わせる */
-  .site-logo{ width:auto; height:clamp(44px,12vw,56px); margin:10px 0 16px; }
+  .site-logo{ width:auto; height:clamp(44px,12vw,56px); margin:-4px 0 16px; }
   /* アプリの一覧: 解説ガイドの目次と同じ見た目（枠の中に、緑の題名・灰色の説明・右に›・区切り線） */
   main{ width:100%; background:var(--surface); border:1px solid var(--border); border-radius:20px; padding:6px 18px; }
   ul.apps{ list-style:none; margin:0; padding:0; }
@@ -113,8 +119,8 @@ CSS_HOME = """
   .guides li a::after{ content:"›"; margin-left:auto; padding-left:8px; font-size:1.3em; line-height:1; flex-shrink:0; }
   .disclaimer{ font-size:0.75rem; text-align:center; opacity:0.5; margin:14px 0 0; text-wrap:balance; }
   /* 高さの低い画面ではロゴを小さくし、余白を詰めて、1画面に収める（フッターが2行になる日本語・スペイン語も 375×667 に収まる値） */
-  @media (max-height:700px){ .site-logo{ width:auto; height:40px; margin:2px 0 8px; } .disclaimer{ margin-top:10px; } .about{ margin-bottom:10px; } }
-  @media (max-height:450px){ .site-logo{ width:auto; height:28px; margin:0 0 8px; } }
+  @media (max-height:700px){ .site-logo{ width:auto; height:40px; margin:-12px 0 8px; } .disclaimer{ margin-top:10px; } .about{ margin-bottom:10px; } }
+  @media (max-height:450px){ .site-logo{ width:auto; height:28px; margin:-14px 0 8px; } }
 """
 
 # プライバシーポリシー・お問い合わせ
@@ -177,6 +183,14 @@ document.addEventListener('touchmove',function(e){if(e.touches.length>1)e.preven
 /* ダブルタップでの拡大の念のための対策: 素早い2回目のタップは普通のタップとして扱う */
 var lt=0,st=null;document.addEventListener('touchstart',function(e){st=e.touches.length===1?{x:e.touches[0].clientX,y:e.touches[0].clientY}:null;},{passive:true});
 document.addEventListener('touchend',function(e){var c=e.changedTouches[0];if(!st||!c||Math.abs(c.clientX-st.x)>=10||Math.abs(c.clientY-st.y)>=10)return;var n=Date.now();if(n-lt<350&&!e.target.closest('select,input,textarea')){e.preventDefault();var t=e.target.closest('button,a,summary,label');if(t)t.click();}lt=n;},{passive:false});})();
+</script>
+"""
+
+# トップページ: ロゴがスクロールで見えなくなったら、左上のサイト名「Games」を出す
+HEAD_JS = """<script>
+(function(){var h=document.querySelector('.home-head'),l=document.querySelector('.site-logo'),w=document.querySelector('.wrap');
+if(!h||!l||!w||!window.IntersectionObserver)return;
+new IntersectionObserver(function(e){h.classList.toggle('show',!e[0].isIntersecting);},{root:w}).observe(l);})();
 </script>
 """
 
@@ -259,6 +273,7 @@ def home(lang):
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8958269603705149" crossorigin="anonymous"></script>
 </head>
 <body>
+<header class="home-head" aria-hidden="true">{html.escape(H["site"])}</header>
 <div class="wrap">
   <h1 class="logo"><img class="site-logo" src="/site-logo.png?v={ICON_V}" alt="{html.escape(H["site"], quote=True)}"></h1>
   <p class="about">{wbr(H.get("about", ""))}</p>
@@ -276,7 +291,7 @@ def home(lang):
   <p class="disclaimer">{wbr(H["note"])}</p>
 </div>
 {footer(lang, "")}
-{PINCH_JS}</body>
+{HEAD_JS}{PINCH_JS}</body>
 </html>
 '''
 
