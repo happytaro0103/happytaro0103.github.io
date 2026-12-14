@@ -750,31 +750,31 @@ GUIDES = {
   'ja': dict(head='解説記事', all='すべての記事を見る',
     arts=[
       ['blackjack', 'strategy-guide.html', [['blackjack-rules.html', 'ブラックジャックの基本ルール'], ['guide.html', '基本戦略（ベーシックストラテジー）とは'], ['hard-hands.html', 'ハードハンドの基本戦略'], ['soft-hands.html', 'ソフトハンドの基本戦略'], ['pairs.html', 'ペア（スプリット）の基本戦略']]],
-      ['baccarat', 'guide.html', [['rules.html', 'バカラのルール'], ['points.html', '点数の数え方'], ['third-card.html', '3枚目のルール'], ['house-edge.html', '控除率と確率'], ['variants.html', '手数料なしの変種とサイドベット']]],
+      ['baccarat', 'guide.html', [['rules.html', 'バカラの基本ルール'], ['points.html', '点数の数え方'], ['third-card.html', '3枚目のルール'], ['house-edge.html', '控除率と確率'], ['variants.html', '手数料なしの変種とサイドベット']]],
       ['poker', 'strategy-guide.html', [['poker-rules.html', 'テキサスホールデムの基本ルール'], ['hand-rankings.html', '役の強さ（ハンドランキング）'], ['positions.html', 'ポジション（席）が大事な理由'], ['starting-hands.html', '参加する手の選び方（ハンド表の読み方）'], ['postflop.html', 'フロップ以降の考え方']]],
     ]),
   'en': dict(head='Guides', all='See all articles',
     arts=[
       ['blackjack', 'strategy-guide.html', [['blackjack-rules.html', 'Blackjack Rules for Beginners'], ['guide.html', 'What Is Blackjack Basic Strategy?'], ['hard-hands.html', 'Basic Strategy for Hard Hands'], ['soft-hands.html', 'Basic Strategy for Soft Hands'], ['pairs.html', 'Basic Strategy for Pairs (When to Split)']]],
-      ['baccarat', 'guide.html', [['rules.html', 'Baccarat Rules'], ['points.html', 'Counting Points'], ['third-card.html', 'The Third-Card Rule'], ['house-edge.html', 'House Edge and Odds'], ['variants.html', 'No-Commission Variants and Side Bets']]],
+      ['baccarat', 'guide.html', [['rules.html', 'Baccarat Basic Rules'], ['points.html', 'Counting Points'], ['third-card.html', 'The Third-Card Rule'], ['house-edge.html', 'House Edge and Odds'], ['variants.html', 'No-Commission Variants and Side Bets']]],
       ['poker', 'strategy-guide.html', [['poker-rules.html', "Texas Hold'em basic rules"], ['hand-rankings.html', 'Hand rankings'], ['positions.html', 'Why position matters'], ['starting-hands.html', 'Choosing hands to play (reading the hand chart)'], ['postflop.html', 'Playing after the flop']]],
     ]),
   'es': dict(head='Guías', all='Ver todos los artículos',
     arts=[
       ['blackjack', 'strategy-guide.html', [['blackjack-rules.html', 'Reglas del blackjack para principiantes'], ['guide.html', '¿Qué es la estrategia básica del blackjack?'], ['hard-hands.html', 'Estrategia básica para manos duras'], ['soft-hands.html', 'Estrategia básica para manos blandas'], ['pairs.html', 'Estrategia básica para parejas (cuándo separar)']]],
-      ['baccarat', 'guide.html', [['rules.html', 'Reglas del baccarat'], ['points.html', 'Cómo contar los puntos'], ['third-card.html', 'La regla de la tercera carta'], ['house-edge.html', 'Ventaja de la casa y probabilidades'], ['variants.html', 'Variantes sin comisión y apuestas laterales']]],
+      ['baccarat', 'guide.html', [['rules.html', 'Reglas básicas del baccarat'], ['points.html', 'Cómo contar los puntos'], ['third-card.html', 'La regla de la tercera carta'], ['house-edge.html', 'Ventaja de la casa y probabilidades'], ['variants.html', 'Variantes sin comisión y apuestas laterales']]],
       ['poker', 'strategy-guide.html', [['poker-rules.html', "Reglas básicas del Texas Hold'em"], ['hand-rankings.html', 'Ranking de jugadas'], ['positions.html', 'Por qué importa la posición'], ['starting-hands.html', 'Cómo elegir las manos que juegas (leer la tabla de manos)'], ['postflop.html', 'Cómo jugar después del flop']]],
     ]),
   'zh-Hant': dict(head='解說文章', all='查看全部文章',
     arts=[
       ['blackjack', 'strategy-guide.html', [['blackjack-rules.html', '21點基本規則（新手入門）'], ['guide.html', '什麼是21點基本策略？'], ['hard-hands.html', '硬牌的基本策略'], ['soft-hands.html', '軟牌的基本策略'], ['pairs.html', '對子的基本策略（何時分牌）']]],
-      ['baccarat', 'guide.html', [['rules.html', '百家樂規則'], ['points.html', '點數的算法'], ['third-card.html', '第三張牌規則'], ['house-edge.html', '莊家優勢與機率'], ['variants.html', '免佣變種與邊注']]],
+      ['baccarat', 'guide.html', [['rules.html', '百家樂的基本規則'], ['points.html', '點數的算法'], ['third-card.html', '第三張牌規則'], ['house-edge.html', '莊家優勢與機率'], ['variants.html', '免佣變種與邊注']]],
       ['poker', 'strategy-guide.html', [['poker-rules.html', '德州撲克的基本規則'], ['hand-rankings.html', '牌型大小'], ['positions.html', '為什麼位置很重要'], ['starting-hands.html', '如何選擇參與的手牌（起手牌表的看法）'], ['postflop.html', '翻牌以後的想法']]],
     ]),
   'ko': dict(head='해설 글', all='모든 글 보기',
     arts=[
       ['blackjack', 'strategy-guide.html', [['blackjack-rules.html', '블랙잭 기본 규칙 (초보자용)'], ['guide.html', '블랙잭 기본 전략(베이식 스트래티지)이란?'], ['hard-hands.html', '하드 핸드의 기본 전략'], ['soft-hands.html', '소프트 핸드의 기본 전략'], ['pairs.html', '페어(스플릿)의 기본 전략']]],
-      ['baccarat', 'guide.html', [['rules.html', '바카라 규칙'], ['points.html', '점수 세는 법'], ['third-card.html', '세 번째 카드 규칙'], ['house-edge.html', '하우스 엣지와 확률'], ['variants.html', '노 커미션 변형과 사이드 베팅']]],
+      ['baccarat', 'guide.html', [['rules.html', '바카라의 기본 규칙'], ['points.html', '점수 세는 법'], ['third-card.html', '세 번째 카드 규칙'], ['house-edge.html', '하우스 엣지와 확률'], ['variants.html', '노 커미션 변형과 사이드 베팅']]],
       ['poker', 'strategy-guide.html', [['poker-rules.html', '텍사스 홀덤의 기본 규칙'], ['hand-rankings.html', '족보의 강함(핸드 랭킹)'], ['positions.html', '포지션(자리)이 중요한 이유'], ['starting-hands.html', '참여할 패 고르는 법(핸드 표 읽는 법)'], ['postflop.html', '플롭 이후의 생각']]],
     ]),
 }
