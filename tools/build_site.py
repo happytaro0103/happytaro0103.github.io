@@ -78,8 +78,12 @@ CSS_HOME = """
   /* 前に左上のサイト名があったぶんの空き。ロゴと一覧の位置を、ほかのページの上段の高さとそろえたまま変えない（文字の大きさ・行の高さは前のサイト名と同じ） */
   body::before{ content:"\\00a0"; flex-shrink:0; font-size:clamp(0.85rem,2.2vw,1.15rem); line-height:normal; margin:0 0 6px; }
   /* ロゴ・アプリの一覧・注意書きの欄。画面に収まらないときは、この欄だけがスクロールする */
+  /* 上下の端では中身がだんだん消える（にじみ。規約・プライバシーなどの本文の欄・各アプリと同じ 14px）。
+     にじみのぶん上下に 14px の余白を足し、同じだけ外へずらして、ロゴとフッターの位置は変えない */
   .wrap{ width:100%; max-width:560px; flex:1; min-height:0; overflow-y:auto; -webkit-overflow-scrolling:touch; overscroll-behavior:contain; display:flex; flex-direction:column; align-items:center;
-         padding:0 calc(env(safe-area-inset-right) + 10px) 0 calc(env(safe-area-inset-left) + 10px); }
+         margin:-14px 0; padding:14px calc(env(safe-area-inset-right) + 10px) 14px calc(env(safe-area-inset-left) + 10px);
+         -webkit-mask-image:linear-gradient(180deg,transparent 0,#000 14px,#000 calc(100% - 14px),transparent 100%);
+         mask-image:linear-gradient(180deg,transparent 0,#000 14px,#000 calc(100% - 14px),transparent 100%); }
   /* ロゴは文字だけの横長の画像。高さで大きさを決め、横幅は画像に合わせる */
   .site-logo{ width:auto; height:clamp(44px,12vw,56px); margin:10px 0 16px; }
   /* アプリの一覧: 解説ガイドの目次と同じ見た目（枠の中に、緑の題名・灰色の説明・右に›・区切り線） */
