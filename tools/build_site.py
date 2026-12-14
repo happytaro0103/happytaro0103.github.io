@@ -32,7 +32,7 @@ for _l in C:
 LANG["zh-Hans"] = dict(LANG["zh-Hant"], dir="zh-hans/", name="简体中文", foot=tuple(to_hans(x) for x in LANG["zh-Hant"]["foot"]))
 C["zh-Hans"] = {fn: [to_hans(x) for x in v] for fn, v in C["zh-Hant"].items()}
 HOME["zh-Hans"] = {k: (to_hans(v) if isinstance(v, str) else [[to_hans(a), to_hans(b)] for a, b in v]) for k, v in HOME["zh-Hant"].items()}
-GUIDES["zh-Hans"] = dict(head=to_hans(GUIDES["zh-Hant"]["head"]), lead=to_hans(GUIDES["zh-Hant"]["lead"]), all=to_hans(GUIDES["zh-Hant"]["all"]),
+GUIDES["zh-Hans"] = dict(head=to_hans(GUIDES["zh-Hant"]["head"]), all=to_hans(GUIDES["zh-Hant"]["all"]),
                          arts=[[a, g, [[f, to_hans(t)] for f, t in it]] for a, g, it in GUIDES["zh-Hant"]["arts"]])
 APPS = ["https://happytaro0103.github.io/blackjack/", "https://happytaro0103.github.io/baccarat/", "https://happytaro0103.github.io/poker/"]
 
@@ -92,25 +92,24 @@ CSS_HOME = """
   ul.apps .d{ display:block; color:var(--muted); font-size:0.85rem; line-height:1.6; text-wrap:pretty; }
   /* 日本語・中国語は言葉の切れ目（<wbr>）でだけ改行する */
   :lang(ja) ul.apps .d, :lang(zh) ul.apps .d, :lang(ja) .disclaimer, :lang(zh) .disclaimer, :lang(ja) .about, :lang(zh) .about{ word-break:keep-all; overflow-wrap:anywhere; }
-  /* サイトの紹介文（アプリの一覧の下）。一覧の説明と同じ灰色・大きさ */
-  .about{ width:100%; font-size:0.85rem; color:var(--muted); line-height:1.7; margin:14px 0 0; padding:0 4px; text-wrap:pretty; }
+  /* サイトの紹介文（ロゴの下・アプリの一覧の上）。一覧の説明と同じ灰色・大きさ */
+  .about{ width:100%; font-size:0.85rem; color:var(--muted); line-height:1.7; margin:0 0 14px; padding:0 4px; text-wrap:pretty; }
   /* 解説記事の欄（紹介文の下）: アプリごとに、記事の目次の 1〜5 番の記事へのリンク。見た目はアプリの一覧と同じ枠・区切り線・›（文字は少し小さく） */
   .guides{ width:100%; margin:22px 0 0; }
-  .guides h2{ font-size:1rem; font-weight:600; margin:0 0 4px; padding:0 4px; }
-  .guides .lead{ font-size:0.85rem; color:var(--muted); line-height:1.7; margin:0 0 10px; padding:0 4px; text-wrap:pretty; }
-  :lang(ja) .guides .lead, :lang(zh) .guides .lead{ word-break:keep-all; overflow-wrap:anywhere; }
-  .guides section{ background:var(--surface); border:1px solid var(--border); border-radius:20px; padding:6px 18px; margin:0 0 10px; }
-  .guides h3{ font-size:0.95rem; font-weight:600; margin:8px 2px 2px; }
-  .guides ol, .guides ul{ list-style:none; margin:0; padding:0; }
-  .guides ol{ counter-reset:g; }
-  .guides li{ border-top:1px solid var(--border); }
-  .guides li a{ display:flex; align-items:center; gap:10px; padding:10px 2px; text-decoration:none; color:var(--link); font-size:0.9rem; line-height:1.5; }
-  .guides ol li a::before{ counter-increment:g; content:counter(g); flex-shrink:0; width:1.2em; text-align:center; color:var(--muted); font-size:0.8rem; }
+  .guides h2{ font-size:1rem; font-weight:700; margin:0 0 8px; padding:0 4px; }
+  /* 文字は見た目のルールに従う: 見出し（解説記事・アプリ名）＝1rem の太字・--text、リンク（記事・すべての記事を見る）＝0.85rem の普通の太さの緑と「›」。
+     3つのアプリを1つの枠にまとめ、アプリの間だけ区切り線。記事の行は区切り線なし・詰めた間隔（すっきり見せるため） */
+  .guides section{ background:var(--surface); border:1px solid var(--border); border-radius:20px; padding:4px 18px; }
+  .guides .grp + .grp{ border-top:1px solid var(--border); }
+  .guides .gh{ display:flex; align-items:baseline; gap:8px; margin:12px 2px 4px; }
+  .guides h3{ font-size:1rem; font-weight:700; margin:0; }
+  .guides .gh a{ margin-left:auto; font-size:0.85rem; text-decoration:none; white-space:nowrap; }
+  .guides ol{ list-style:none; margin:0 0 8px; padding:0; }
+  .guides li a{ display:flex; align-items:center; padding:5px 2px; text-decoration:none; color:var(--link); font-size:0.85rem; line-height:1.5; }
   .guides li a::after{ content:"›"; margin-left:auto; padding-left:8px; font-size:1.3em; line-height:1; flex-shrink:0; }
-  .guides .all a{ color:var(--muted); font-size:0.85rem; }
   .disclaimer{ font-size:0.75rem; text-align:center; opacity:0.5; margin:14px 0 0; text-wrap:balance; }
   /* 高さの低い画面ではロゴを小さくし、余白を詰めて、1画面に収める（フッターが2行になる日本語・スペイン語も 375×667 に収まる値） */
-  @media (max-height:700px){ .site-logo{ width:auto; height:40px; margin:2px 0 8px; } .about, .disclaimer{ margin-top:10px; } }
+  @media (max-height:700px){ .site-logo{ width:auto; height:40px; margin:2px 0 8px; } .disclaimer{ margin-top:10px; } .about{ margin-bottom:10px; } }
   @media (max-height:450px){ .site-logo{ width:auto; height:28px; margin:0 0 8px; } }
 """
 
@@ -233,9 +232,9 @@ def home(lang):
         for i, (name, d) in enumerate(H["apps"]))
     G = GUIDES[lang]
     secs = "\n".join(
-        f'    <section><h3>{html.escape(H["apps"][i][0])}</h3><ol>'
+        f'      <div class="grp"><div class="gh"><h3>{html.escape(H["apps"][i][0])}</h3><a href="{APPS[i] + L["dir"] + g}">{html.escape(G["all"])} ›</a></div><ol>'
         + "".join(f'<li><a href="{APPS[i] + L["dir"] + f}">{html.escape(t, quote=False)}</a></li>' for f, t in it)
-        + f'</ol><ul><li class="all"><a href="{APPS[i] + L["dir"] + g}">{html.escape(G["all"])}</a></li></ul></section>'
+        + '</ol></div>'
         for i, (a, g, it) in enumerate(G["arts"]))
     # 日本語（ドメインの一番上）だけに置くもの: 所有者確認のタグ、検索結果のサイト名
     top = ''
@@ -258,16 +257,17 @@ def home(lang):
 <body>
 <div class="wrap">
   <h1 class="logo"><img class="site-logo" src="/site-logo.png?v={ICON_V}" alt="{html.escape(H["site"], quote=True)}"></h1>
+  <p class="about">{wbr(H.get("about", ""))}</p>
   <main>
     <ul class="apps">
 {items}
     </ul>
   </main>
-  <p class="about">{wbr(H.get("about", ""))}</p>
   <div class="guides">
     <h2>{html.escape(G["head"])}</h2>
-    <p class="lead">{wbr(G["lead"])}</p>
+    <section>
 {secs}
+    </section>
   </div>
   <p class="disclaimer">{wbr(H["note"])}</p>
 </div>
