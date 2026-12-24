@@ -384,3 +384,34 @@ with open(os.path.join(REPO, "sitemap-site.xml"), "w", encoding="utf-8") as f:
         f.write(f"  <url><loc>{u}</loc></url>\n")
     f.write("</urlset>\n")
 print(f"{len(ORDER) * len(SITEMAP)} ページと sitemap-site.xml を作りました")
+
+# 期限つき：ブラックジャックの古い住所 /blackjack-trainer/ から新しい住所 /blackjack/ へ移すページ（2026年12月。依頼者と合意）。
+# 古い住所で得ていた検索の評価を新しい住所へ引き継がせるため（canonical と即時の移動）。サイトマップには入れない。
+# 期限：2027年3月末。Search Console で検索結果が新しい住所に入れ替わったのを確かめたら、この部分と blackjack-trainer/ を消す。
+OLD_BJ_PAGES = ["index.html", "blackjack-rules.html", "card-counting.html", "glossary.html", "guide.html", "hard-hands.html",
+                "house-rules.html", "how-to-use.html", "myths.html", "pairs.html", "soft-hands.html", "strategy-chart.html", "strategy-guide.html"]
+OLD_BJ_LANGS = ["", "en/", "es/", "ko/", "zh-hans/", "zh-hant/"]
+def moved(to):
+    t = html.escape(to, quote=True)
+    return ('<!DOCTYPE html>\n<html lang="ja">\n<head>\n<meta charset="UTF-8">\n'
+            '<meta name="viewport" content="width=device-width, initial-scale=1">\n'
+            '<meta name="color-scheme" content="dark">\n<meta name="theme-color" content="#0a3d2e">\n'
+            '<style>html,body{background:#0a3d2e}body{margin:0;padding:24px 16px;color:#f4f1e8;font:16px/1.6 system-ui,sans-serif;animation:show 0s 1s both}'
+            '@keyframes show{from{visibility:hidden}to{visibility:visible}}a{color:#8fd6b4}</style>\n'
+            '<title>移動しました</title>\n'
+            f'<link rel="canonical" href="{t}">\n'
+            f'<meta http-equiv="refresh" content="0; url={t}">\n'
+            f"<script>location.replace('{t}'+location.search+location.hash);</script>\n"
+            '</head>\n<body>\n<p>このページは移動しました。<br>This page has moved.</p>\n'
+            f'<p><a href="{t}">{t}</a></p>\n</body>\n</html>\n')
+n = 0
+for d in OLD_BJ_LANGS:
+    for fn in OLD_BJ_PAGES:
+        if d and fn == "index.html":
+            continue
+        to = BASE + "blackjack/" + d + ("" if fn == "index.html" else fn)
+        p = os.path.join(REPO, "blackjack-trainer", d, fn)
+        os.makedirs(os.path.dirname(p), exist_ok=True)
+        open(p, "w", encoding="utf-8").write(moved(to))
+        n += 1
+print(f"古い住所 /blackjack-trainer/ の移動のページを {n} ページ作りました（期限つき）")
