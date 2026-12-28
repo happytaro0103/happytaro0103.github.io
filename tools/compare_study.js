@@ -11,7 +11,7 @@ const keys = dirs.map(key), out = [];
 if(keys.includes(undefined)){ console.log('app.js から、アプリの名前（KEY か APP）を読み取れません'); process.exit(2); }
 
 // 1. 同じはずのファイル（アプリの名前の違いだけは、ないものとして比べる）
-for(const f of ['site/den.js', 'site/ans.js', 'site/ans.css', 'site/toc.js', 'site/exam.js', 'site/pace.js', '.claude/skills/verify/pace.js', 'site/sw.js', 'tools/ver.js']){
+for(const f of ['site/den.js', 'site/ans.js', 'site/ans.css', 'site/toc.js', 'site/clk.js', 'site/exam.js', 'site/pace.js', '.claude/skills/verify/pace.js', 'site/sw.js', 'tools/ver.js']){
   const [a, b] = dirs.map((d, i) => { const t = read(d, f); return t && t.split(keys[i]).join('APP'); });
   if(a == null || b == null) out.push(`${f}：片方にない`); else if(a !== b) out.push(`${f}：中身が違う`);
 }
