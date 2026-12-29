@@ -10,7 +10,7 @@ const read = (d, f) => { const p = path.join(d, f); return fs.existsSync(p) ? fs
 const keys = dirs.map(d => path.basename(path.resolve(d))), out = [], same = dirs.every(d => read(d, 'site/mk.js') != null);
 
 // 1. 同じはずのファイル
-const ALL = ['site/den.js', 'site/ans.js', 'site/ans.css', 'site/toc.js', 'site/clk.js', 'site/exam.js', 'site/pace.js', 'site/sw.js', 'tools/ver.js', '.claude/skills/verify/pace.js'], KATA = ['site/app.js', 'site/app.css', 'site/mk.js', 'tools/egov.js', '.claude/skills/verify/check.js', '.claude/skills/verify/law.js'];
+const ALL = ['site/den.js', 'site/ans.js', 'site/ans.css', 'site/toc.js', 'site/clk.js', 'site/exam.js', 'site/pace.js', 'site/doc.js', 'site/sw.js', 'tools/ver.js', '.claude/skills/verify/pace.js'], KATA = ['site/app.js', 'site/app.css', 'site/mk.js', 'tools/egov.js', 'tools/links.js', '.claude/skills/verify/check.js', '.claude/skills/verify/law.js'];
 const diff = () => [...ALL, ...(same ? KATA : [])].filter(f => read(dirs[0], f) !== read(dirs[1], f));
 if(!same && dirs.some(d => read(d, 'site/mk.js') != null)) console.log('片方だけに site/mk.js があるので、共通型と条文型として比べます（共通型どうしのはずなら、mk.js が消えています）');
 if(copy){
