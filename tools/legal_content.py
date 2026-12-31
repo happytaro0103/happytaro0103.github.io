@@ -621,7 +621,7 @@ TERMS = {
 ABOUT = {
   'ja': ['このサイトについて', '本サイト「happytaro0103」の目的、内容の確かめ方、作り方、ギャンブルについての考え方、運営者をまとめています。', """
 <h2>どんなサイトか</h2>
-<p>happytaro0103 は、問題を解きながら覚える無料の練習アプリをまとめたサイトです。テーブルゲームの練習（Games）では、テーブルゲームのルールと判断を、問題を解きながら覚えます。間違えた問題は、復習で何度でも練習できます。お金は賭けず、登録もいりません。どのアプリも6つの言語で使えます。</p>
+<p>happytaro0103 は、問題を解きながら覚える無料の練習アプリをまとめたサイトです。テーブルゲームの練習（Games）では、テーブルゲームのルールと判断を、問題を解きながら覚えます。間違えた問題は、復習で何度でも練習できます。お金は賭けず、登録もいりません。Games のアプリは、どれも6つの言語で使えます。</p>
 
 <h2>内容の確かめ方</h2>
 <ul>
@@ -644,7 +644,7 @@ ABOUT = {
 """],
   'en': ['About this site', 'About the happytaro0103 site: its purpose, how we check the content, how it is made, our view on gambling, and who runs it.', """
 <h2>What this site is</h2>
-<p>happytaro0103 is a collection of free practice apps where you learn by answering questions. In the table game apps (Games), you learn the rules and decisions of table games by answering questions. You can practice the questions you missed as many times as you like. No money is involved and no sign-up is needed. Every app is available in six languages.</p>
+<p>happytaro0103 is a collection of free practice apps where you learn by answering questions. In the table game apps (Games), you learn the rules and decisions of table games by answering questions. You can practice the questions you missed as many times as you like. No money is involved and no sign-up is needed. Every Games app is available in six languages.</p>
 
 <h2>How we check the content</h2>
 <ul>
@@ -667,7 +667,7 @@ ABOUT = {
 """],
   'es': ['Acerca de este sitio', 'Acerca del sitio happytaro0103: su propósito, cómo comprobamos el contenido, cómo se hace, nuestra postura sobre el juego y quién lo gestiona.', """
 <h2>Qué es este sitio</h2>
-<p>happytaro0103 es una colección de apps de práctica gratuitas para aprender respondiendo preguntas. En las apps de juegos de mesa (Games), aprendes las reglas y las decisiones de los juegos de mesa respondiendo preguntas. Puedes practicar las preguntas que fallaste tantas veces como quieras. No se usa dinero y no hace falta registrarse. Todas las aplicaciones están disponibles en seis idiomas.</p>
+<p>happytaro0103 es una colección de apps de práctica gratuitas para aprender respondiendo preguntas. En las apps de juegos de mesa (Games), aprendes las reglas y las decisiones de los juegos de mesa respondiendo preguntas. Puedes practicar las preguntas que fallaste tantas veces como quieras. No se usa dinero y no hace falta registrarse. Todas las apps de Games están disponibles en seis idiomas.</p>
 
 <h2>Cómo comprobamos el contenido</h2>
 <ul>
@@ -690,7 +690,7 @@ ABOUT = {
 """],
   'zh-Hant': ['關於本站', '介紹本網站「happytaro0103」的目的、內容的確認方式、製作方式、對賭博的看法，以及營運者。', """
 <h2>這是什麼網站</h2>
-<p>happytaro0103是透過解題來記住的免費練習應用程式合集。在桌台遊戲的練習（Games）中，可以透過解題記住桌台遊戲的規則與判斷。答錯的題目可以在複習中反覆練習。不需下注金錢，也不需註冊。每個應用程式都支援6種語言。</p>
+<p>happytaro0103是透過解題來記住的免費練習應用程式合集。在桌台遊戲的練習（Games）中，可以透過解題記住桌台遊戲的規則與判斷。答錯的題目可以在複習中反覆練習。不需下注金錢，也不需註冊。Games的每個應用程式都支援6種語言。</p>
 
 <h2>內容的確認方式</h2>
 <ul>
@@ -713,7 +713,7 @@ ABOUT = {
 """],
   'ko': ['사이트 소개', '이 사이트 ‘happytaro0103’의 목적, 내용 확인 방법, 만드는 방법, 도박에 대한 생각, 운영자를 소개합니다.', """
 <h2>어떤 사이트인가요</h2>
-<p>happytaro0103은 문제를 풀면서 익히는 무료 연습 앱 모음입니다. 테이블 게임 연습(Games)에서는 문제를 풀면서 테이블 게임의 규칙과 판단을 익힙니다. 틀린 문제는 복습에서 몇 번이든 연습할 수 있습니다. 돈을 걸지 않으며 회원 가입도 필요 없습니다. 모든 앱은 6개 언어로 이용할 수 있습니다.</p>
+<p>happytaro0103은 문제를 풀면서 익히는 무료 연습 앱 모음입니다. 테이블 게임 연습(Games)에서는 문제를 풀면서 테이블 게임의 규칙과 판단을 익힙니다. 틀린 문제는 복습에서 몇 번이든 연습할 수 있습니다. 돈을 걸지 않으며 회원 가입도 필요 없습니다. Games의 모든 앱은 6개 언어로 이용할 수 있습니다.</p>
 
 <h2>내용 확인 방법</h2>
 <ul>
