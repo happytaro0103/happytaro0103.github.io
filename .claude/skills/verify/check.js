@@ -7,7 +7,7 @@ const { chromium } = require('playwright');
 const REPO = path.resolve(__dirname, '../../..');
 const SHOTS = process.argv[2] && path.resolve(process.argv[2]);
 const SITE = 'https://happytaro0103.github.io/';
-const OTHER_APPS = /^\/(blackjack|baccarat|poker)\//;   // 別のリポジトリのページ
+const OTHER_APPS = /^\/(games|blackjack|baccarat|poker|zeirishi)\//;   // 別のリポジトリのページ
 const DIRS = ['', 'en/', 'es/', 'ko/', 'zh-hans/', 'zh-hant/'];
 const FILES = ['index.html', 'about.html', 'terms.html', 'privacy-policy.html', 'contact.html'];
 const PAGES = DIRS.flatMap(d => FILES.map(f => d + f));
