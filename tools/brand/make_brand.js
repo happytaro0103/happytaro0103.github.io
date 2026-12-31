@@ -1,6 +1,7 @@
 // 全アプリ共通の作り方で、アイコンとロゴを作る道具。
 // 使い方:  node tools/brand/make_brand.js 出力フォルダ ロゴの文字 [--logo=ロゴのファイル名] [--icon-prefix=アイコン名の頭] [--letter=アイコンの文字] [--bg=背景の色]
-//   例) 親ページ   : node tools/brand/make_brand.js . Games --logo=site-logo.png --icon-prefix=site-
+//   例) 親ページ   : node tools/brand/make_brand.js (一時フォルダ) happytaro0103 --letter=H --icon-prefix=site-   （できたアイコンだけを写す。ロゴの画像は使わない）
+//       Games     : node tools/brand/make_brand.js ../games Games --logo=site-logo.png --icon-prefix=site-
 //       BJ        : node tools/brand/make_brand.js ../blackjack Blackjack
 //       バカラ     : node tools/brand/make_brand.js ../baccarat Baccarat
 // 作るもの:
