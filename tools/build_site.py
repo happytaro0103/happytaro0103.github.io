@@ -10,7 +10,7 @@ sys.dont_write_bytecode = True
 NS = os.path.dirname(os.path.abspath(__file__))
 REPO = os.path.dirname(NS)
 sys.path.insert(0, NS)
-from legal_content import C, HOME, TERMS, ABOUT, GUIDES
+from legal_content import C, HOME, TERMS, ABOUT
 from t2s import to_hans
 
 BASE = "https://happytaro0103.github.io/"
@@ -19,11 +19,11 @@ POLICY = ["terms.html", "privacy-policy.html"]     # 規約・プライバシー
 ICON_V = "6"   # ロゴ・アイコンの画像を差し替えたら上げる（同じ名前の画像を Safari が覚えたまま使うため）。検索用の favicon.ico・site-icon-192.png には付けない（Google のためアドレスを固定）
 ORDER = ["ja", "en", "zh-Hans", "zh-Hant", "ko", "es"]   # 言語の並び（ブラックジャック版・バカラ版と同じ）
 LANG = {
-    "ja": dict(dir="", name="日本語", site="Games", foot=("このサイトについて", "規約・プライバシー", "お問い合わせ")),
-    "en": dict(dir="en/", name="English", site="Games", foot=("About", "Terms & Privacy", "Contact")),
-    "es": dict(dir="es/", name="Español", site="Games", foot=("Acerca de", "Términos y privacidad", "Contacto")),
-    "zh-Hant": dict(dir="zh-hant/", name="繁體中文", site="Games", foot=("關於本站", "條款與隱私", "聯絡我們")),
-    "ko": dict(dir="ko/", name="한국어", site="Games", foot=("사이트 소개", "약관·개인정보", "문의")),
+    "ja": dict(dir="", name="日本語", site="happytaro0103", foot=("このサイトについて", "規約・プライバシー", "お問い合わせ")),
+    "en": dict(dir="en/", name="English", site="happytaro0103", foot=("About", "Terms & Privacy", "Contact")),
+    "es": dict(dir="es/", name="Español", site="happytaro0103", foot=("Acerca de", "Términos y privacidad", "Contacto")),
+    "zh-Hant": dict(dir="zh-hant/", name="繁體中文", site="happytaro0103", foot=("關於本站", "條款與隱私", "聯絡我們")),
+    "ko": dict(dir="ko/", name="한국어", site="happytaro0103", foot=("사이트 소개", "약관·개인정보", "문의")),
 }
 for _l in TERMS:
     C[_l]["terms.html"] = TERMS[_l]
@@ -31,10 +31,11 @@ for _l in C:
     C[_l]["about.html"] = ABOUT[_l]
 LANG["zh-Hans"] = dict(LANG["zh-Hant"], dir="zh-hans/", name="简体中文", foot=tuple(to_hans(x) for x in LANG["zh-Hant"]["foot"]))
 C["zh-Hans"] = {fn: [to_hans(x) for x in v] for fn, v in C["zh-Hant"].items()}
-HOME["zh-Hans"] = {k: (to_hans(v) if isinstance(v, str) else [[to_hans(a), to_hans(b)] for a, b in v]) for k, v in HOME["zh-Hant"].items()}
-GUIDES["zh-Hans"] = dict(head=to_hans(GUIDES["zh-Hant"]["head"]), all=to_hans(GUIDES["zh-Hant"]["all"]),
-                         arts=[[a, g, [[f, to_hans(t)] for f, t in it]] for a, g, it in GUIDES["zh-Hant"]["arts"]])
-APPS = ["https://happytaro0103.github.io/blackjack/", "https://happytaro0103.github.io/baccarat/", "https://happytaro0103.github.io/poker/"]
+HOME["zh-Hans"] = {k: (to_hans(v) if isinstance(v, str) else [to_hans(a) for a in v]) for k, v in HOME["zh-Hant"].items()}
+# トップ（入口）から移る先。Games の一覧（games リポジトリ）・各ゲーム・税理士試験（日本語だけ）
+GAMES = BASE + "games/"
+APPS = [BASE + "blackjack/", BASE + "baccarat/", BASE + "poker/"]
+TAX = BASE + "zeirishi/"
 
 GLOBE = ('<svg class="globe" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="1.8"/>'
          '<path d="M2 12h20M12 2c2.8 2.9 4.2 6.2 4.2 10S14.8 19.1 12 22M12 2C9.2 4.9 7.8 8.2 7.8 12s1.4 7.1 4.2 10" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>')
@@ -73,10 +74,8 @@ CSS_COMMON = """
 # トップページ: 上から GAMES ロゴ（見出し）・アプリの一覧・注意書き・フッター（各アプリのメニューと解説ガイドの目次にそろえる）
 CSS_HOME = """
   body{ line-height:1.6; }
-  /* ページの見出し（h1）は GAMES のロゴの画像（画像の説明文「Games」が見出しの文字になる）。左上に文字のサイト名は出さない（すぐ下のロゴと同じ言葉が並ぶため） */
-  h1.logo{ margin:0; line-height:0; font-size:1rem; }
-  /* 前に左上のサイト名があったぶんの空き。ロゴと一覧の位置を、ほかのページの上段の高さとそろえたまま変えない（文字の大きさ・行の高さは前のサイト名と同じ） */
-  /* 左上のサイト名「Games」（ほかのページの上段と同じ位置・大きさ）。ふだんは見えず、ロゴがスクロールで隠れたときだけ出す（HEAD_JS）。
+  /* ページの見出し（h1）はサイト名「happytaro0103」の文字（ロゴの画像は作っていない） */
+  /* 左上のサイト名（ほかのページの上段と同じ位置・大きさ）。ふだんは見えず、ロゴがスクロールで隠れたときだけ出す（HEAD_JS）。
      場所はいつも取っておくので、出しても消してもロゴと一覧の位置は変わらない。今いるページなのでリンクにせず、本文の色 */
   header.home-head{ flex-shrink:0; width:100%; max-width:560px; margin:0 0 6px; padding:0 calc(env(safe-area-inset-right) + 10px) 0 calc(env(safe-area-inset-left) + 10px);
                     font-size:clamp(0.85rem,2.2vw,1.15rem); line-height:normal; letter-spacing:0.02em; text-align:left; white-space:nowrap;
@@ -84,15 +83,15 @@ CSS_HOME = """
   header.home-head.show{ opacity:0.92; visibility:visible; }
   /* ロゴ・アプリの一覧・注意書きの欄。画面に収まらないときは、この欄だけがスクロールする */
   /* 上下の端では中身がだんだん消える（にじみ。規約・プライバシーなどの本文の欄・各アプリと同じ 14px）。
-     にじみのぶん上下に 14px の余白を足す。下は同じだけ外へずらしてフッターの位置を変えない。上は左上の「Games」と重ならないように外へはずらさず、
+     にじみのぶん上下に 14px の余白を足す。下は同じだけ外へずらしてフッターの位置を変えない。上は左上のサイト名と重ならないように外へはずらさず、
      ロゴの上の余白を 14px 減らして（負の値）ロゴの位置を変えない */
   .wrap{ width:100%; max-width:560px; flex:1; min-height:0; overflow-y:auto; -webkit-overflow-scrolling:touch; overscroll-behavior:contain; display:flex; flex-direction:column; align-items:center;
          margin:0 0 -14px; padding:14px calc(env(safe-area-inset-right) + 10px) 14px calc(env(safe-area-inset-left) + 10px);
          -webkit-mask-image:linear-gradient(180deg,transparent 0,#000 14px,#000 calc(100% - 14px),transparent 100%);
          mask-image:linear-gradient(180deg,transparent 0,#000 14px,#000 calc(100% - 14px),transparent 100%); }
-  /* ロゴは文字だけの横長の画像。高さで大きさを決め、横幅は画像に合わせる */
-  .site-logo{ width:auto; height:clamp(44px,12vw,56px); margin:-4px 0 16px; }
-  /* アプリの一覧: 解説ガイドの目次と同じ見た目（枠の中に、緑の題名・灰色の説明・右に›・区切り線） */
+  /* サイト名の見出し（Games の一覧のロゴと同じ位置・余白） */
+  .site-logo{ margin:-4px 0 14px; font-size:clamp(1.6rem,7vw,2rem); font-weight:700; line-height:1.4; letter-spacing:0.02em; }
+  /* アプリ（Games・税理士試験）の一覧: 解説ガイドの目次と同じ見た目（枠の中に、緑の題名・灰色の説明・右に›・区切り線） */
   main{ width:100%; background:var(--surface); border:1px solid var(--border); border-radius:20px; padding:6px 18px; }
   ul.apps{ list-style:none; margin:0; padding:0; }
   ul.apps li + li{ border-top:1px solid var(--border); }
@@ -101,26 +100,18 @@ CSS_HOME = """
   ul.apps .t{ display:block; color:var(--link); line-height:1.5; }
   ul.apps .d{ display:block; color:var(--muted); font-size:0.85rem; line-height:1.6; text-wrap:pretty; }
   /* 日本語・中国語は言葉の切れ目（<wbr>）でだけ改行する */
-  :lang(ja) ul.apps .d, :lang(zh) ul.apps .d, :lang(ja) .disclaimer, :lang(zh) .disclaimer, :lang(ja) .about, :lang(zh) .about{ word-break:keep-all; overflow-wrap:anywhere; }
+  :lang(ja) ul.apps .d, :lang(zh) ul.apps .d, :lang(ja) .about, :lang(zh) .about{ word-break:keep-all; overflow-wrap:anywhere; }
   /* サイトの紹介文（ロゴの下・アプリの一覧の上）。一覧の説明と同じ灰色・大きさ */
   .about{ width:100%; font-size:0.85rem; color:var(--muted); line-height:1.7; margin:0 0 14px; padding:0 4px; text-wrap:pretty; }
-  /* 解説記事の欄（紹介文の下）: アプリごとに、記事の目次の 1〜5 番の記事へのリンク。見た目はアプリの一覧と同じ枠・区切り線・›（文字は少し小さく） */
+  /* Games の欄（アプリの一覧の下）: 各ゲームへのリンク。見た目は Games の一覧のページの「解説記事」の欄と同じ（見出し 1rem の太字、リンク 0.85rem の緑と「›」） */
   .guides{ width:100%; margin:22px 0 0; }
   .guides h2{ font-size:1rem; font-weight:700; margin:0 0 8px; padding:0 4px; }
-  /* 文字は見た目のルールに従う: 見出し（解説記事・アプリ名）＝1rem の太字・--text、リンク（記事・すべての記事を見る）＝0.85rem の普通の太さの緑と「›」。
-     3つのアプリを1つの枠にまとめ、アプリの間だけ区切り線。記事の行は区切り線なし・詰めた間隔（すっきり見せるため） */
   .guides section{ background:var(--surface); border:1px solid var(--border); border-radius:20px; padding:4px 18px; }
-  .guides .grp + .grp{ border-top:1px solid var(--border); }
-  .guides .gh{ display:flex; align-items:baseline; gap:8px; margin:12px 2px 4px; }
-  .guides h3{ font-size:1rem; font-weight:700; margin:0; }
-  .guides .gh a{ margin-left:auto; font-size:0.85rem; text-decoration:none; white-space:nowrap; }
-  .guides ol{ list-style:none; margin:0 0 8px; padding:0; }
+  .guides ol{ list-style:none; margin:8px 0; padding:0; }
   .guides li a{ display:flex; align-items:center; padding:5px 2px; text-decoration:none; color:var(--link); font-size:0.85rem; line-height:1.5; }
   .guides li a::after{ content:"›"; margin-left:auto; padding-left:8px; font-size:1.3em; line-height:1; flex-shrink:0; }
-  .disclaimer{ font-size:0.75rem; text-align:center; opacity:0.5; margin:14px 0 0; text-wrap:balance; }
   /* 高さの低い画面ではロゴを小さくし、余白を詰めて、1画面に収める（フッターが2行になる日本語・スペイン語も 375×667 に収まる値） */
-  @media (max-height:700px){ .site-logo{ width:auto; height:40px; margin:-12px 0 8px; } .disclaimer{ margin-top:10px; } .about{ margin-bottom:10px; } }
-  @media (max-height:450px){ .site-logo{ width:auto; height:28px; margin:-14px 0 8px; } }
+  @media (max-height:700px){ .site-logo{ margin:-12px 0 8px; } .about{ margin-bottom:10px; } }
 """
 
 # プライバシーポリシー・お問い合わせ
@@ -129,8 +120,8 @@ CSS_LEGAL = """
      ヘッダーとフッターは上下に残して、本文の欄だけをスクロールする */
   body{ line-height:1.85;
         padding:calc(env(safe-area-inset-top) + 8px) calc(env(safe-area-inset-right) + 10px) 0 calc(env(safe-area-inset-left) + 10px); }
-  /* 一番上のサイト名: 各アプリと同じ「Games / ページ名」。親ページへのリンクは普通の太さの緑・下線なし */
-  /* 左ぞろえで1行。狭いときは「Games」を「…」で省く（各アプリの上段と同じ） */
+  /* 一番上のサイト名: 各アプリと同じ「サイト名 / ページ名」。親ページへのリンクは普通の太さの緑・下線なし */
+  /* 左ぞろえで1行。狭いときはサイト名を「…」で省く（各アプリの上段と同じ） */
   header{ flex-shrink:0; width:100%; max-width:720px; margin:0 auto 6px; display:flex; white-space:nowrap; min-width:0; text-align:left;
           font-size:clamp(0.85rem,2.2vw,1.15rem); line-height:normal; letter-spacing:0.02em; opacity:0.92; }
   header > *{ flex-shrink:0; }
@@ -186,7 +177,7 @@ document.addEventListener('touchend',function(e){var c=e.changedTouches[0];if(!s
 </script>
 """
 
-# トップページ: ロゴがスクロールで見えなくなったら、左上のサイト名「Games」を出す
+# トップページ: 見出しのサイト名がスクロールで見えなくなったら、左上のサイト名を出す
 HEAD_JS = """<script>
 (function(){var h=document.querySelector('.home-head'),l=document.querySelector('.site-logo'),w=document.querySelector('.wrap');
 if(!h||!l||!w||!window.IntersectionObserver)return;
@@ -241,54 +232,46 @@ def wbr(s):
 
 
 def home(lang):
+    """トップページ（ドメインの一番上）: 全アプリへの入口「happytaro0103」。上の枠に Games（一覧）と税理士試験、下の枠に各ゲーム"""
     L, H = LANG[lang], HOME[lang]
     url = BASE + L["dir"]
-    title = H["site"] + " | " + H["tag"]   # 名前（Games）だけでは何のサイトか分からないので、説明を付ける
+    title = H["site"] + " | " + H["tag"]   # 名前だけでは何のサイトか分からないので、説明を付ける
     q = "?lang=" + lang   # アプリはこの言語で開く（日本語も付ける。付けないと、前にアプリで選んだ言語のまま開くため）
+    sites = [[GAMES + L["dir"]] + H["games"]] + ([[TAX] + H["tax"]] if "tax" in H else [])   # 税理士試験は日本語だけのアプリなので、日本語のページにだけ出す
     items = "\n".join(
-        f'      <li><a href="{APPS[i] + q}"><span><span class="t">{html.escape(name)}</span><span class="d">{wbr(d)}</span></span></a></li>'
-        for i, (name, d) in enumerate(H["apps"]))
-    G = GUIDES[lang]
-    secs = "\n".join(
-        f'      <div class="grp"><div class="gh"><h3>{html.escape(H["apps"][i][0])}</h3><a href="{APPS[i] + L["dir"] + g}">{html.escape(G["all"])} ›</a></div><ol>'
-        + "".join(f'<li><a href="{APPS[i] + L["dir"] + f}">{html.escape(t, quote=False)}</a></li>' for f, t in it)
-        + '</ol></div>'
-        for i, (a, g, it) in enumerate(G["arts"]))
+        f'      <li><a href="{u}"><span><span class="t">{html.escape(name)}</span><span class="d">{wbr(d)}</span></span></a></li>'
+        for u, name, d in sites)
+    games = "".join(f'<li><a href="{APPS[i] + q}">{html.escape(n)}</a></li>' for i, n in enumerate(H["names"]))
     # 日本語（ドメインの一番上）だけに置くもの: 所有者確認のタグ、検索結果のサイト名
     top = ''
     if lang == "ja":
         top = '''<!-- サイトの所有者確認用（Search Console・AdSense）。AdSense はドメインのトップページで確認するため、ここに置く -->
 <meta name="google-site-verification" content="qkZHKfx9IrwYdXMTGgzPEJfvsBAdCzm8cgZHOSYMVjU" />
 <!-- 検索結果に出るサイト名（Google はサイトの一番上のページのこの情報を使う） -->
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "Games", "alternateName": ["Games | テーブルゲームのルールと確率の練習", "ゲームズ"], "url": "https://happytaro0103.github.io/"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "happytaro0103", "alternateName": ["happytaro0103 | 問題を解いて覚える練習アプリ"], "url": "https://happytaro0103.github.io/"}</script>
 '''
+    # 広告は置かない（中身の少ないページに広告があると審査で不利になりやすいため）
     return f'''<!DOCTYPE html>
 <html lang="{lang}">
 <head>
 {top}{head_common(lang, url, title, H["desc"], alternates(""))}
-<!-- ホーム画面に追加したときの名前（英語の短い名前。アイコンの GAMES ロゴと同じ言葉）。開き方はブラウザのまま（各アプリのホーム画面の設定とぶつからないように） -->
-<meta name="apple-mobile-web-app-title" content="Games">
-<link rel="manifest" href="/manifest.webmanifest">
+<meta name="apple-mobile-web-app-title" content="happytaro0103">
 <style>{CSS_COMMON}{CSS_HOME}</style>
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8958269603705149" crossorigin="anonymous"></script>
 </head>
 <body>
 <header class="home-head" aria-hidden="true">{html.escape(H["site"])}</header>
 <div class="wrap">
-  <h1 class="logo"><img class="site-logo" src="/site-logo.png?v={ICON_V}" alt="{html.escape(H["site"], quote=True)}"></h1>
-  <p class="about">{wbr(H.get("about", ""))}</p>
+  <h1 class="site-logo">{html.escape(H["site"])}</h1>
+  <p class="about">{wbr(H["about"])}</p>
   <main>
     <ul class="apps">
 {items}
     </ul>
   </main>
   <div class="guides">
-    <h2>{html.escape(G["head"])}</h2>
-    <section>
-{secs}
-    </section>
+    <h2>Games</h2>
+    <section><ol>{games}</ol></section>
   </div>
-  <p class="disclaimer">{wbr(H["note"])}</p>
 </div>
 {footer(lang, "")}
 {HEAD_JS}{PINCH_JS}</body>
