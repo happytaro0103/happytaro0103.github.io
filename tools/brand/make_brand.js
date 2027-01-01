@@ -1,6 +1,6 @@
 // 全アプリ共通の作り方で、アイコンとロゴを作る道具。
 // 使い方:  node tools/brand/make_brand.js 出力フォルダ ロゴの文字 [--logo=ロゴのファイル名] [--icon-prefix=アイコン名の頭] [--letter=アイコンの文字] [--bg=背景の色]
-//          node tools/brand/make_brand.js ../(アプリ)-src/site --study     学習アプリと科目の一覧（icon-192.png と apple-touch-icon.png だけを作る。Safari が、ドメインの下の階層の favicon.ico を使わず、親ページの H を出したため、タブのアイコンも PNG にする）
+//          node tools/brand/make_brand.js ../(アプリ)-src/site --study     学習アプリと科目の一覧（icon-192.png と apple-touch-icon.png だけを作る。タブのアイコンも icon-192.png を使う）
 //   例) 親ページ   : node tools/brand/make_brand.js (一時フォルダ) happytaro0103 --letter=H --icon-prefix=site-   （できたアイコンだけを写す。ロゴの画像は使わない）
 //       Games     : node tools/brand/make_brand.js ../games Games --logo=site-logo.png --icon-prefix=site-
 //       BJ        : node tools/brand/make_brand.js ../blackjack Blackjack
