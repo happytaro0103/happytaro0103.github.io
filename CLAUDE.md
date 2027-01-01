@@ -20,6 +20,7 @@ GitHub Pages では公開しません（`_config.yml` の `exclude` で外して
 | 事業税 | happytaro0103/jigyozei-src（作業用・非公開）→ happytaro0103/jigyozei（公開用） | /jigyozei/ |
 | 財務諸表論 | happytaro0103/zaimu-src（作業用・非公開）→ happytaro0103/zaimu（公開用） | /zaimu/ |
 | 法人税法 | happytaro0103/houjin-src（作業用・非公開）→ happytaro0103/houjin（公開用） | /houjin/ |
+| 消費税法 | happytaro0103/shohi-src（作業用・非公開）→ happytaro0103/shohi（公開用） | /shohi/ |
 
 - 親ページのトップは、全アプリへの入口「happytaro0103」（6言語・検索に出す・広告なし）。Games の一覧と税理士試験（日本語のページだけ）、各ゲームへのリンクを並べる。2026年12月に、Games の一覧を games リポジトリへ移して入口にした。
 - ドメイン全体のもの（ads.txt・robots.txt・サイトマップの目次・所有者確認のタグ・検索結果のサイト名・規約・プライバシー・お問い合わせ・このサイトについて）は親ページに置く。アプリやページを足したら、入口とサイトマップの目次（sitemap.xml）も直す。
@@ -59,7 +60,7 @@ GitHub Pages では公開しません（`_config.yml` の `exclude` で外して
 - 全アプリに当てはまる仕様が決まったら、このファイルに足す。
 
 ## 学習アプリ（税理士試験）
-学習アプリ（上の表の国税徴収法から法人税法まで）と、これから作る科目の決まりは、**`STUDY.md`** にまとめてある。学習アプリの作業をするときは、先に読む。
+学習アプリ（上の表の国税徴収法から消費税法まで）と、これから作る科目の決まりは、**`STUDY.md`** にまとめてある。学習アプリの作業をするときは、先に読む。
 - 新しい科目は `STUDY.md`「3. 新しい科目を足す手順」で作る。1から作らず、`boki-src` の `node tools/new.js` でひな形を作る。
 - 共通の部品は `node tools/compare_study.js ../boki-src ../(別のアプリ)` で比べ、`--copy` で写す。
 - 共通の決まりを変えるときは、`STUDY.md` と、当てはまる全部のアプリを直す。
