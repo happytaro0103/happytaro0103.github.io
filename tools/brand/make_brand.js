@@ -1,12 +1,12 @@
 // 全アプリ共通の作り方で、アイコンとロゴを作る道具。
 // 使い方:  node tools/brand/make_brand.js 出力フォルダ ロゴの文字 [--logo=ロゴのファイル名] [--icon-prefix=アイコン名の頭] [--letter=アイコンの文字] [--bg=背景の色]
-//          node tools/brand/make_brand.js ../(アプリ)-src/site --study     学習アプリ（favicon.ico と apple-touch-icon.png だけを作る）
+//          node tools/brand/make_brand.js ../(アプリ)-src/site --study     学習アプリと科目の一覧（icon-192.png と apple-touch-icon.png だけを作る。Safari が、ドメインの下の階層の favicon.ico を使わず、親ページの H を出したため、タブのアイコンも PNG にする）
 //   例) 親ページ   : node tools/brand/make_brand.js (一時フォルダ) happytaro0103 --letter=H --icon-prefix=site-   （できたアイコンだけを写す。ロゴの画像は使わない）
 //       Games     : node tools/brand/make_brand.js ../games Games --logo=site-logo.png --icon-prefix=site-
 //       BJ        : node tools/brand/make_brand.js ../blackjack Blackjack
 //       バカラ     : node tools/brand/make_brand.js ../baccarat Baccarat
 // 作るもの:
-//   {頭}icon-512.png・{頭}icon-192.png … ホーム画面に追加したとき（PWA）。緑の背景に頭文字（文字の高さが幅の約55%）
+//   {頭}icon-512.png・{頭}icon-192.png … ホーム画面に追加したとき（PWA）と、アプリのブラウザのタブ。緑の背景に頭文字（文字の高さが幅の約55%）
 //   apple-touch-icon.png（180）        … iPhone のホーム画面
 //   favicon.ico（16・32・48）           … ブラウザのタブ・Google 検索。小さくても読めるよう頭文字を大きめにする
 //   ロゴ（既定 icon-menu.png）          … メニューの上のロゴ。背景は透明、文字だけ（高さ 189px＝表示の3倍。横幅は文字に合わせる）
@@ -72,9 +72,10 @@ html,body{margin:0;background:transparent}
 </style><div class="t">${esc(word || LETTER)}</div>`);
   await page.evaluate(() => document.fonts.ready);
   const w = (f, buf) => { fs.writeFileSync(path.join(outDir, f), buf); console.log('作成:', path.join(outDir, f)); };
-  if(!STUDY){ w(PRE + 'icon-512.png', await icon(page, 512, 0.78)); w(PRE + 'icon-192.png', await icon(page, 192, 0.78)); }
+  if(!STUDY) w(PRE + 'icon-512.png', await icon(page, 512, 0.78));
+  w(PRE + 'icon-192.png', await icon(page, 192, 0.78));
   w('apple-touch-icon.png', await icon(page, 180, 0.78));
-  w('favicon.ico', ico([[16, await icon(page, 16, 0.92)], [32, await icon(page, 32, 0.92)], [48, await icon(page, 48, 0.9)]]));
+  if(!STUDY) w('favicon.ico', ico([[16, await icon(page, 16, 0.92)], [32, await icon(page, 32, 0.92)], [48, await icon(page, 48, 0.9)]]));
   // ロゴ: 文字だけ（背景は透明）。横長の画像になるので、表示は高さで大きさを決める
   if(!STUDY) w(LOGO, await page.locator('.t').screenshot({ omitBackground: true }));
   await browser.close();
